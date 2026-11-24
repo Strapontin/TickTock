@@ -5,9 +5,11 @@ import {Test} from "forge-std/Test.sol";
 import {Currency} from "@uniswap/v4-core/src/types/Currency.sol";
 import {PoolId, PoolIdLibrary} from "@uniswap/v4-core/src/types/PoolId.sol";
 import {PoolKey} from "@uniswap/v4-core/src/types/PoolKey.sol";
+import {CheckState} from "../../script/testnet/CheckState.s.sol";
 import {DeployTestnet} from "../../script/testnet/DeployTestnet.s.sol";
 import {Seed} from "../../script/testnet/Seed.s.sol";
 import {Trade} from "../../script/testnet/Trade.s.sol";
+import {TickTockState} from "../../src/base/TickTockState.sol";
 import {TickTockHook} from "../../src/TickTockHook.sol";
 
 /// @notice The testnet scripts, run in order on a fork of Unichain Sepolia: deploy, seed, trade. They write their
@@ -53,6 +55,20 @@ contract TestnetScriptsTest is Test {
         assertEq(tickAfter, mid + 30, "stopped inside the third ask");
         assertEq(hook.getLevel(poolId, mid + 10).askLiquidity, 0, "the first ask flipped");
         assertEq(hook.getLevel(poolId, mid + 20).askLiquidity, 0, "the second ask flipped");
+
+        // The live-state checks pass, and catch a level that doesn't match its groups.
+        CheckState check = new CheckState();
+        CheckState.Report memory report = check.run();
+        assertEq(report.failures, 0);
+        assertEq(report.live, 15, "16 deposits, one merge");
+        assertEq(report.absorbed, 1);
+        assertEq(report.crossedWaiting, 0, "the swap flipped what it crossed");
+
+        TickTockState.Level memory wrong = hook.getLevel(poolId, mid + 40);
+        wrong.askLiquidity += 1;
+        vm.mockCall(d.hook, abi.encodeCall(TickTockHook.getLevel, (poolId, mid + 40)), abi.encode(wrong));
+        vm.expectRevert(bytes("CheckState: 2 failures"));
+        check.run();
 
         vm.removeFile(DEPLOYMENT);
     }

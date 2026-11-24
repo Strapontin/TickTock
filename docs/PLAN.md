@@ -131,7 +131,7 @@ This plan builds the contracts in [DESIGN.md](DESIGN.md) in small steps, then ta
 | 11 | Unichain Sepolia deployment | `main` | In progress |
 | 12 | Indexer | `offchain` | Done |
 | 13 | Keeper bot | `offchain` | Done |
-| 14 | Testnet soak | both | Planned |
+| 14 | Testnet soak | both | In progress |
 | 15 | Audit preparation | `main` | Planned |
 
 ### 9. Merge and housekeeping
@@ -206,6 +206,9 @@ Outcome (`offchain/keeper`):
 - Run the keeper and a scripted trader on Unichain Sepolia for several days.
 - A script that checks the invariant suite's structure checks against live state.
 - Fix what turns up, and redeploy if the contracts change.
+
+Progress:
+- Done: `script/testnet/CheckState.s.sol`. It reads the deployment's pool and checks slots, level sums, v4 positions, claims, one-hop merges and the cursors. It also counts crossed levels still waiting for a keeper. A fork test runs it on a clean deployment and on a level whose liquidity doesn't match its groups.
 
 ### 15. Audit preparation
 
