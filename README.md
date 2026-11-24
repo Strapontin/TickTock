@@ -67,6 +67,8 @@ forge script script/testnet/Trade.s.sol --rpc-url unichain_sepolia --broadcast
 
 To get test tokens: `cast send <token> "mint(address,uint256)" <you> <amount> --rpc-url unichain_sepolia`.
 
+To check the live pool against the invariant suite's structure checks (read-only), run `forge script script/testnet/CheckState.s.sol --rpc-url unichain_sepolia`. It also counts crossed levels still waiting for a keeper.
+
 ## Using a hook
 
 Pools use tick spacing 1, a static fee, and the hook's address. There's no need to create the pool: the first deposit does, at that order's price.
