@@ -12,8 +12,6 @@ import {
   type Address,
   createPublicClient,
   createWalletClient,
-  encodeAbiParameters,
-  encodePacked,
   type Hex,
   http,
   maxUint160,
@@ -23,6 +21,8 @@ import {
 } from "viem";
 import { privateKeyToAccount } from "viem/accounts";
 import { testTokenAbi, tickTockHookAbi } from "../src/abis.js";
+import { permit2Abi, poolSwapTestAbi, stateViewAbi, universalRouterAbi } from "../src/periphery.js";
+import { exactInputSingle } from "../src/universalRouter.js";
 import { type Deployment, loadDeployment } from "../src/deployment.js";
 
 export const repoRoot = resolve(fileURLToPath(new URL(".", import.meta.url)), "../../..");
@@ -189,137 +189,6 @@ export async function slot0(chain: LocalChain): Promise<{ sqrtPriceX96: bigint; 
 function poolKey(d: Deployment) {
   const { currency0, currency1, fee, tickSpacing, hooks } = d.pool;
   return { currency0, currency1, fee, tickSpacing, hooks };
-}
-
-const stateViewAbi = [
-  {
-    type: "function",
-    name: "getSlot0",
-    stateMutability: "view",
-    inputs: [{ name: "poolId", type: "bytes32" }],
-    outputs: [
-      { name: "sqrtPriceX96", type: "uint160" },
-      { name: "tick", type: "int24" },
-      { name: "protocolFee", type: "uint24" },
-      { name: "lpFee", type: "uint24" },
-    ],
-  },
-] as const;
-
-const poolSwapTestAbi = [
-  {
-    type: "function",
-    name: "swap",
-    stateMutability: "payable",
-    inputs: [
-      {
-        name: "key",
-        type: "tuple",
-        components: [
-          { name: "currency0", type: "address" },
-          { name: "currency1", type: "address" },
-          { name: "fee", type: "uint24" },
-          { name: "tickSpacing", type: "int24" },
-          { name: "hooks", type: "address" },
-        ],
-      },
-      {
-        name: "params",
-        type: "tuple",
-        components: [
-          { name: "zeroForOne", type: "bool" },
-          { name: "amountSpecified", type: "int256" },
-          { name: "sqrtPriceLimitX96", type: "uint160" },
-        ],
-      },
-      {
-        name: "testSettings",
-        type: "tuple",
-        components: [
-          { name: "takeClaims", type: "bool" },
-          { name: "settleUsingBurn", type: "bool" },
-        ],
-      },
-      { name: "hookData", type: "bytes" },
-    ],
-    outputs: [{ name: "delta", type: "int256" }],
-  },
-] as const;
-
-// The Universal Router encoding, as in script/UniversalRouterSwap.sol.
-
-const permit2Abi = [
-  {
-    type: "function",
-    name: "approve",
-    stateMutability: "nonpayable",
-    inputs: [
-      { name: "token", type: "address" },
-      { name: "spender", type: "address" },
-      { name: "amount", type: "uint160" },
-      { name: "expiration", type: "uint48" },
-    ],
-    outputs: [],
-  },
-] as const;
-
-const universalRouterAbi = [
-  {
-    type: "function",
-    name: "execute",
-    stateMutability: "payable",
-    inputs: [
-      { name: "commands", type: "bytes" },
-      { name: "inputs", type: "bytes[]" },
-      { name: "deadline", type: "uint256" },
-    ],
-    outputs: [],
-  },
-] as const;
-
-const poolKeyType = {
-  type: "tuple",
-  components: [
-    { name: "currency0", type: "address" },
-    { name: "currency1", type: "address" },
-    { name: "fee", type: "uint24" },
-    { name: "tickSpacing", type: "int24" },
-    { name: "hooks", type: "address" },
-  ],
-} as const;
-
-function exactInputSingle(d: Deployment, zeroForOne: boolean, amountIn: bigint) {
-  const key = {
-    currency0: d.pool.currency0,
-    currency1: d.pool.currency1,
-    fee: d.pool.fee,
-    tickSpacing: d.pool.tickSpacing,
-    hooks: d.pool.hooks,
-  };
-  const [input, output]: [Address, Address] = zeroForOne
-    ? [d.pool.currency0, d.pool.currency1]
-    : [d.pool.currency1, d.pool.currency0];
-  const swapParams = encodeAbiParameters(
-    [
-      {
-        type: "tuple",
-        components: [
-          { name: "poolKey", ...poolKeyType },
-          { name: "zeroForOne", type: "bool" },
-          { name: "amountIn", type: "uint128" },
-          { name: "amountOutMinimum", type: "uint128" },
-          { name: "hookData", type: "bytes" },
-        ],
-      },
-    ],
-    [{ poolKey: key, zeroForOne, amountIn, amountOutMinimum: 0n, hookData: "0x" }],
-  );
-  const settle = encodeAbiParameters([{ type: "address" }, { type: "uint256" }], [input, amountIn]);
-  const take = encodeAbiParameters([{ type: "address" }, { type: "uint256" }], [output, 0n]);
-  // SWAP_EXACT_IN_SINGLE, SETTLE_ALL, TAKE_ALL; then the V4_SWAP command.
-  const actions = encodePacked(["uint8", "uint8", "uint8"], [0x06, 0x0c, 0x0f]);
-  const v4Input = encodeAbiParameters([{ type: "bytes" }, { type: "bytes[]" }], [actions, [swapParams, settle, take]]);
-  return { commands: encodePacked(["uint8"], [0x10]), inputs: [v4Input] };
 }
 
 // ---------------------------------------------------------------------------------------------------------------

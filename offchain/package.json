@@ -1,11 +1,18 @@
 {
   "name": "ticktock-offchain",
   "private": true,
-  "description": "TickTock's off-chain services: the indexer and the keeper bot.",
+  "description": "TickTock's off-chain services: the indexer, the keeper bot, and the testnet trader.",
   "license": "MIT",
   "type": "module",
-  "workspaces": ["shared", "indexer", "keeper"],
-  "engines": { "node": ">=22.12" },
+  "workspaces": [
+    "shared",
+    "indexer",
+    "keeper",
+    "trader"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
   "scripts": {
     "abis": "npm run abis -w @ticktock/shared",
     "typecheck": "npm run typecheck --workspaces --if-present",

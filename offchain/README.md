@@ -6,7 +6,8 @@ This branch adds two services to the contracts:
 |---|---|
 | [indexer/](indexer) | A [Ponder](https://ponder.sh) indexer: hooks, pools, groups, positions, the order book, and the history of every hook event. The data source for the front end. |
 | [keeper/](keeper) | The keeper bot. It flips what swaps leave behind: levels over a swap's budget, levels a scan skipped as small, and levels the price stopped inside after 90% sold. |
-| [shared/](shared) | The ABIs (generated from the contracts), the deployment file loader, strategy and tick math, and the test harness. |
+| [trader/](trader) | A scripted trader for the testnet soak, standing in for the arbitrage bots a testnet doesn't have. |
+| [shared/](shared) | The ABIs (generated from the contracts), the deployment file loader, strategy and tick math, the Universal Router encoding, and the test harness. |
 
 Both read a deployment file written by `script/testnet/DeployTestnet.s.sol` (by default `deployments/unichain-sepolia.json`). They work independently: the keeper reads the chain directly.
 
@@ -86,6 +87,39 @@ The keeper's state lives in memory, so a restart reads the logs again from `KEEP
 
 The protocol pays keepers nothing (DESIGN.md section 5.3), so running one costs gas. On the testnet that's negligible.
 
+## Trader
+
+```sh
+cd offchain/trader
+npm start
+```
+
+Each step swaps a random amount, up to `TRADER_MAX_ORDERS` orders, through the Universal Router.
+
+- **Direction:** random while the price is within `TRADER_RANGE_TICKS` of where the trader found it, and back toward that point once it's outside.
+- **Funds:** it mints what it pays with, since the test tokens are their own faucet.
+- **Key:** `TRADER_PRIVATE_KEY`, falling back to `PRIVATE_KEY`. It refuses the keeper's key, since two processes sharing a key collide on nonces.
+
+`TRADER_INTERVAL_MS` sets the time between trades (default 30 s).
+
+## Testnet soak
+
+The soak (docs/PLAN.md step 14) runs three processes, each in its own terminal or under a process manager:
+
+```sh
+cd offchain/keeper && npm start     # KEEPER_PRIVATE_KEY, funded with a little Sepolia ETH
+cd offchain/trader && npm start     # PRIVATE_KEY
+cd offchain/indexer && npm run dev  # optional for the soak; the front end's data source
+```
+
+Every so often, check the live pool against the invariant suite's structure checks. Run this from the repository root:
+
+```sh
+forge script script/testnet/CheckState.s.sol --rpc-url unichain_sepolia
+```
+
+It fails on any broken structure. It also reports how many live groups sit on crossed levels waiting for a flip; that number should stay near 0 while the keeper runs.
+
 ## Tests
 
 ```sh
@@ -103,6 +137,7 @@ What they cover:
 
 - **Shared:** the tick math port, against v4-core's source and its known prices.
 - **Indexer:** every indexed group, slot, position and level must match the hook's state, after a backfill and in realtime. The activity includes merges and a withdrawal that converts merged shares.
+- **Trader:** a seeded walk trades both ways and stays near where it started.
 - **Keeper:**
   - Leftovers from a swap's budget.
   - A level a scan skipped.

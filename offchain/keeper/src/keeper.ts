@@ -11,7 +11,7 @@ import {
   type Transport,
   type WalletClient,
 } from "viem";
-import { type PoolKey, tickTockFactoryAbi, tickTockHookAbi, poolManagerAbi } from "@ticktock/shared";
+import { type PoolKey, poolManagerAbi, stateViewAbi, tickTockFactoryAbi, tickTockHookAbi } from "@ticktock/shared";
 
 /**
  * The keeper bot (DESIGN.md section 5.3, README "Keepers"). Each run:
@@ -55,21 +55,6 @@ export type Action = {
 type Pool = { id: Hex; key: PoolKey; levelSpacing: number };
 
 const MAX_FLIP_CROSSED_PER_RUN = 20;
-
-const stateViewAbi = [
-  {
-    type: "function",
-    name: "getSlot0",
-    stateMutability: "view",
-    inputs: [{ name: "poolId", type: "bytes32" }],
-    outputs: [
-      { name: "sqrtPriceX96", type: "uint160" },
-      { name: "tick", type: "int24" },
-      { name: "protocolFee", type: "uint24" },
-      { name: "lpFee", type: "uint24" },
-    ],
-  },
-] as const;
 
 /** One JSON object per line, with a timestamp. */
 export function defaultLog(entry: Record<string, unknown>) {
