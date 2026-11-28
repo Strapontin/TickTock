@@ -17,6 +17,7 @@ verify() { # address, contract, constructor args
     echo "warning: Sourcify failed for $2"
   forge verify-contract --chain "$chain" --verifier blockscout --verifier-url "$blockscout" --watch "$1" "$2" \
     --constructor-args "$3" || echo "warning: Blockscout failed for $2"
+  sleep 5 # Blockscout rate-limits its free API
 }
 
 verify "$(jq -r .tokens.base "$file")" script/testnet/TestToken.sol:TestToken \
