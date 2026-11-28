@@ -333,6 +333,6 @@ A short explainer covering:
 | 2 | Section 5's math module, with its tests (`app/src/lib/market.ts`) | Done |
 | 3 | The pool page: the price, the chart, the order book and the activity. Marking the user's own orders comes with the portfolio (step 5) | Done |
 | 4 | The new strategy form: preview, approve and deposit. `app/test/deposit.chain.test.ts` deposits with the form's math on a local chain and reads the group back | Done |
-| 5 | The portfolio: positions, status, value, and withdrawals | Planned |
+| 5 | The portfolio: positions, status, value, and withdrawals, and the user's orders marked on the pool page. Round trips and the amount deposited come with the position history (step 7) | Done |
 | 6 | The testnet tools: faucet, trade and keeper status | Planned |
 | 7 | Position history, the explainer, the end-to-end tests, and CI | Planned |

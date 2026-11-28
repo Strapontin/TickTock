@@ -24,7 +24,9 @@ import {
   soldBps,
   strategyAt,
   strategyFor,
+  strategyOfSlot,
   tickAtDisplayPrice,
+  valueInQuote,
 } from "../src/lib/market";
 
 // The testnet deployment: tWETH (18 decimals) priced in tUSDC (6), with tUSDC as token0. Base is token1.
@@ -251,6 +253,25 @@ describe("strategies", () => {
       expect(sellBaseLevelFor(m, displayPriceAtTick(m, level + 0.5 + 2.4))).toBe(level);
       expect(sellBaseLevelFor(m, displayPriceAtTick(m, level + 0.5 - 2.4))).toBe(level);
     }
+  });
+
+  it.each(markets)("reads a stored strategy back in the user's terms (%s)", (_, m) => {
+    for (const k of m.spreads.keys()) {
+      for (const startWith of ["base", "quote"] as const) {
+        const s = strategyAt(m, 196_300 - (m.baseIsToken0 ? 391_300 : 0), k, startWith);
+        const back = strategyOfSlot(m, s.sellLevel, k);
+        expect(back.sellPrice).toBe(s.sellPrice);
+        expect(back.buyPrice).toBe(s.buyPrice);
+        expect(back.askLevel).toBe(s.askLevel);
+        expect(back.bidLevel).toBe(s.bidLevel);
+      }
+    }
+  });
+
+  it("values amounts in quote", () => {
+    // Base as token1: 1 tWETH (token1) and 1,000 tUSDC (token0) at 3,000 is 4,000 tUSDC.
+    expect(valueInQuote(baseToken1, 1_000n * 10n ** 6n, 10n ** 18n, 3_000)).toBe(4_000);
+    expect(valueInQuote(baseToken0, 10n ** 18n, 1_000n * 10n ** 6n, 3_000)).toBe(4_000);
   });
 
   it("rejects levels off the grid and unknown spreads", () => {

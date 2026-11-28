@@ -296,6 +296,24 @@ export function strategyAt(m: Market, sellBaseLevel: number, spreadIndex: number
   };
 }
 
+/** A strategy as the hook stores it (`sellLevel`, `spreadIndex`), in the user's terms. */
+export function strategyOfSlot(m: Market, sellLevel: number, spreadIndex: number): Strategy {
+  const spread = m.spreads[spreadIndex];
+  if (spread === undefined) throw new RangeError(`no spread at index ${spreadIndex}`);
+  return strategyAt(m, m.baseIsToken0 ? sellLevel : sellLevel - spread, spreadIndex, "base");
+}
+
+/** Raw token0 and token1 amounts, split into base and quote. */
+export function inBaseAndQuote(m: Market, amount0: bigint, amount1: bigint): { base: bigint; quote: bigint } {
+  return m.baseIsToken0 ? { base: amount0, quote: amount1 } : { base: amount1, quote: amount0 };
+}
+
+/** What raw token0 and token1 amounts are worth in whole quote tokens at `price`. Display only. */
+export function valueInQuote(m: Market, amount0: bigint, amount1: bigint, price: number): number {
+  const { base, quote } = inBaseAndQuote(m, amount0, amount1);
+  return (Number(base) / 10 ** m.base.decimals) * price + Number(quote) / 10 ** m.quote.decimals;
+}
+
 /** The level on the grid whose sell price is nearest `sellPrice` (quote per base). */
 export function sellBaseLevelFor(m: Market, sellPrice: number): number {
   if (!(sellPrice > 0) || !Number.isFinite(sellPrice)) throw new RangeError(`invalid price ${sellPrice}`);

@@ -1,7 +1,10 @@
 import { poolKeyOf, tickTockHookAbi } from "@ticktock/shared/browser";
-import { anvilAccount, deposit, type LocalChain, slot0, startLocalChain } from "@ticktock/shared/testing";
-import { erc20Abi, parseEventLogs } from "viem";
+import { ANVIL_KEY, anvilAccount, deposit, type LocalChain, slot0, startLocalChain } from "@ticktock/shared/testing";
+import { createPublicClient, createWalletClient, erc20Abi, http, parseEventLogs } from "viem";
+import { unichainSepolia } from "viem/chains";
+import { privateKeyToAccount } from "viem/accounts";
 import { afterAll, beforeAll, describe, expect, test } from "vitest";
+import { readPositions } from "../src/data/positions";
 import { explainError, revertName } from "../src/lib/errors";
 import {
   depositQuote,
@@ -22,6 +25,8 @@ import {
 
 let chain: LocalChain;
 let m: Market;
+/** The groups the tests deposited into. */
+const deposited: bigint[] = [];
 
 async function token(address: `0x${string}`): Promise<Token> {
   const read = (functionName: "symbol" | "decimals") =>
@@ -77,6 +82,7 @@ describe("deposits built by the app's math", () => {
     expect(g.sellLevel).toBe(s.sellLevel);
     expect(g.spreadIndex).toBe(k);
     expect(g.isBid).toBe(s.first.isBid);
+    deposited.push(event!.args.groupId);
 
     const levelAfter = (await hookRead("getLevel", [m.poolId, s.first.level])) as { askLiquidity: bigint; bidLiquidity: bigint };
     const added = s.first.isBid
@@ -106,5 +112,54 @@ describe("deposits built by the app's math", () => {
       .then(() => undefined, (e: unknown) => e);
     expect(["OrdersInTheWay", "LevelInRange"]).toContain(revertName(error));
     expect(explainError(error)).toMatch(/Pick (a|another) level/);
+  });
+});
+
+describe("the portfolio", () => {
+  test("finds every position by scanning sharesOf, and loses one once it's withdrawn", async () => {
+    const d = chain.deployment;
+    // The app's client knows the chain, so multicall finds Multicall3: the local chain forks Unichain Sepolia.
+    const client = createPublicClient({ chain: unichainSepolia, transport: http(chain.rpc), cacheTime: 0 });
+    const positions = await readPositions(client, d.hook, anvilAccount.address);
+    for (const id of deposited) expect(positions.map((p) => p.groupId)).toContain(id);
+    for (const p of positions) {
+      const shares = await chain.publicClient.readContract({
+        address: d.hook,
+        abi: tickTockHookAbi,
+        functionName: "sharesOf",
+        args: [anvilAccount.address, p.groupId],
+      });
+      expect(p.shares).toBe(shares);
+      expect(p.amount0 + p.amount1).toBeGreaterThan(0n);
+    }
+    // Nobody else holds anything.
+    expect(await readPositions(client, d.hook, "0x000000000000000000000000000000000000dEaD")).toEqual([]);
+
+    // Withdrawing a whole position, as the withdraw panel does at 100%, removes it.
+    const target = positions.find((p) => p.groupId === deposited[0])!;
+    const { result } = await chain.publicClient.simulateContract({
+      address: d.hook,
+      abi: tickTockHookAbi,
+      functionName: "withdraw",
+      args: [target.groupId, target.shares, anvilAccount.address, 2n ** 40n],
+      account: anvilAccount.address,
+    });
+    // What it pays out is what positionOf said the position was worth, rounded down at most a few units.
+    expect(target.amount0 - result[0]).toBeLessThanOrEqual(2n);
+    expect(target.amount1 - result[1]).toBeLessThanOrEqual(2n);
+    expect(result[0] <= target.amount0 && result[1] <= target.amount1).toBe(true);
+
+    const wallet = createWalletClient({ account: privateKeyToAccount(ANVIL_KEY), transport: http(chain.rpc) });
+    const hash = await wallet.writeContract({
+      chain: null,
+      address: d.hook,
+      abi: tickTockHookAbi,
+      functionName: "withdraw",
+      args: [target.groupId, target.shares, anvilAccount.address, 2n ** 40n],
+    });
+    expect((await chain.publicClient.waitForTransactionReceipt({ hash })).status).toBe("success");
+    const after = await readPositions(client, d.hook, anvilAccount.address);
+    expect(after.map((p) => p.groupId)).not.toContain(target.groupId);
+    expect(after).toHaveLength(positions.length - 1);
   });
 });

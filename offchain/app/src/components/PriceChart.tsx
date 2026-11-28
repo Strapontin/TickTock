@@ -12,7 +12,8 @@ import {
 import { useEffect, useRef } from "react";
 
 export type PricePoint = { time: number; price: number };
-export type PriceMarker = { price: number; label: string; kind: "sell" | "buy" };
+/** A horizontal line. Quiet ones (the user's existing orders) are dotted and unlabelled, so many don't crowd the axis. */
+export type PriceMarker = { price: number; label: string; kind: "sell" | "buy"; quiet?: boolean };
 
 function cssVar(name: string): string {
   return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
@@ -97,11 +98,11 @@ export function PriceChart({ points, markers = [] }: { points: PricePoint[]; mar
     lines.current = markers.map((m) =>
       s.createPriceLine({
         price: m.price,
-        title: m.label,
+        title: m.quiet ? "" : m.label,
         color: cssVar(m.kind === "sell" ? "--sell" : "--buy"),
-        lineWidth: 1,
-        lineStyle: LineStyle.Dashed,
-        axisLabelVisible: true,
+        lineWidth: m.quiet ? 1 : 2,
+        lineStyle: m.quiet ? LineStyle.SparseDotted : LineStyle.Dashed,
+        axisLabelVisible: !m.quiet,
       }),
     );
   }, [markers]);
