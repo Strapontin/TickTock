@@ -14,6 +14,16 @@ const PUBLIC_RPCS: Record<number, string[]> = {
   ],
 };
 
+/** Public endpoints that serve `eth_getLogs` over large block ranges. Providers' free tiers allow 10 to 1,000 blocks. */
+const LOGS_RPCS: Record<number, string[]> = {
+  1301: ["https://unichain-sepolia-rpc.publicnode.com"],
+};
+
+/** For reading logs: a comma-separated list of URLs if given, else endpoints that allow large ranges. */
+export function logsRpcUrls(value: string | undefined, chainId: number): string[] {
+  return value ? rpcUrls(value, chainId) : (LOGS_RPCS[chainId] ?? rpcUrls(undefined, chainId));
+}
+
 /** A comma-separated list of URLs if given, else the chain's public endpoints. */
 export function rpcUrls(value: string | undefined, chainId: number): string[] {
   const urls = value

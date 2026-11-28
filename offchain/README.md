@@ -68,6 +68,7 @@ It loads the repository's `.env`. Settings:
 |---|---|
 | `TICKTOCK_DEPLOYMENT` | `deployments/unichain-sepolia.json` |
 | `KEEPER_RPC_URL` | One URL or several, comma-separated, used in order. Default: the chain's public endpoints |
+| `KEEPER_LOGS_RPC_URL` | For `eth_getLogs` only. Default: publicnode, which allows large block ranges |
 | `KEEPER_PRIVATE_KEY` | Falls back to `PRIVATE_KEY`, the testnet key |
 | `KEEPER_POLL_MS` | 5000 |
 | `KEEPER_MAX_OPS` | The factory's `maxOpsPerSwap` (at least 9) |
@@ -108,6 +109,7 @@ Unichain's public endpoint limits requests per IP, and load-balances across node
 
 - **Several endpoints by default.** Without settings, every service uses four public endpoints (`shared/src/rpc.ts`). The indexer load-balances across them. The bots use one at a time and move to the next on errors, which keeps their reads on one node.
 - **The bots wait for their own transactions.** After each one, they wait until the endpoint has its block before reading or estimating again.
+- **Logs need large block ranges.** Providers' free tiers limit `eth_getLogs` to between 10 blocks (Alchemy) and 1,000 (thirdweb). The keeper reads its logs from `KEEPER_LOGS_RPC_URL`, publicnode by default, which allows 50,000-block ranges. It also shrinks its chunks when an endpoint refuses a range. Ponder adapts on its own.
 - **For a soak of several days, use a provider.** Alchemy, QuickNode, dRPC and others serve Unichain Sepolia. Set `PONDER_RPC_URL`, `KEEPER_RPC_URL` and `TRADER_RPC_URL` in the repository's `.env`, which all three services load (see `.env.example`).
 
 ## Testnet soak

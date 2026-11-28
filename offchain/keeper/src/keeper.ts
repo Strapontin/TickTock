@@ -41,7 +41,9 @@ export type KeeperOptions = {
   maxOps?: bigint;
   /** No transaction is sent while the gas price is above this. */
   maxGasPriceWei?: bigint;
-  /** The block range of each `eth_getLogs` call. */
+  /** Reads logs through this client instead: an endpoint that allows large block ranges. Default: `publicClient`. */
+  logsClient?: PublicClient;
+  /** The block range of each `eth_getLogs` call to start with. It shrinks when an endpoint refuses a range. */
   logChunk?: bigint;
   /** Simulate only, never send. */
   dryRun?: boolean;
@@ -73,7 +75,7 @@ export function createKeeper(options: KeeperOptions) {
   const { publicClient, walletClient, factory, poolManager, stateView } = options;
   const maxOps = options.maxOps ?? 24n;
   if (maxOps < 9n) throw new Error("maxOps must be at least 9: the busiest level costs 9 operations");
-  const logChunk = options.logChunk ?? 10_000n;
+  let logChunk = options.logChunk ?? 10_000n;
   const log = options.log ?? defaultLog;
 
   const hooks = new Map<Address, number>(); // hook => level spacing
@@ -88,41 +90,60 @@ export function createKeeper(options: KeeperOptions) {
   // Reading the chain
   // -------------------------------------------------------------------------------------------------------------
 
-  async function readLogs() {
-    // viem caches the block number for its polling interval; a stale head would skip the newest logs.
-    const head = await publicClient.getBlockNumber({ cacheTime: 0 });
-    for (let from = nextBlock; from <= head; from += logChunk) {
-      const to = from + logChunk - 1n < head ? from + logChunk - 1n : head;
+  /** An endpoint refusing a getLogs block range: Alchemy's free tier allows 10 blocks, dRPC's 100, thirdweb 1,000. */
+  function isRangeError(error: unknown): boolean {
+    const text = error instanceof Error ? error.message : String(error);
+    if (/rate limit|429|beyond current head/i.test(text)) return false;
+    return /block range|ranges? over|requested blocks|range is too|range too/i.test(text);
+  }
 
-      const created = await publicClient.getLogs({
-        address: factory,
-        event: getAbiItem({ abi: tickTockFactoryAbi, name: "HookCreated" }),
+  async function readLogs() {
+    const logs = options.logsClient ?? publicClient;
+    // viem caches the block number for its polling interval; a stale head would skip the newest logs.
+    const head = await logs.getBlockNumber({ cacheTime: 0 });
+    while (nextBlock <= head) {
+      const to = nextBlock + logChunk - 1n < head ? nextBlock + logChunk - 1n : head;
+      try {
+        await readRange(logs, nextBlock, to);
+      } catch (error) {
+        if (logChunk === 1n || !isRangeError(error)) throw error;
+        logChunk = logChunk > 10n ? logChunk / 10n : 1n;
+        log({ msg: "log range refused: reading smaller chunks", logChunk });
+        continue;
+      }
+      // Reading a range twice is harmless: everything it records is idempotent.
+      nextBlock = to + 1n;
+    }
+  }
+
+  async function readRange(logs: PublicClient, from: bigint, to: bigint) {
+    const created = await logs.getLogs({
+      address: factory,
+      event: getAbiItem({ abi: tickTockFactoryAbi, name: "HookCreated" }),
+      fromBlock: from,
+      toBlock: to,
+    });
+    for (const l of created) hooks.set(l.args.hook!, Number(l.args.levelSpacing));
+
+    if (hooks.size > 0) {
+      const raw = await logs.getLogs({ address: [...hooks.keys()], fromBlock: from, toBlock: to });
+      for (const l of parseEventLogs({ abi: tickTockHookAbi, logs: raw })) {
+        if (l.eventName === "Deposit") await addPool(l.address, l.args.poolId);
+        if (l.eventName === "LevelSkipped") queueSkipped(l.args.poolId, l.args.level);
+        if ("poolId" in l.args) dirty.add(l.args.poolId as Hex);
+      }
+    }
+
+    if (pools.size > 0) {
+      const swaps = await logs.getLogs({
+        address: poolManager,
+        event: getAbiItem({ abi: poolManagerAbi, name: "Swap" }),
+        args: { id: [...pools.keys()] },
         fromBlock: from,
         toBlock: to,
       });
-      for (const l of created) hooks.set(l.args.hook!, Number(l.args.levelSpacing));
-
-      if (hooks.size > 0) {
-        const raw = await publicClient.getLogs({ address: [...hooks.keys()], fromBlock: from, toBlock: to });
-        for (const l of parseEventLogs({ abi: tickTockHookAbi, logs: raw })) {
-          if (l.eventName === "Deposit") await addPool(l.address, l.args.poolId);
-          if (l.eventName === "LevelSkipped") queueSkipped(l.args.poolId, l.args.level);
-          if ("poolId" in l.args) dirty.add(l.args.poolId as Hex);
-        }
-      }
-
-      if (pools.size > 0) {
-        const swaps = await publicClient.getLogs({
-          address: poolManager,
-          event: getAbiItem({ abi: poolManagerAbi, name: "Swap" }),
-          args: { id: [...pools.keys()] },
-          fromBlock: from,
-          toBlock: to,
-        });
-        for (const s of swaps) dirty.add(s.args.id!);
-      }
+      for (const s of swaps) dirty.add(s.args.id!);
     }
-    nextBlock = head + 1n;
   }
 
   async function addPool(hook: Address, poolId: Hex) {
@@ -255,7 +276,7 @@ export function createKeeper(options: KeeperOptions) {
   return {
     runOnce,
     /** For tests and monitoring. */
-    state: () => ({ hooks: hooks.size, pools: pools.size, dirty: dirty.size, skipped: skipped.size, nextBlock }),
+    state: () => ({ hooks: hooks.size, pools: pools.size, dirty: dirty.size, skipped: skipped.size, nextBlock, logChunk }),
   };
 }
 

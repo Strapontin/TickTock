@@ -1,5 +1,5 @@
 import { afterAll, beforeAll, describe, expect, test } from "vitest";
-import { createPublicClient, createWalletClient, defineChain, http, parseEventLogs } from "viem";
+import { createPublicClient, createWalletClient, custom, defineChain, type Hex, http, parseEventLogs } from "viem";
 import { privateKeyToAccount } from "viem/accounts";
 import { getSqrtPriceAtTick, levelBounds, tickTockHookAbi } from "@ticktock/shared";
 import { ANVIL_KEEPER_KEY, deposit, type LocalChain, slot0, startLocalChain, swapTo } from "@ticktock/shared/testing";
@@ -140,6 +140,34 @@ describe("keeper", () => {
     const actions = await keeper.current!.runOnce();
     expect(sent(actions).map((a) => a.level)).toContain(mid + 180);
     expect(await askLiquidity(mid + 180)).toBe(0n);
+  });
+
+  test("reads logs in smaller chunks when an endpoint refuses a range", async () => {
+    // Like Alchemy's free tier: eth_getLogs over at most 10 blocks.
+    const limited = createPublicClient({
+      transport: custom({
+        async request({ method, params }) {
+          if (method === "eth_getLogs") {
+            const [filter] = params as [{ fromBlock: Hex; toBlock: Hex }];
+            if (BigInt(filter.toBlock) - BigInt(filter.fromBlock) + 1n > 10n) {
+              throw new Error("you can make eth_getLogs requests with up to a 10 block range");
+            }
+          }
+          const res = await fetch(chain.rpc, {
+            method: "POST",
+            headers: { "content-type": "application/json" },
+            body: JSON.stringify({ jsonrpc: "2.0", id: 1, method, params }),
+          });
+          const body = (await res.json()) as { result?: unknown; error?: { message: string } };
+          if (body.error) throw new Error(body.error.message);
+          return body.result;
+        },
+      }),
+    });
+    const k = makeKeeper({ logsClient: limited });
+    await k.runOnce();
+    expect(k.state()).toMatchObject({ hooks: 1, pools: 1, logChunk: 10n });
+    expect(k.state().nextBlock).toBe((await chain.publicClient.getBlockNumber()) + 1n);
   });
 
   test("refuses a budget the busiest level can't fit in", () => {
