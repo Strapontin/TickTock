@@ -1,6 +1,19 @@
+import { existsSync } from "node:fs";
+import { resolve } from "node:path";
 import { createConfig, factory } from "ponder";
 import { getAbiItem } from "viem";
-import { loadDeployment, poolManagerAbi, rpcUrls, tickTockFactoryAbi, tickTockHookAbi } from "@ticktock/shared";
+import {
+  deploymentsDir,
+  loadDeployment,
+  poolManagerAbi,
+  rpcUrls,
+  tickTockFactoryAbi,
+  tickTockHookAbi,
+} from "@ticktock/shared";
+
+// The repository's .env, like the keeper and trader. Variables already set win, so tests can override it.
+const repoEnv = resolve(deploymentsDir, "../.env");
+if (existsSync(repoEnv)) process.loadEnvFile(repoEnv);
 
 /**
  * Indexes one deployment: the factory's hooks, everything their pools do, and the swaps on the deployment's pools.

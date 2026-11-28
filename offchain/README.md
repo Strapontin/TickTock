@@ -108,7 +108,7 @@ Unichain's public endpoint limits requests per IP, and load-balances across node
 
 - **Several endpoints by default.** Without settings, every service uses four public endpoints (`shared/src/rpc.ts`). The indexer load-balances across them. The bots use one at a time and move to the next on errors, which keeps their reads on one node.
 - **The bots wait for their own transactions.** After each one, they wait until the endpoint has its block before reading or estimating again.
-- **For a soak of several days, use a provider.** Alchemy, QuickNode, dRPC and others serve Unichain Sepolia. Set `PONDER_RPC_URL`, `KEEPER_RPC_URL` and `TRADER_RPC_URL`.
+- **For a soak of several days, use a provider.** Alchemy, QuickNode, dRPC and others serve Unichain Sepolia. Set `PONDER_RPC_URL`, `KEEPER_RPC_URL` and `TRADER_RPC_URL` in the repository's `.env`, which all three services load (see `.env.example`).
 
 ## Testnet soak
 
