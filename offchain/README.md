@@ -1,12 +1,13 @@
 # TickTock off-chain services
 
-This branch adds two services to the contracts:
+This branch adds the off-chain services and the web app to the contracts:
 
 | Package | What it does |
 |---|---|
 | [indexer/](indexer) | A [Ponder](https://ponder.sh) indexer: hooks, pools, groups, positions, the order book, and the history of every hook event. The data source for the front end. |
 | [keeper/](keeper) | The keeper bot. It flips what swaps leave behind: levels over a swap's budget, levels a scan skipped as small, and levels the price stopped inside after 90% sold. |
 | [trader/](trader) | A scripted trader for the testnet soak, standing in for the arbitrage bots a testnet doesn't have. |
+| [app/](app) | The web app: a static site that reads the chain directly, published on GitHub Pages. See [docs/FRONTEND.md](../docs/FRONTEND.md). |
 | [shared/](shared) | The ABIs (generated from the contracts), the deployment file loader, strategy and tick math, the Universal Router encoding, and the test harness. |
 
 Both read a deployment file written by `script/testnet/DeployTestnet.s.sol` (by default `deployments/unichain-sepolia.json`). They work independently: the keeper reads the chain directly.
@@ -23,6 +24,23 @@ npm run abis             # regenerates shared/src/abis.ts after a contract chang
 ```
 
 Versions are pinned exactly (`.npmrc`), and only to releases at least two weeks old when added.
+
+## Web app
+
+```sh
+cd offchain/app
+npm run dev              # http://localhost:5173
+npm run build            # static files in dist/
+```
+
+It has no server and doesn't use the indexer: it reads the chain directly, from the visitor's browser (docs/FRONTEND.md section 4.5). `.github/workflows/pages.yml` publishes it to GitHub Pages on each push to the `frontend` branch. The same `dist/` works on any static host.
+
+| Variable (build time) | Default |
+|---|---|
+| `VITE_RPC_URL` | One URL or several, comma-separated, used in order. Default: the chain's public endpoints |
+| `VITE_LOGS_RPC_URL` | For `eth_getLogs` only. Default: publicnode, which allows large block ranges |
+
+Both end up in the public site: an endpoint with an API key needs the key restricted to the site's origin.
 
 ## Indexer
 

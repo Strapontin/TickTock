@@ -23,7 +23,8 @@ import { privateKeyToAccount } from "viem/accounts";
 import { testTokenAbi, tickTockHookAbi } from "../src/abis.js";
 import { permit2Abi, poolSwapTestAbi, stateViewAbi, universalRouterAbi } from "../src/periphery.js";
 import { exactInputSingle } from "../src/universalRouter.js";
-import { type Deployment, loadDeployment } from "../src/deployment.js";
+import type { Deployment } from "../src/deployment.js";
+import { loadDeployment } from "../src/deploymentFile.js";
 
 export const repoRoot = resolve(fileURLToPath(new URL(".", import.meta.url)), "../../..");
 

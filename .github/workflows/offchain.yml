@@ -1,9 +1,9 @@
 name: offchain
 
-# Only on the offchain branch, which is the only one with offchain/.
+# Only on the branches that have offchain/: offchain, and frontend, which adds the web app.
 on:
   push:
-    branches: [offchain]
+    branches: [offchain, frontend]
   pull_request:
     paths: ["offchain/**"]
 
@@ -33,6 +33,8 @@ jobs:
         run: npm run typecheck
         env:
           TICKTOCK_DEPLOYMENT: ${{ github.workspace }}/offchain/indexer/test/deployment.fixture.json
+      - name: Build the web app
+        run: npm run build -w @ticktock/app
       # Against anvil forking Unichain Sepolia, with TickTock deployed by the repository's scripts.
       - name: Test
         run: npm test

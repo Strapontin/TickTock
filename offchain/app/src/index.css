@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+/* Colors are tokens, redefined for dark mode. Buys are green and sells red, in both. */
+:root {
+  --bg: #f6f6f3;
+  --panel: #ffffff;
+  --panel-2: #f0f0ec;
+  --ink: #15171c;
+  --muted: #646a74;
+  --line: #e2e2dc;
+  --accent: #4f46e5;
+  --accent-ink: #ffffff;
+  --buy: #0b8a4f;
+  --buy-soft: #0b8a4f1f;
+  --sell: #c93434;
+  --sell-soft: #c934341f;
+  --warn: #a15c00;
+  --warn-soft: #f5a5241f;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d0f13;
+    --panel: #15181e;
+    --panel-2: #1b1f27;
+    --ink: #e7e8eb;
+    --muted: #8d929c;
+    --line: #262a33;
+    --accent: #8d8cf9;
+    --accent-ink: #0d0f13;
+    --buy: #3cc58c;
+    --buy-soft: #3cc58c1f;
+    --sell: #f16a63;
+    --sell-soft: #f16a631f;
+    --warn: #f2b14c;
+    --warn-soft: #f2b14c1f;
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-panel-2: var(--panel-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-buy: var(--buy);
+  --color-buy-soft: var(--buy-soft);
+  --color-sell: var(--sell);
+  --color-sell-soft: var(--sell-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}

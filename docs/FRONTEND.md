@@ -1,6 +1,6 @@
 # TickTock: front-end plan
 
-A brief for building TickTock's web app. Read [DESIGN.md](DESIGN.md) sections 1 to 8 for the protocol. This page covers what the app does, how it talks to the contracts and the indexer, and which pages to build. Everything here targets Unichain Sepolia first. Mainnet waits for the audit.
+A brief for building TickTock's web app. Read [DESIGN.md](DESIGN.md) sections 1 to 8 for the protocol. This page covers what the app does, how it reads the contracts, and which pages to build. The app is a static site with no server and no indexer, published on GitHub Pages. Everything here targets Unichain Sepolia first. Mainnet waits for the audit.
 
 ## 1. The app in one paragraph
 
@@ -10,13 +10,14 @@ TickTock lets someone run a repeating limit order on Uniswap v4. They pick a pai
 
 - **Branch:** create `frontend` from `offchain`, and merge `offchain` into it to pick up changes. `offchain` already merges `main`, so the contracts and the deployment files come along.
 - **Location:** put the app in `offchain/app`, as one more npm workspace next to `shared`, `indexer`, `keeper` and `trader` (add it to `offchain/package.json`).
+- **Hosting:** GitHub Pages, built and published by `.github/workflows/pages.yml` on each push to `frontend`. The build is static files with relative paths and hash routes (`#/pool/...`), so the same `dist/` works on Vercel or any static host, at a domain's root or under a path. Nothing runs on a server, so there's no backend to keep up.
 - **Reuse `@ticktock/shared`:**
   - The ABIs (`abis.ts`, generated from the contracts).
   - Tick math (`tickMath.ts`).
   - Strategy math (`strategy.ts`).
   - The Universal Router encoding (`universalRouter.ts`).
   - The periphery ABIs (`periphery.ts`).
-- **One fix first:** `shared/src/index.ts` also exports `loadDeployment`, which imports `node:fs` and breaks a browser bundle. Add `shared/src/browser.ts`, which re-exports everything except `deployment.ts`'s functions (its types are fine), and export it as `@ticktock/shared/browser`. The app imports only from there.
+- **The browser entry:** `loadDeployment` reads files with `node:fs`, which breaks a browser bundle, so it lives in `shared/src/deploymentFile.ts`. `@ticktock/shared/browser` (`shared/src/browser.ts`) exports everything else, and the app imports only from there.
 - **Deployment file:** import the JSON from `offchain/app/src` with `import deployment from "../../../deployments/unichain-sepolia.json"`. `script/testnet/DeployTestnet.s.sol` writes it. The `Deployment` type in `shared/src/deployment.ts` describes it.
 - **Versions:** follow the repository's rules (`offchain/.npmrc`). Pin exact versions only, and only releases at least two weeks old. Use viem `2.57.17`, the same version as the rest of `offchain/`.
 
@@ -27,22 +28,24 @@ TickTock lets someone run a repeating limit order on Uniswap v4. They pick a pai
 | Framework | React with TypeScript, built with Vite. A static single-page app: no server. |
 | Chain access | viem plus wagmi, with TanStack Query (which wagmi uses). |
 | Wallets | wagmi's injected connector (MetaMask, Rabby, and so on). WalletConnect only if the owner supplies a project ID. |
-| Indexer data | `fetch` against the indexer's REST and GraphQL endpoints, cached with TanStack Query. |
+| History | `eth_getLogs` over recent block ranges, cached with TanStack Query (section 4.5). |
 | Styling | Tailwind. |
 | Charts | A small candlestick or line chart library, such as TradingView's lightweight-charts. |
 | Tests | Vitest for the math and the hooks; Playwright for end-to-end runs (section 9). |
 
-Configuration comes from Vite environment variables:
+Configuration comes from Vite environment variables, read at build time. The Pages workflow takes them from the repository's variables.
 
-- `VITE_INDEXER_URL`: default `http://localhost:42069`.
-- `VITE_RPC_URL`: default `https://sepolia.unichain.org`.
-- `VITE_WALLETCONNECT_PROJECT_ID`: optional.
+- `VITE_RPC_URL`: endpoints for reads, comma-separated, tried in order. Default: the four public endpoints in `shared/src/rpc.ts`.
+- `VITE_LOGS_RPC_URL`: endpoints for `eth_getLogs`. Default: publicnode, which allows 50,000-block ranges.
+- `VITE_WALLETCONNECT_PROJECT_ID`: optional, not wired yet.
+
+These values end up in the public site. An endpoint with an API key needs the key restricted to the site's origin.
 
 The chain is viem's `unichainSepolia` (ID 1301). Explorers: `https://sepolia.uniscan.xyz` and `https://unichain-sepolia.blockscout.com`.
 
 ## 4. Data sources
 
-Use the indexer to find things and to show history. Use the chain for every number a user acts on, such as a position's value before a withdrawal, and for the current price.
+Everything comes from the chain. Contract reads give the current price and every number a user acts on, such as a position's value before a withdrawal. Logs give recent history. Section 4.5 explains how the app finds things without an indexer.
 
 ### 4.1 Contracts and addresses
 
@@ -51,7 +54,7 @@ All addresses are in the deployment file:
 | Field | What it is |
 |---|---|
 | `hook` | The TickTock hook for the deployed config. Users call it directly. |
-| `factory` | Creates hooks. The app only reads its `HookCreated` events, through the indexer. |
+| `factory` | Creates hooks. The app doesn't call it. |
 | `pool` | The pool key (`currency0`, `currency1`, `fee`, `tickSpacing` = 1, `hooks`) and its `id`. |
 | `tokens.base`, `tokens.quote` | The pair as people say it: tWETH (18 decimals) priced in tUSDC (6 decimals). Which one is `currency0` depends on the addresses, so never assume. |
 | `levelSpacing`, `spreads` | The config: levels every 10 ticks (about 0.1%), spreads of 10, 20, 50, 100 and 200 ticks (about 0.1% to 2%). Read them from the file, or from `hook.config()`. |
@@ -125,36 +128,24 @@ Decode reverts with the hook's ABI (viem does this) and show these messages:
 | `InsufficientValue`, `UnexpectedValue` | The ETH sent doesn't match (native pools only). |
 | `NothingToFlip` | Nothing to flip at this level. |
 
-### 4.5 The indexer
+### 4.5 Finding things without an indexer
 
-The indexer is the Ponder app on the `offchain` branch (`offchain/indexer`, run with `npm run dev`). The owner runs it locally or on a server. Its endpoints:
+The site has no server, so it can't use the Ponder indexer on the `offchain` branch: someone would have to host it. The contracts expose enough to read everything from the chain instead.
 
-| Endpoint | Returns |
-|---|---|
-| `GET /positions/:owner` | `[{ position, group }]`: every position of an address, joined with its group |
-| `GET /book/:poolId` | Every level with liquidity, lowest first: `{ poolId, level, askLiquidity, bidLiquidity }` |
-| `POST /graphql` | Every table below, with relations. GraphiQL is at `/graphql` in a browser. |
-| `GET /status` | `{ unichain: { block: { number } } }`: the last indexed block |
-| `GET /ready` | 200 once the indexer has caught up |
+| Need | How | Calls |
+|---|---|---|
+| A user's positions | `lastGroupId()`, then `sharesOf(user, id)` for every ID from 1, in multicalls of 500. The non-zero balances are the positions, merged groups included. Then `getGroup`, `resolveGroup` and `positionOf` for those. | One per 500 groups ever created, plus one |
+| The order book | `getLevel(poolId, L)` for each level within 150 levels of the price, in one multicall: about ±16% at a 10-tick spacing. Orders further out aren't shown. | One |
+| The price | `StateView.getSlot0(poolId)` | One |
+| Recent swaps, flips and skips | `eth_getLogs` over the last 24 hours, in 50,000-block chunks | Two per day of history |
+| A position's history | `Deposit`, `Withdraw`, `GroupsMerged` and `AmountUnplaced` by group ID, and `LevelFlipped` by the strategy's two levels (all indexed), from the deployment's `startBlock`. Loaded only when the user opens it. | Two per day since the deployment |
+| Block times | Unichain makes a block every second, so a block's time is the latest block's time minus the difference in block numbers. | None |
 
-Tables (GraphQL plurals in parentheses), all defined in `offchain/indexer/ponder.schema.ts`:
+How this holds up:
 
-- **State:**
-  - `hook` (`hooks`)
-  - `pool` (`pools`): includes the price as of the last swap
-  - `level` (`levels`)
-  - `orderGroup` (`orderGroups`)
-  - `strategySlot` (`strategySlots`)
-  - `position` (`positions`)
-- **History, one row per event:** `deposit`, `withdrawal`, `flip`, `merge`, `skip`, `unplaced`, `swap`. Each row has `block`, `timestamp` and `transaction`.
-
-The data comes back like this:
-
-- **Numbers:** amounts are bigints, returned as decimal strings.
-- **Addresses and hashes:** lowercase hex.
-- **Group IDs:** they're per hook, so a group is identified by `(hook, id)`.
-
-**Freshness.** The indexer lags the chain by a few seconds. After a transaction, wait until `/status` reaches the receipt's block before refetching indexer data. Refetch chain reads right away.
+- **Rate limits.** The public endpoints meter requests per IP. Every visitor has their own IP, so the load spreads: refreshing the price and the book every few seconds costs each visitor two calls.
+- **Log ranges.** Most public endpoints refuse `eth_getLogs` over more than 1,000 blocks (dRPC's free tier: 100). publicnode allows 50,000, so it's the default for logs.
+- **Growth.** The positions scan grows with the number of groups ever created, and full history by about two calls a day. Both are fine for the testnet. Before mainnet, either add a hook view that lists a user's groups, or bring the indexer back as an optional source behind a `VITE_INDEXER_URL`.
 
 ## 5. The math the app needs
 
@@ -218,29 +209,29 @@ From `getGroup` (its `isBid` and `level`, which is `sellLevel` or `sellLevel −
 
 - **Header:** the logo, the pages, a network badge ("Unichain Sepolia testnet"), and the connect-wallet button.
 - **Wrong network:** a banner that asks to switch, with wagmi's `switchChain`.
-- **No indexer:** a banner if `/ready` fails, saying that history and discovery are unavailable. Pages still read the chain where they can.
+- **RPC trouble:** when reads fail, a note saying the public endpoint is refusing requests (usually a rate limit) and that the page retries on its own.
 - **Footer:** links to the contracts on the explorer, and to the docs.
 
 ### 6.2 Markets (`/`)
 
-The pools from the indexer (`pools`, with their `hookRow`). Each row shows:
+The pools in the deployment file. On the testnet there's one. Each row shows:
 
 - The pair, as base / quote.
 - The fee, and the spread menu.
 - The price, from `StateView`.
 - The number of levels with orders.
-- The 24-hour volume, from `swaps`.
+- The 24-hour volume, from the last day's `Swap` logs.
 
-Rows link to the pool page. On the testnet there's one pool.
+Rows link to the pool page.
 
 ### 6.3 Pool (`/pool/:poolId`)
 
 The main page.
 
 - **Header:** the pair, the price, its 24-hour change, the fee, and the spread menu.
-- **Chart:** the price over time, from `swaps`, with the user's order levels drawn as lines.
+- **Chart:** the price over time, from `Swap` logs (the last 24 hours), with the user's order levels drawn as lines.
 - **Order book:**
-  - The levels from `/book/:poolId`, as base amounts at display prices, using section 5.2.
+  - The levels from the `getLevel` window (section 4.5), as base amounts at display prices, using section 5.2.
   - Sells above the price, buys below, and the level the price is inside, with its fill percentage.
   - The user's orders highlighted.
   - Crossed levels waiting for a flip marked.
@@ -249,17 +240,16 @@ The main page.
   - **Preview:** the buy and sell prices; the starting order and which price it waits for; the profit per round trip (about `1.0001^spread − 1`, plus the pool fee on both fills); and whether the deposit joins an existing group (`slotGroup` returns non-zero) or starts one.
   - **Allowed prices:** only levels on the right side of the price. A first sell goes above it, and a first buy below. Explain why on hover.
   - **Buttons:** approve (only when the allowance is short), then deposit. Show each transaction's state and its explorer link.
-- **Activity:** recent `flips` and `swaps` on the pool, newest first.
+- **Activity:** the last day's `LevelFlipped` and `Swap` logs on the pool, newest first.
 
 ### 6.4 Portfolio (`/portfolio`)
 
-The connected address's positions, from `/positions/:owner`. For each:
+The connected address's positions, from the `sharesOf` scan (section 4.5). For each:
 
 - **Strategy:** the pair, and the buy and sell prices.
 - **Status:** as in section 5.4.
 - **Value now:** from `positionOf`, in both tokens and in quote at the current price.
-- **Round trips:** from the group's `flips`, divided by 2.
-- **Deposited:** the sum of the user's `deposits` into that group.
+- **Round trips and amount deposited:** in the position's history (section 6.5), since they need logs back to the group's creation.
 - **Withdraw:** a slider from 1% to 100% of `sharesOf(user, groupId)`, simulated to show the amounts, then `withdraw`.
 
 Merged groups:
@@ -271,7 +261,7 @@ An empty state links to the pool page.
 
 ### 6.5 Position history (a drawer, or `/position/:hook/:groupId`)
 
-The group's deposits, withdrawals, flips (with `partialFill`), merges, and `unplaced` events, with dates and transaction links. It also shows the strategy's two levels on a small price ladder.
+The group's deposits, withdrawals, flips (with `partialFill`), merges, and `AmountUnplaced` events, with dates and transaction links, from logs (section 4.5). Counting the flips on the group's path gives its round trips, and summing the user's deposits gives what they put in. It also shows the strategy's two levels on a small price ladder.
 
 ### 6.6 Testnet tools (`/testnet`)
 
@@ -284,8 +274,8 @@ These exist only on testnets, and should be hidden by a flag on mainnet:
   - Swap through the Universal Router with `exactInputSingle` from `shared/src/universalRouter.ts`.
   - Approvals: the token to Permit2, then `Permit2.approve(token, universalRouter, amount, expiration)`. `offchain/trader/src/trader.ts` does the same in code.
 - **Keeper status:**
-  - Crossed levels waiting for a flip, from the indexer's levels and the price.
-  - Recent `skips`.
+  - Crossed levels waiting for a flip, from the book window and the price.
+  - The last day's `LevelSkipped` logs.
   - A "Flip" button that calls `flipLevel(key, level)`, or `flipCrossed(key, 24)`.
 
 ### 6.7 How it works (`/about`)
@@ -301,11 +291,11 @@ A short explainer covering:
 ## 7. Behaviors that matter
 
 - **Exact prices:** show the snapped prices and the exact amounts before every signature.
-- **Values from the chain:** take a position's value from `positionOf`, never from indexer math.
+- **Values from the chain:** take a position's value from `positionOf`, never from the app's own math.
 - **Simulate everything:** if a simulation reverts, show its decoded error and don't offer to send.
 - **Network check:** check the chain ID before every write.
 - **Approvals:** default to the exact amount. Unlimited is an opt-in.
-- **Refreshing:** after each transaction, refetch the chain reads, then the indexer data once it reaches that block.
+- **Refreshing:** after each transaction, wait until the read endpoint has the receipt's block, then refetch. Unichain's public endpoint balances across nodes that lag each other (`waitForBlock` in `shared/src/rpc.ts`).
 - **Numbers:** keep amounts as `bigint` everywhere and convert only to display. Format with the token's decimals.
 - **No keys:** never store or ask for a private key. The testnet keys in `.env` belong to the scripts and bots, not the app.
 
@@ -325,7 +315,7 @@ A short explainer covering:
   - `strategyFor`'s snapping.
 - **End to end (Playwright):**
   - **The chain:** `startLocalChain` from `shared/testing` (anvil forking Unichain Sepolia, deployed and seeded by the repository's scripts).
-  - **The data:** the indexer pointed at that chain, as `offchain/indexer/test/e2e.test.ts` does.
+  - **The app:** built against that chain, with `VITE_RPC_URL` and `VITE_LOGS_RPC_URL` set to anvil, and the deployment file its scripts write. Picking that file at build time still needs an option.
   - **The wallet:** wagmi's `mock` connector with anvil's first account.
   - **The flows:**
     - Connect, and see the seeded order book.
@@ -337,10 +327,12 @@ A short explainer covering:
 
 ## 10. Order of work
 
-1. The `@ticktock/shared/browser` entry, the app skeleton, the wallet connection, the network check and the config.
-2. Section 5's math module, with its tests.
-3. The pool page: the price, the chart, and the order book.
-4. The new strategy form: preview, approve and deposit.
-5. The portfolio: positions, status, value, and withdrawals.
-6. The testnet tools: faucet, trade and keeper status.
-7. Position history, the explainer, the end-to-end tests, and CI.
+| # | Step | Status |
+|---|---|---|
+| 1 | The `@ticktock/shared/browser` entry, the app skeleton, the wallet connection, the network check, the config, and publishing to GitHub Pages | Done |
+| 2 | Section 5's math module, with its tests | Planned |
+| 3 | The pool page: the price, the chart, and the order book | Planned |
+| 4 | The new strategy form: preview, approve and deposit | Planned |
+| 5 | The portfolio: positions, status, value, and withdrawals | Planned |
+| 6 | The testnet tools: faucet, trade and keeper status | Planned |
+| 7 | Position history, the explainer, the end-to-end tests, and CI | Planned |

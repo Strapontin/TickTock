@@ -1,4 +1,5 @@
 node_modules/
 .ponder/
 indexer/generated/
+app/dist/
 *.log

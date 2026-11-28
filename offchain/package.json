@@ -1,14 +1,15 @@
 {
   "name": "ticktock-offchain",
   "private": true,
-  "description": "TickTock's off-chain services: the indexer, the keeper bot, and the testnet trader.",
+  "description": "TickTock off-chain: the indexer, the keeper bot, the testnet trader, and the web app.",
   "license": "MIT",
   "type": "module",
   "workspaces": [
     "shared",
     "indexer",
     "keeper",
-    "trader"
+    "trader",
+    "app"
   ],
   "engines": {
     "node": ">=22.12"

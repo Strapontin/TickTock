@@ -1,0 +1,54 @@
+name: pages
+
+# Builds the web app (offchain/app) and publishes it to GitHub Pages. The app is static and reads the chain
+# directly, so Pages is all it needs. One-time setup, in the repository's settings:
+# - Pages: set the source to "GitHub Actions".
+# - Environments, github-pages: allow the `frontend` branch to deploy (only the default branch can at first).
+on:
+  push:
+    branches: [frontend]
+    paths: ["offchain/app/**", "offchain/shared/**", "offchain/package-lock.json", "deployments/**", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: offchain
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: offchain/package-lock.json
+      - run: npm ci
+      - name: Build
+        run: npm run build -w @ticktock/app
+        # Optional repository variables. A key in an RPC URL ends up public in the site: use keys restricted by origin.
+        env:
+          VITE_RPC_URL: ${{ vars.VITE_RPC_URL }}
+          VITE_LOGS_RPC_URL: ${{ vars.VITE_LOGS_RPC_URL }}
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: offchain/app/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
