@@ -1,14 +1,15 @@
 import { createConfig, factory } from "ponder";
 import { getAbiItem } from "viem";
-import { loadDeployment, poolManagerAbi, tickTockFactoryAbi, tickTockHookAbi } from "@ticktock/shared";
+import { loadDeployment, poolManagerAbi, rpcUrls, tickTockFactoryAbi, tickTockHookAbi } from "@ticktock/shared";
 
 /**
  * Indexes one deployment: the factory's hooks, everything their pools do, and the swaps on the deployment's pools.
- * TICKTOCK_DEPLOYMENT picks the deployment file (default: Unichain Sepolia's), PONDER_RPC_URL the endpoint.
+ * TICKTOCK_DEPLOYMENT picks the deployment file (default: Unichain Sepolia's). PONDER_RPC_URL takes one URL or several,
+ * comma-separated, which Ponder load-balances (default: the chain's public endpoints).
  */
 const deployment = loadDeployment();
-const rpc = process.env.PONDER_RPC_URL ?? "https://sepolia.unichain.org";
-const local = /127\.0\.0\.1|localhost/.test(rpc);
+const rpc = rpcUrls(process.env.PONDER_RPC_URL, deployment.chainId);
+const local = rpc.some((url) => /127\.0\.0\.1|localhost/.test(url));
 
 export default createConfig({
   database: process.env.DATABASE_URL

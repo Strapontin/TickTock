@@ -1,19 +1,19 @@
-import { createPublicClient, createWalletClient, defineChain, type Hex, http } from "viem";
+import { createPublicClient, createWalletClient, defineChain, type Hex } from "viem";
 import { privateKeyToAccount } from "viem/accounts";
-import { loadDeployment } from "@ticktock/shared";
+import { loadDeployment, rpcUrls, transportFor } from "@ticktock/shared";
 import { createTrader } from "./trader.js";
 
 /**
  * Trades on the testnet pool until stopped. Settings, from the environment (the repository's .env is loaded):
  *   TICKTOCK_DEPLOYMENT    the deployment file (default: deployments/unichain-sepolia.json)
- *   TRADER_RPC_URL         default: the public Unichain Sepolia endpoint
+ *   TRADER_RPC_URL         one URL or several, comma-separated (default: the chain's public endpoints)
  *   TRADER_PRIVATE_KEY     falls back to PRIVATE_KEY (the testnet key); never the keeper's, they'd share nonces
  *   TRADER_INTERVAL_MS     time between trades (default 30000)
  *   TRADER_RANGE_TICKS     how far the price may wander (default 150: 15 levels of 10 ticks)
  *   TRADER_MAX_ORDERS      the largest trade, in orders (default 3)
  */
 const deployment = loadDeployment();
-const rpc = process.env.TRADER_RPC_URL ?? "https://sepolia.unichain.org";
+const urls = rpcUrls(process.env.TRADER_RPC_URL, deployment.chainId);
 const privateKey = (process.env.TRADER_PRIVATE_KEY ?? process.env.PRIVATE_KEY) as Hex | undefined;
 if (!privateKey) throw new Error("set TRADER_PRIVATE_KEY or PRIVATE_KEY");
 if (privateKey === process.env.KEEPER_PRIVATE_KEY) throw new Error("the trader and the keeper need different keys");
@@ -22,9 +22,9 @@ const chain = defineChain({
   id: deployment.chainId,
   name: `chain ${deployment.chainId}`,
   nativeCurrency: { name: "Ether", symbol: "ETH", decimals: 18 },
-  rpcUrls: { default: { http: [rpc] } },
+  rpcUrls: { default: { http: urls } },
 });
-const transport = http(rpc);
+const transport = transportFor(urls);
 const trader = createTrader({
   publicClient: createPublicClient({ chain, transport, cacheTime: 0 }),
   walletClient: createWalletClient({ chain, transport, account: privateKeyToAccount(privateKey) }),

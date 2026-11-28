@@ -16,6 +16,7 @@ import {
   stateViewAbi,
   testTokenAbi,
   universalRouterAbi,
+  waitForBlock,
 } from "@ticktock/shared";
 
 /**
@@ -49,12 +50,13 @@ export function createTrader(options: TraderOptions) {
   let anchor: number | undefined;
   let orderValues: Map<Address, bigint> | undefined;
 
-  async function tick(): Promise<number> {
+  async function tick(blockNumber?: bigint): Promise<number> {
     const [, t] = await publicClient.readContract({
       abi: stateViewAbi,
       address: d.stateView,
       functionName: "getSlot0",
       args: [d.pool.id],
+      blockNumber,
     });
     return t;
   }
@@ -74,6 +76,8 @@ export function createTrader(options: TraderOptions) {
   async function send(request: Parameters<typeof walletClient.writeContract>[0]) {
     const receipt = await publicClient.waitForTransactionReceipt({ hash: await walletClient.writeContract(request) });
     if (receipt.status !== "success") throw new Error(`${request.functionName} reverted: ${receipt.transactionHash}`);
+    // The next call must see this transaction: a lagging node would miss an approval and fail the swap's estimate.
+    await waitForBlock(publicClient, receipt.blockNumber);
     return receipt;
   }
 
@@ -109,7 +113,7 @@ export function createTrader(options: TraderOptions) {
       args: [commands, inputs, deadline],
     });
 
-    const trade = { zeroForOne, amountIn, tickBefore, tickAfter: await tick(), gasUsed: receipt.gasUsed };
+    const trade = { zeroForOne, amountIn, tickBefore, tickAfter: await tick(receipt.blockNumber), gasUsed: receipt.gasUsed };
     log({ msg: "trade", ...trade, hash: receipt.transactionHash });
     return trade;
   }

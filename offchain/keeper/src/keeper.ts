@@ -11,7 +11,14 @@ import {
   type Transport,
   type WalletClient,
 } from "viem";
-import { type PoolKey, poolManagerAbi, stateViewAbi, tickTockFactoryAbi, tickTockHookAbi } from "@ticktock/shared";
+import {
+  type PoolKey,
+  poolManagerAbi,
+  stateViewAbi,
+  tickTockFactoryAbi,
+  tickTockHookAbi,
+  waitForBlock,
+} from "@ticktock/shared";
 
 /**
  * The keeper bot (DESIGN.md section 5.3, README "Keepers"). Each run:
@@ -150,6 +157,8 @@ export function createKeeper(options: KeeperOptions) {
     }
     const hash = await walletClient.writeContract(request);
     const receipt = await publicClient.waitForTransactionReceipt({ hash });
+    // The next simulation must see this transaction.
+    await waitForBlock(publicClient, receipt.blockNumber);
     for (const l of parseEventLogs({ abi: tickTockHookAbi, logs: receipt.logs, eventName: "LevelSkipped" })) {
       queueSkipped(l.args.poolId, l.args.level);
     }

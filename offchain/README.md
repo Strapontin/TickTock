@@ -35,7 +35,7 @@ DATABASE_URL=postgres://... npm start -- --schema ticktock   # production
 | Variable | Default |
 |---|---|
 | `TICKTOCK_DEPLOYMENT` | `deployments/unichain-sepolia.json` |
-| `PONDER_RPC_URL` | `https://sepolia.unichain.org` |
+| `PONDER_RPC_URL` | One URL or several, comma-separated, load-balanced. Default: the chain's public endpoints |
 | `DATABASE_URL` | Unset: PGlite, for development only |
 
 APIs:
@@ -67,9 +67,9 @@ It loads the repository's `.env`. Settings:
 | Variable | Default |
 |---|---|
 | `TICKTOCK_DEPLOYMENT` | `deployments/unichain-sepolia.json` |
-| `KEEPER_RPC_URL` | `https://sepolia.unichain.org` |
+| `KEEPER_RPC_URL` | One URL or several, comma-separated, used in order. Default: the chain's public endpoints |
 | `KEEPER_PRIVATE_KEY` | Falls back to `PRIVATE_KEY`, the testnet key |
-| `KEEPER_POLL_MS` | 2000 |
+| `KEEPER_POLL_MS` | 5000 |
 | `KEEPER_MAX_OPS` | The factory's `maxOpsPerSwap` (at least 9) |
 | `KEEPER_MAX_GAS_PRICE_GWEI` | 1 |
 | `KEEPER_START_BLOCK` | The deployment's start block |
@@ -101,6 +101,14 @@ Each step swaps a random amount, up to `TRADER_MAX_ORDERS` orders, through the U
 - **Key:** `TRADER_PRIVATE_KEY`, falling back to `PRIVATE_KEY`. It refuses the keeper's key, since two processes sharing a key collide on nonces.
 
 `TRADER_INTERVAL_MS` sets the time between trades (default 30 s).
+
+## RPC endpoints
+
+Unichain's public endpoint limits requests per IP, and load-balances across nodes that lag each other. A node can answer from before a transaction it already confirmed. So:
+
+- **Several endpoints by default.** Without settings, every service uses four public endpoints (`shared/src/rpc.ts`). The indexer load-balances across them. The bots use one at a time and move to the next on errors, which keeps their reads on one node.
+- **The bots wait for their own transactions.** After each one, they wait until the endpoint has its block before reading or estimating again.
+- **For a soak of several days, use a provider.** Alchemy, QuickNode, dRPC and others serve Unichain Sepolia. Set `PONDER_RPC_URL`, `KEEPER_RPC_URL` and `TRADER_RPC_URL`.
 
 ## Testnet soak
 
