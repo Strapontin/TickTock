@@ -53,6 +53,6 @@ export async function waitForBlock(client: PublicClient, blockNumber: bigint, ti
   const deadline = Date.now() + timeoutMs;
   while ((await client.getBlockNumber({ cacheTime: 0 })) < blockNumber) {
     if (Date.now() > deadline) throw new Error(`the RPC hasn't reached block ${blockNumber}`);
-    await new Promise((r) => setTimeout(r, 300));
+    await new Promise((r) => setTimeout(r, 1_000)); // gently: providers meter every request
   }
 }
