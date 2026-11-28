@@ -11,14 +11,14 @@ function groupThousands(int: string): string {
 }
 
 /**
- * A raw token amount in whole tokens, rounded down: 2 decimals from 1,000 up, 4 from 1, and 4 significant digits
+ * A raw token amount in whole tokens, rounded down: 2 decimals from 100 up, 4 from 1, and 4 significant digits
  * below 1. `maxDecimals` caps the decimals shown.
  */
 export function formatAmount(raw: bigint, decimals: number, maxDecimals = 8): string {
   const negative = raw < 0n;
   const [int = "0", frac = ""] = formatUnits(negative ? -raw : raw, decimals).split(".");
   let keep: number;
-  if (int.length > 3) keep = 2;
+  if (int.length > 2) keep = 2;
   else if (int !== "0") keep = 4;
   else {
     const firstDigit = frac.search(/[1-9]/);

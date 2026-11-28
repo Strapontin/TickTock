@@ -7,6 +7,7 @@ describe("formatAmount", () => {
     expect(formatAmount(10n ** 18n, 18)).toBe("1");
     expect(formatAmount(1_234_567_890_000_000_000n, 18)).toBe("1.2345");
     expect(formatAmount(19_999n, 6)).toBe("0.01999");
+    expect(formatAmount(521_145_700n, 6)).toBe("521.14");
     expect(formatAmount(123_456_789n, 18)).toBe("<0.00000001");
     expect(formatAmount(0n, 18)).toBe("0");
     expect(formatAmount(-1_500_000n, 6)).toBe("-1.5");

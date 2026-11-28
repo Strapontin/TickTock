@@ -423,11 +423,14 @@ export function bookRows(m: Market, levels: LevelLiquidity[], sqrtPriceX96: bigi
   return rows.sort((a, b) => b.price - a.price || Number(a.isBid) - Number(b.isBid));
 }
 
-/** The levels within `radius` levels of the price, for reading the book (docs/FRONTEND.md section 4.5). */
-export function levelsAround(sqrtPriceX96: bigint, spacing: number, radius: number): number[] {
-  const center = snap(tickOfSqrt(sqrtPriceX96), spacing);
+/** The level on the grid nearest the price. */
+export function levelNear(sqrtPriceX96: bigint, spacing: number): number {
+  return snap(tickOfSqrt(sqrtPriceX96), spacing);
+}
+
+/** The levels within `radius` levels of `center`, for reading the book (docs/FRONTEND.md section 4.5). */
+export function levelsAround(center: number, spacing: number, radius: number): number[] {
   const levels: number[] = [];
   for (let i = -radius; i <= radius; i++) levels.push(center + i * spacing);
   return levels;
 }
-
