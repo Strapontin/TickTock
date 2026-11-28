@@ -3,6 +3,7 @@ import { isTestnet } from "./config";
 import { Markets } from "./pages/Markets";
 import { Pool } from "./pages/Pool";
 import { Portfolio } from "./pages/Portfolio";
+import { Testnet } from "./pages/Testnet";
 import { NotFound, Planned } from "./pages/Placeholder";
 import { matchPath, usePath } from "./router";
 
@@ -11,7 +12,7 @@ function Page({ path }: { path: string }) {
   const pool = matchPath("/pool/:poolId", path);
   if (pool) return <Pool poolId={pool.poolId!} />;
   if (path === "/portfolio") return <Portfolio />;
-  if (isTestnet && path === "/testnet") return <Planned title="Testnet tools" />;
+  if (isTestnet && path === "/testnet") return <Testnet />;
   if (path === "/about") return <Planned title="How it works" />;
   return <NotFound />;
 }
