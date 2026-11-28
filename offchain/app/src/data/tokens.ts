@@ -1,9 +1,8 @@
 import { useQuery } from "@tanstack/react-query";
-import { type Address, erc20Abi } from "viem";
+import { erc20Abi } from "viem";
 import { usePublicClient } from "wagmi";
 import { deployment } from "../config";
-
-export type Token = { address: Address; symbol: string; decimals: number };
+import type { Token } from "../lib/market";
 
 /** The pool's two tokens, in pool order (token0 has the lower address). They never change. */
 export function usePoolTokens() {
