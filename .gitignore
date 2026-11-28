@@ -1,7 +1,8 @@
 # Foundry
 cache/
 out/
-broadcast/*/31337/
+# Forge's broadcast logs. deployments/*.json is the record of each deployment.
+broadcast/
 
 # Coverage
 lcov.info

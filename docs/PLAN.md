@@ -128,7 +128,7 @@ This plan builds the contracts in [DESIGN.md](DESIGN.md) in small steps, then ta
 |---|---|---|---|
 | 9 | Merge and housekeeping | `main` | Done |
 | 10 | Fork tests on Unichain | `main` | Done |
-| 11 | Unichain Sepolia deployment | `main` | In progress |
+| 11 | Unichain Sepolia deployment | `main` | Done |
 | 12 | Indexer | `offchain` | Done |
 | 13 | Keeper bot | `offchain` | Done |
 | 14 | Testnet soak | both | In progress |
@@ -173,6 +173,12 @@ Progress:
 - Done: `script/testnet/` (`DeployTestnet`, `Seed`, `Trade`, `verify.sh`, and the test token), sharing `script/DeployBase.sol` with `Deploy` and `script/UniversalRouterSwap.sol` with the fork tests. `test/fork/TestnetScripts.t.sol` runs all three scripts on a Sepolia fork.
 - Rehearsed with real broadcasts on a local fork of Unichain Sepolia: 28 transactions, at most 7.6M gas each, about 0.00001 ETH in all at the current gas price.
 - Left: the broadcast itself, once the deployer is funded, then verification.
+
+Outcome, on 2026-11-28 (every address is in `deployments/unichain-sepolia.json`):
+- Hook [`0xa8645B596606F993A213972AcC94403B356ce860`](https://sepolia.uniscan.xyz/address/0xa8645B596606F993A213972AcC94403B356ce860), factory [`0x571668D65321626c9E760A477B72d1A8d7B5Cd86`](https://sepolia.uniscan.xyz/address/0x571668D65321626c9E760A477B72d1A8d7B5Cd86), from block 69034437.
+- The tokens, the factory, the implementation and the engine are verified on Sourcify and Blockscout.
+- Seeded with 8 asks and 8 bids around 3,000 tUSDC per tWETH. `CheckState` passes on the live pool.
+- Deploying and seeding cost about 0.00002 ETH.
 
 ### 12. Indexer
 
