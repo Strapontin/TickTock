@@ -1,13 +1,15 @@
-import { lazy, type ReactNode, Suspense } from "react";
+import { lazy, type ReactNode, Suspense, useMemo, useState } from "react";
 import { Activity } from "../components/Activity";
 import { OrderBook } from "../components/OrderBook";
+import type { PriceMarker } from "../components/PriceChart";
 import { RpcTrouble } from "../components/RpcTrouble";
+import { StrategyForm } from "../components/StrategyForm";
 import { deployment } from "../config";
 import { useHookActivity } from "../data/logs";
 import { useMarket, useOrderBook } from "../data/pool";
 import { usePoolStats } from "../data/stats";
 import { formatAmount, formatFee, formatPercent, formatPrice } from "../lib/format";
-import { spreadRatio } from "../lib/market";
+import { spreadRatio, type Strategy } from "../lib/market";
 import { NotFound } from "./Placeholder";
 
 // The chart library is the largest dependency after viem: load it only here.
@@ -32,6 +34,18 @@ function PoolPage() {
   const stats = usePoolStats(market);
   const book = useOrderBook(stats.sqrtPriceX96);
   const hookLogs = useHookActivity();
+  const [preview, setPreview] = useState<Strategy>();
+  // The strategy being set up, drawn on the chart.
+  const markers = useMemo<PriceMarker[]>(
+    () =>
+      preview
+        ? [
+            { price: preview.sellPrice, label: "sell", kind: "sell" },
+            { price: preview.buyPrice, label: "buy", kind: "buy" },
+          ]
+        : [],
+    [preview],
+  );
 
   if (!market) {
     return (
@@ -78,10 +92,11 @@ function PoolPage() {
             )}
           </div>
           <Suspense fallback={<div className="h-72" />}>
-            <PriceChart points={stats.points} />
+            <PriceChart points={stats.points} markers={markers} />
           </Suspense>
         </section>
         <div className="space-y-4 self-start lg:col-start-2 lg:row-span-2 lg:row-start-1">
+          <StrategyForm market={market} sqrtPriceX96={stats.sqrtPriceX96} onPreview={setPreview} />
           <OrderBook
             market={market}
             levels={book.data}

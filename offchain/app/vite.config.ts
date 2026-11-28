@@ -12,5 +12,6 @@ export default defineConfig({
   base: "./",
   plugins: [react(), tailwindcss()],
   server: { fs: { allow: [repoRoot] } },
-  test: { include: ["test/**/*.test.ts"] },
+  // The chain tests start anvil and deploy with forge: they take a minute, not seconds.
+  test: { include: ["test/**/*.test.ts"], testTimeout: 180_000, hookTimeout: 600_000, fileParallelism: false },
 });

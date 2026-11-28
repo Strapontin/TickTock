@@ -330,9 +330,9 @@ A short explainer covering:
 | # | Step | Status |
 |---|---|---|
 | 1 | The `@ticktock/shared/browser` entry, the app skeleton, the wallet connection, the network check, the config, and publishing to GitHub Pages | Done |
-| 2 | Section 5's math module, with its tests (`app/src/lib/market.ts`). The deposit check on a local chain comes with the end-to-end tests | Done |
+| 2 | Section 5's math module, with its tests (`app/src/lib/market.ts`) | Done |
 | 3 | The pool page: the price, the chart, the order book and the activity. Marking the user's own orders comes with the portfolio (step 5) | Done |
-| 4 | The new strategy form: preview, approve and deposit | Planned |
+| 4 | The new strategy form: preview, approve and deposit. `app/test/deposit.chain.test.ts` deposits with the form's math on a local chain and reads the group back | Done |
 | 5 | The portfolio: positions, status, value, and withdrawals | Planned |
 | 6 | The testnet tools: faucet, trade and keeper status | Planned |
 | 7 | Position history, the explainer, the end-to-end tests, and CI | Planned |
