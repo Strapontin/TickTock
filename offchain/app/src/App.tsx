@@ -1,10 +1,11 @@
 import { Layout } from "./components/Layout";
+import { About } from "./pages/About";
 import { isTestnet } from "./config";
 import { Markets } from "./pages/Markets";
 import { Pool } from "./pages/Pool";
 import { Portfolio } from "./pages/Portfolio";
 import { Testnet } from "./pages/Testnet";
-import { NotFound, Planned } from "./pages/Placeholder";
+import { NotFound } from "./pages/Placeholder";
 import { matchPath, usePath } from "./router";
 
 function Page({ path }: { path: string }) {
@@ -13,7 +14,7 @@ function Page({ path }: { path: string }) {
   if (pool) return <Pool poolId={pool.poolId!} />;
   if (path === "/portfolio") return <Portfolio />;
   if (isTestnet && path === "/testnet") return <Testnet />;
-  if (path === "/about") return <Planned title="How it works" />;
+  if (path === "/about") return <About />;
   return <NotFound />;
 }
 

@@ -335,4 +335,4 @@ A short explainer covering:
 | 4 | The new strategy form: preview, approve and deposit. `app/test/deposit.chain.test.ts` deposits with the form's math on a local chain and reads the group back | Done |
 | 5 | The portfolio: positions, status, value, and withdrawals, and the user's orders marked on the pool page. Round trips and the amount deposited come with the position history (step 7) | Done |
 | 6 | The testnet tools: faucet, trade and keeper status | Done |
-| 7 | Position history, the explainer, the end-to-end tests, and CI | Planned |
+| 7 | Position history, the explainer, the end-to-end tests, and CI. Done: the explainer, and CI (the app's typecheck, tests and build run in `offchain.yml`). Left: position history, and the Playwright runs | In progress |
