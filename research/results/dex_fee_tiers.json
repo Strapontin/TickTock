@@ -1,0 +1,139 @@
+{
+ "fetched": "2026-11-29",
+ "poolsAnalyzed": 906,
+ "tiers": {
+  "0.01": {
+   "pools": 99,
+   "medianDailyTurnover": 0.16020892942705656,
+   "medianFeeApyPct": 0.13357
+  },
+  "0.05": {
+   "pools": 127,
+   "medianDailyTurnover": 0.17573977832488158,
+   "medianFeeApyPct": 0.83838
+  },
+  "0.3": {
+   "pools": 354,
+   "medianDailyTurnover": 0.07547279392274402,
+   "medianFeeApyPct": 3.31603
+  },
+  "1.0": {
+   "pools": 233,
+   "medianDailyTurnover": 0.014709779289166676,
+   "medianFeeApyPct": 2.3542
+  }
+ },
+ "samePair": {
+  "pairsCompared": 83,
+  "lowestTierHasMostVolume": 57,
+  "medianVolumeShareOfLowestTier": 0.8457124571349772
+ },
+ "examples": {
+  "uniswap-v3 Ethereum USDC-WETH": [
+   {
+    "fee": 0.01,
+    "tvlUsd": 4444434,
+    "volumeUsd7d": 115927613.58758,
+    "turnover": 3.726253479153604,
+    "feeApyPct": 7.53394
+   },
+   {
+    "fee": 0.05,
+    "tvlUsd": 66496723,
+    "volumeUsd7d": 378523449.02942,
+    "turnover": 0.8131946356630881,
+    "feeApyPct": 4.66051
+   },
+   {
+    "fee": 0.3,
+    "tvlUsd": 44675396,
+    "volumeUsd7d": 59987361.44104,
+    "turnover": 0.19181974487715148,
+    "feeApyPct": 9.05918
+   },
+   {
+    "fee": 1.0,
+    "tvlUsd": 656530,
+    "volumeUsd7d": 115099.0336,
+    "turnover": 0.025044886122057308,
+    "feeApyPct": 2.06549
+   }
+  ],
+  "uniswap-v3 Arbitrum WETH-USDC": [
+   {
+    "fee": 0.01,
+    "tvlUsd": 91841,
+    "volumeUsd7d": 312669.73941,
+    "turnover": 0.4863525618187955,
+    "feeApyPct": 0.58419
+   },
+   {
+    "fee": 0.05,
+    "tvlUsd": 22385649,
+    "volumeUsd7d": 177881189.84781,
+    "turnover": 1.1351736351127073,
+    "feeApyPct": 5.22295
+   },
+   {
+    "fee": 0.3,
+    "tvlUsd": 3297061,
+    "volumeUsd7d": 4347878.105,
+    "turnover": 0.18838761053296516,
+    "feeApyPct": 5.389
+   },
+   {
+    "fee": 1.0,
+    "tvlUsd": 73594,
+    "volumeUsd7d": 27847.96834,
+    "turnover": 0.05405714041129129,
+    "feeApyPct": 4.37541
+   }
+  ],
+  "uniswap-v3 Ethereum WBTC-WETH": [
+   {
+    "fee": 0.01,
+    "tvlUsd": 279647,
+    "volumeUsd7d": 4913358.10503,
+    "turnover": 2.5099797270078756,
+    "feeApyPct": 3.342
+   },
+   {
+    "fee": 0.05,
+    "tvlUsd": 25167425,
+    "volumeUsd7d": 97421173.70653,
+    "turnover": 0.5529890534889559,
+    "feeApyPct": 3.45614
+   },
+   {
+    "fee": 0.3,
+    "tvlUsd": 26716494,
+    "volumeUsd7d": 3070472.25967,
+    "turnover": 0.016418280566251376,
+    "feeApyPct": 0.52798
+   }
+  ],
+  "uniswap-v4 Ethereum ETH-USDC": [
+   {
+    "fee": 0.01,
+    "tvlUsd": 966964,
+    "volumeUsd7d": 6314832.23984,
+    "turnover": 0.9329394800692832,
+    "feeApyPct": 1.49497
+   },
+   {
+    "fee": 0.05,
+    "tvlUsd": 3622624,
+    "volumeUsd7d": 10150452.08127,
+    "turnover": 0.400280178963804,
+    "feeApyPct": 2.68917
+   },
+   {
+    "fee": 0.3,
+    "tvlUsd": 8295890,
+    "volumeUsd7d": 4555957.44369,
+    "turnover": 0.07845463999453775,
+    "feeApyPct": 1.81686
+   }
+  ]
+ }
+}

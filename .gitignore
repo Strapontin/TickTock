@@ -11,3 +11,7 @@ report/
 
 # Secrets
 .env
+
+# Research price data, downloaded by research/fetch_binance.py
+research/data/
+__pycache__/

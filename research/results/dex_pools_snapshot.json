@@ -1,0 +1,9067 @@
+{
+"source": "https://yields.llama.fi/pools",
+"fetched": "2026-11-29",
+"minTvlUsd": 50000,
+"pools": [
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "PYUSD-USDS",
+"fee": 0.0,
+"tvlUsd": 100095527,
+"volumeUsd7d": 351262306.16597,
+"feeApyPct": 0.02385,
+"pool": "0899ff3d-adc8-4dae-a516-a94998db3332"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-WETH",
+"fee": 0.05,
+"tvlUsd": 66496723,
+"volumeUsd7d": 378523449.02942,
+"feeApyPct": 4.66051,
+"pool": "665dc8bc-c79d-4800-97f7-304bf368e547"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-USDT",
+"fee": 0.3,
+"tvlUsd": 57352600,
+"volumeUsd7d": 88854315.74046,
+"feeApyPct": 4.17082,
+"pool": "fc9f488e-8183-416f-a61e-4e5c571d4395"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "RLUSD-USDS",
+"fee": 0.0,
+"tvlUsd": 49999126,
+"volumeUsd7d": 277582508.46172,
+"feeApyPct": 0.32342,
+"pool": "3b22b8c3-1409-5f4b-affb-4a868ecf9a88"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDT-USDS",
+"fee": 0.0,
+"tvlUsd": 49986639,
+"volumeUsd7d": 685163748.21326,
+"feeApyPct": 0.30126,
+"pool": "f71737e5-f02e-4964-b23e-19d1a6c7a6bf"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "VOLLAR-USDT",
+"fee": 1.0,
+"tvlUsd": 46387898,
+"volumeUsd7d": 1511013900.59459,
+"feeApyPct": 9906.6771,
+"pool": "82f333d7-96a3-4275-9b30-bfe0a0bd6e34"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-WETH",
+"fee": 0.3,
+"tvlUsd": 44675396,
+"volumeUsd7d": 59987361.44104,
+"feeApyPct": 9.05918,
+"pool": "49717ee2-9808-4288-b76d-e658195b7979"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-USDT",
+"fee": 0.01,
+"tvlUsd": 33307494,
+"volumeUsd7d": 62867236.47971,
+"feeApyPct": 0.34385,
+"pool": "e737d721-f45c-40f0-9793-9f56261862b9"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "AUSD-USDC",
+"fee": 0.01,
+"tvlUsd": 30002085,
+"volumeUsd7d": 13892000.90067,
+"feeApyPct": 0.08514,
+"pool": "458a64c5-2f64-4ca6-8be7-41b8aef029eb"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WBTC-USDT",
+"fee": 0.05,
+"tvlUsd": 29544221,
+"volumeUsd7d": 284837479.59257,
+"feeApyPct": 12.79547,
+"pool": "3dd2c646-c05a-4483-98f4-d7a924a6d6d3"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WBTC-WETH",
+"fee": 0.3,
+"tvlUsd": 26716494,
+"volumeUsd7d": 3070472.25967,
+"feeApyPct": 0.52798,
+"pool": "c5599b3a-ea73-4017-a867-72eb971301d1"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WBTC-WETH",
+"fee": 0.05,
+"tvlUsd": 25167425,
+"volumeUsd7d": 97421173.70653,
+"feeApyPct": 3.45614,
+"pool": "d59a5728-d391-4989-86f6-a94e11e0eb3b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-USDC",
+"fee": 0.05,
+"tvlUsd": 22385649,
+"volumeUsd7d": 177881189.84781,
+"feeApyPct": 5.22295,
+"pool": "a14bd201-764c-40a5-86b8-2928b2461232"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WBTC-WETH",
+"fee": 0.05,
+"tvlUsd": 20775370,
+"volumeUsd7d": 130129381.31864,
+"feeApyPct": 5.18583,
+"pool": "bb7e9353-129f-4e01-b822-f4250d0abb8a"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WBTC-USDT",
+"fee": 0.3,
+"tvlUsd": 18672717,
+"volumeUsd7d": 11534753.84033,
+"feeApyPct": 2.12855,
+"pool": "2608e751-41d4-47db-9b9c-4bf3a757fc1b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WBTC-USDC",
+"fee": 0.3,
+"tvlUsd": 18358172,
+"volumeUsd7d": 18810241.24267,
+"feeApyPct": 4.90752,
+"pool": "bbecbf69-a4f7-43e3-8b72-de180d106e2c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WBTC-CIRBTC",
+"fee": 0.01,
+"tvlUsd": 17167588,
+"volumeUsd7d": 17657482.82548,
+"feeApyPct": 0.38927,
+"pool": "2b653b93-56aa-5bb1-a05e-3372e2e0fcf2"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDM-USDT",
+"fee": 0.05,
+"tvlUsd": 14742229,
+"volumeUsd7d": 4683779.87339,
+"feeApyPct": 0.00989,
+"pool": "eb21dc22-0b56-4dad-90df-331373f26d34"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WBTC-KBTC",
+"fee": 0.01,
+"tvlUsd": 12184832,
+"volumeUsd7d": 14115503.14307,
+"feeApyPct": 0.18043,
+"pool": "7b78fe2f-6f67-46ef-8a42-1e36de8d0dfc"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-USDT",
+"fee": 0.05,
+"tvlUsd": 11476491,
+"volumeUsd7d": 106957292.0993,
+"feeApyPct": 9.20605,
+"pool": "f7dd8768-77be-4f91-96d6-dd563ac23dd5"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-LINK",
+"fee": 0.3,
+"tvlUsd": 10549748,
+"volumeUsd7d": 1131517.47145,
+"feeApyPct": 1.85711,
+"pool": "46ac97f1-cb18-40ad-9ae6-b6c31981684c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "UNI-WETH",
+"fee": 0.3,
+"tvlUsd": 10130927,
+"volumeUsd7d": 7612041.15606,
+"feeApyPct": 4.21696,
+"pool": "a9ee1b5f-558b-4e1d-a467-16345e64bc25"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDT-USDF",
+"fee": 0.01,
+"tvlUsd": 10067156,
+"volumeUsd7d": 1249515.46979,
+"feeApyPct": 0.00036,
+"pool": "be43dcf6-39dd-43b1-85e8-20844c1b0e58"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "LINK-WETH",
+"fee": 0.3,
+"tvlUsd": 9952738,
+"volumeUsd7d": 7991919.43678,
+"feeApyPct": 8.13383,
+"pool": "3025b6b3-e95f-490e-ba10-540c9b1b08f9"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-USDT",
+"fee": 0.3,
+"tvlUsd": 9912093,
+"volumeUsd7d": 2916504.88585,
+"feeApyPct": 1.10261,
+"pool": "281c146e-0332-4199-ada3-e225eef1c7de"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "BTCB-WBNB",
+"fee": 0.05,
+"tvlUsd": 9068100,
+"volumeUsd7d": 24536877.85587,
+"feeApyPct": 5.91314,
+"pool": "5bec56fa-fa61-4f9e-b454-dd06df68b876"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WBTC-CBBTC",
+"fee": 0.01,
+"tvlUsd": 9003886,
+"volumeUsd7d": 74535016.23452,
+"feeApyPct": 1.84151,
+"pool": "c0bbcf6c-9454-4773-a19f-c6486484c287"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PRIME-USDC",
+"fee": 0.01,
+"tvlUsd": 9001727,
+"volumeUsd7d": 4867624.38649,
+"feeApyPct": 0.12702,
+"pool": "e17c52fd-7327-481a-9e4e-ca37474e192b"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-USDC",
+"fee": 0.3,
+"tvlUsd": 8295890,
+"volumeUsd7d": 4555957.44369,
+"feeApyPct": 1.81686,
+"pool": "a043091f-8295-44c4-b6c2-151faee0b8d1"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "OHM-SUSDS",
+"fee": 0.3,
+"tvlUsd": 8016288,
+"volumeUsd7d": 3.7747,
+"feeApyPct": 0,
+"pool": "0cc155d9-0e7f-4bdd-b07e-0a09e34b9af0"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "CIRBTC-WETH",
+"fee": 0.01,
+"tvlUsd": 7983508,
+"volumeUsd7d": 6834961.41582,
+"feeApyPct": 0.27079,
+"pool": "f52d4484-76a3-5f08-8f73-367ed0884e70"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SHFL-USDC",
+"fee": 0.3,
+"tvlUsd": 7933655,
+"volumeUsd7d": 1375587.44728,
+"feeApyPct": 2.33127,
+"pool": "e55823a3-3b38-4699-812c-fb19852d845d"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-AZTEC",
+"fee": 0.05,
+"tvlUsd": 7766570,
+"volumeUsd7d": 2435173.93926,
+"feeApyPct": 0.44596,
+"pool": "d8a6c89a-f323-4362-948d-2ceb42cfe7a6"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-WEETH",
+"fee": 0.05,
+"tvlUsd": 7679582,
+"volumeUsd7d": 1300.92634,
+"feeApyPct": 0,
+"pool": "84fb00e5-3c59-4878-8ebe-4fd601a861bd"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-ZIK",
+"fee": 0.05,
+"tvlUsd": 5955118,
+"volumeUsd7d": 17636.58603,
+"feeApyPct": 0.00804,
+"pool": "775a936e-60bb-422c-bf35-ff970356b580"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PAXG-XAUT",
+"fee": 0.01,
+"tvlUsd": 5719642,
+"volumeUsd7d": 20491672.10764,
+"feeApyPct": 0.98639,
+"pool": "0f7a6ecb-f4d9-43ea-8df9-7076f99f4ad0"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "TBTC-WBTC",
+"fee": 0.01,
+"tvlUsd": 5551061,
+"volumeUsd7d": 5658328.01449,
+"feeApyPct": 0.42714,
+"pool": "b4ef32d6-04da-400c-bd82-8342a5b094a6"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "EUROC-EURCV",
+"fee": 0.01,
+"tvlUsd": 5496113,
+"volumeUsd7d": 8863304.0363,
+"feeApyPct": 0.07242,
+"pool": "037ed84a-815a-478f-a4c8-e54f375372ea"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "ETH-WBNB",
+"fee": 0.05,
+"tvlUsd": 5260570,
+"volumeUsd7d": 25774097.45214,
+"feeApyPct": 2.74654,
+"pool": "a0a4cf75-ccd3-4ec3-a7d3-79ca59d33646"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "BOLD-USDC",
+"fee": 0.05,
+"tvlUsd": 5256233,
+"volumeUsd7d": 2450048.11452,
+"feeApyPct": 1.05574,
+"pool": "d0c42a48-871a-4e83-9ef2-b3f60b3e0e90"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "LSETH-WETH",
+"fee": 0.01,
+"tvlUsd": 5112796,
+"volumeUsd7d": 49379.39358,
+"feeApyPct": 0.00096,
+"pool": "b16b4a73-dde5-4a4d-93d3-5785c4eb4a04"
+},
+{
+"project": "uniswap-v3",
+"chain": "Avalanche",
+"symbol": "USDT-USAT",
+"fee": 0.01,
+"tvlUsd": 4995064,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "93f27686-6983-587b-aef8-b88cc4fd2a25"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "AAVE-WETH",
+"fee": 0.3,
+"tvlUsd": 4873929,
+"volumeUsd7d": 6678682.97825,
+"feeApyPct": 5.216,
+"pool": "472f422f-f809-4764-8169-b3e40e532bb3"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "CIRBTC-USDC",
+"fee": 0.01,
+"tvlUsd": 4803137,
+"volumeUsd7d": 19393226.86355,
+"feeApyPct": 0.76196,
+"pool": "93533d37-2a0a-5ae3-a69b-0be8cc4b2542"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-CBBTC",
+"fee": 0.3,
+"tvlUsd": 4711225,
+"volumeUsd7d": 124212.10557,
+"feeApyPct": 0.05154,
+"pool": "0b978e13-b787-4bac-a3db-cc5754d50cf0"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WSTETH-WETH",
+"fee": 0.01,
+"tvlUsd": 4705251,
+"volumeUsd7d": 26196755.77393,
+"feeApyPct": 2.8543,
+"pool": "ecd0c563-8aa2-423e-b8e9-d3259a316df9"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-WETH",
+"fee": 0.01,
+"tvlUsd": 4444434,
+"volumeUsd7d": 115927613.58758,
+"feeApyPct": 7.53394,
+"pool": "8b3ed515-5e6f-449a-9b64-25113cda7a29"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WBTC-USDC",
+"fee": 0.05,
+"tvlUsd": 4396584,
+"volumeUsd7d": 55472063.51535,
+"feeApyPct": 8.46333,
+"pool": "7127db96-afba-4089-8c9d-daa93c116856"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PAXG-WETH",
+"fee": 0.3,
+"tvlUsd": 4261285,
+"volumeUsd7d": 20877.59397,
+"feeApyPct": 0.01139,
+"pool": "55ca984e-eb22-4ab2-8be7-656288b2022b"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-THUSD",
+"fee": 0.01,
+"tvlUsd": 3999114,
+"volumeUsd7d": 55335.97449,
+"feeApyPct": 0.00028,
+"pool": "6f4cac8d-6c83-45f8-b400-1d8ada9e3e42"
+},
+{
+"project": "uniswap-v3",
+"chain": "Avalanche",
+"symbol": "WAVAX-USDC",
+"fee": 0.05,
+"tvlUsd": 3862009,
+"volumeUsd7d": 20864641.97388,
+"feeApyPct": 4.74805,
+"pool": "7ae7a327-9d57-4dbc-afd6-b8b2f4918d68"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-USDT",
+"fee": 0.05,
+"tvlUsd": 3838911,
+"volumeUsd7d": 19058412.52027,
+"feeApyPct": 2.87701,
+"pool": "49bdce2c-65d0-4bb7-bdc0-dc0d642317e6"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-UNI",
+"fee": 0.3,
+"tvlUsd": 3707000,
+"volumeUsd7d": 5110865.89587,
+"feeApyPct": 12.42186,
+"pool": "d375185a-a911-460d-ad17-0362508660bf"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "FIDD-USDC",
+"fee": 0.01,
+"tvlUsd": 3700090,
+"volumeUsd7d": 2822009.06395,
+"feeApyPct": 0.06096,
+"pool": "fcb584a1-61dc-4e9a-aafc-cc42b12569f9"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-RAIL",
+"fee": 1.0,
+"tvlUsd": 3689895,
+"volumeUsd7d": 240942.20755,
+"feeApyPct": 0,
+"pool": "e93c4024-939e-40a9-a198-4a28790cbb9f"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "WETH-PIKA",
+"fee": 0.05,
+"tvlUsd": 3639696,
+"volumeUsd7d": 7.19159,
+"feeApyPct": 1e-05,
+"pool": "927fbcd8-cf5a-4ca2-901d-5a37e0cf4db0"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WBTC-EVA",
+"fee": 1.0,
+"tvlUsd": 3633597,
+"volumeUsd7d": 1056725.16483,
+"feeApyPct": 11.67071,
+"pool": "53fd68b5-0f79-4b3b-9171-577e562beee4"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-USDC",
+"fee": 0.05,
+"tvlUsd": 3622624,
+"volumeUsd7d": 10150452.08127,
+"feeApyPct": 2.68917,
+"pool": "ddadea36-5269-4780-a88d-7fe99ad20d40"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "RCH-WETH",
+"fee": 0.05,
+"tvlUsd": 3586635,
+"volumeUsd7d": 10730.93421,
+"feeApyPct": 0.00133,
+"pool": "1edc8161-b61a-4c93-afdf-36c9376322b4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USD0++-USD0",
+"fee": 0.01,
+"tvlUsd": 3527027,
+"volumeUsd7d": 250276.27373,
+"feeApyPct": 0,
+"pool": "752413a7-1a7e-4d76-9f34-89568ba026ee"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "SYRUPUSDT-USDT",
+"fee": 0.08,
+"tvlUsd": 3477906,
+"volumeUsd7d": 988531.56524,
+"feeApyPct": 0.85828,
+"pool": "db5fbc78-e618-4e05-8ab2-61b7c702051b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-WEETH",
+"fee": 0.01,
+"tvlUsd": 3468594,
+"volumeUsd7d": 20818.33955,
+"feeApyPct": 0.00059,
+"pool": "7434bb67-f79a-4dc7-b3aa-1399a6193fbf"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WDOGE-WETH",
+"fee": 1.0,
+"tvlUsd": 3463879,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "afcd77c4-3900-4bd7-aae8-a8d10edea579"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-KCS",
+"fee": 0.3,
+"tvlUsd": 3433018,
+"volumeUsd7d": 123872.79055,
+"feeApyPct": 0.45238,
+"pool": "add9f7d1-74f7-49e1-b49b-5b2772776708"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "EURCV-USDC",
+"fee": 0.05,
+"tvlUsd": 3374373,
+"volumeUsd7d": 4746838.16691,
+"feeApyPct": 0.26982,
+"pool": "330fe26f-2f0e-4f15-aca1-5a7a7242bbd1"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WBTC-SOLVBTC",
+"fee": 0.05,
+"tvlUsd": 3344224,
+"volumeUsd7d": 124200.00609,
+"feeApyPct": 0.0039,
+"pool": "40769df5-74ce-4d6c-886f-ac4d5f771227"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "OHM-WETH",
+"fee": 0.3,
+"tvlUsd": 3318996,
+"volumeUsd7d": 530947.28559,
+"feeApyPct": 0.78181,
+"pool": "dea7e764-1c6a-4d51-bb35-5f428fc85b57"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-USDC",
+"fee": 0.3,
+"tvlUsd": 3297061,
+"volumeUsd7d": 4347878.105,
+"feeApyPct": 5.389,
+"pool": "94594b8f-fd0c-48c3-b760-87c8e56b64fa"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-USDT",
+"fee": 0.0,
+"tvlUsd": 3188527,
+"volumeUsd7d": 54895915.35812,
+"feeApyPct": 0.44538,
+"pool": "f75a6b08-2a18-4c2a-94a9-9a5d2785e365"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-USDT",
+"fee": 0.05,
+"tvlUsd": 3142644,
+"volumeUsd7d": 8583166.53142,
+"feeApyPct": 3.58575,
+"pool": "b3665630-8cb7-4aa0-9dfd-c2e52af27045"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "ZCHF-USDT",
+"fee": 0.01,
+"tvlUsd": 3139677,
+"volumeUsd7d": 3637158.73927,
+"feeApyPct": 0.04292,
+"pool": "fd20e294-586b-46c6-ae46-260b0940d3b4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WBTC-BTCM",
+"fee": 0.05,
+"tvlUsd": 3077953,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "b5116573-0ff8-4f1a-829f-718f91e6beba"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "INST-WETH",
+"fee": 1.0,
+"tvlUsd": 3031360,
+"volumeUsd7d": 293647.68616,
+"feeApyPct": 0.31232,
+"pool": "ab8c01f0-0586-4077-bae8-86b3e05704c3"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "GHO-USDC",
+"fee": 0.05,
+"tvlUsd": 2999096,
+"volumeUsd7d": 670712.16981,
+"feeApyPct": 1.60531,
+"pool": "e67460a7-f25d-4f9d-9e0c-79e1118f4587"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "SYRUPUSDC-USDC",
+"fee": 0.08,
+"tvlUsd": 2974917,
+"volumeUsd7d": 1651338.42366,
+"feeApyPct": 1.53344,
+"pool": "df8851f0-5b1d-4843-88fd-88468d129c78"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-WBNB",
+"fee": 0.05,
+"tvlUsd": 2906785,
+"volumeUsd7d": 68504229.49133,
+"feeApyPct": 21.00924,
+"pool": "f52993c8-fdad-40cb-adde-797b383034c5"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WBTC-BADGER",
+"fee": 0.3,
+"tvlUsd": 2903624,
+"volumeUsd7d": 3807.34447,
+"feeApyPct": 6e-05,
+"pool": "996c6ebd-5814-4d7f-970e-b8de7860c4ca"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-USDT",
+"fee": 0.0,
+"tvlUsd": 2862444,
+"volumeUsd7d": 230845354.91214,
+"feeApyPct": 2.83189,
+"pool": "396690fe-b21f-43d6-a189-1e8157069671"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "RLUSD-FXRP",
+"fee": 0.3,
+"tvlUsd": 2808810,
+"volumeUsd7d": 3170276.08773,
+"feeApyPct": 4.03179,
+"pool": "bb78714b-5da3-5298-8009-da2451208e67"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "ADI-USDC",
+"fee": 0.05,
+"tvlUsd": 2799512,
+"volumeUsd7d": 6074814.67812,
+"feeApyPct": 4.22206,
+"pool": "81cf8afe-48ec-4120-82de-16315324da42"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "CAKE-USDT",
+"fee": 0.3,
+"tvlUsd": 2790216,
+"volumeUsd7d": 3806.16864,
+"feeApyPct": 0.00548,
+"pool": "b3556e05-a1dd-45f1-ad80-b00284b9ce5a"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "UNI-WETH",
+"fee": 1.0,
+"tvlUsd": 2782907,
+"volumeUsd7d": 807.42244,
+"feeApyPct": 0.00186,
+"pool": "e6922191-75b3-4b30-8258-1a8e09bbe739"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PAXG-XAUT",
+"fee": 0.05,
+"tvlUsd": 2779243,
+"volumeUsd7d": 233575.16146,
+"feeApyPct": 0.19447,
+"pool": "be2d3040-1888-4b9a-936c-becabab6009f"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "VSN-USDC",
+"fee": 0.75,
+"tvlUsd": 2758159,
+"volumeUsd7d": 188655.30272,
+"feeApyPct": 1.93523,
+"pool": "39255c54-dab3-4f38-8bbd-951548ff7756"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "DAI-WETH",
+"fee": 0.3,
+"tvlUsd": 2733077,
+"volumeUsd7d": 2795447.2965,
+"feeApyPct": 3.53062,
+"pool": "c7a4d490-cd63-49a2-a969-61854b80344e"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-USDT",
+"fee": 0.0,
+"tvlUsd": 2716474,
+"volumeUsd7d": 12838265.59282,
+"feeApyPct": 0.19563,
+"pool": "811eb3de-8161-4920-8881-5594118cb809"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-USDFR",
+"fee": 0.04,
+"tvlUsd": 2694046,
+"volumeUsd7d": 181382.19626,
+"feeApyPct": 0.07927,
+"pool": "d1d4409d-1d90-5e62-b513-cc980b9a0ab3"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WBTC-USDT",
+"fee": 0.05,
+"tvlUsd": 2693059,
+"volumeUsd7d": 30837189.55104,
+"feeApyPct": 7.9339,
+"pool": "af3cd3a9-a9b8-483e-82c6-bf4fceb66584"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "MNT-USDE",
+"fee": 0.3,
+"tvlUsd": 2683012,
+"volumeUsd7d": 2910617.41892,
+"feeApyPct": 17.61546,
+"pool": "f3ede282-2151-4d03-84ec-063bc5daab8d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "CULT-WETH",
+"fee": 1.0,
+"tvlUsd": 2658706,
+"volumeUsd7d": 48064.62145,
+"feeApyPct": 0.25122,
+"pool": "402fc2bb-bf5e-453e-aec0-1a4cef273c03"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "MTX-USDC",
+"fee": 0.3,
+"tvlUsd": 2513523,
+"volumeUsd7d": 142311.26424,
+"feeApyPct": 0.46087,
+"pool": "13201fe0-48a2-4e06-a653-237c407fe97e"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-MUSD",
+"fee": 0.0,
+"tvlUsd": 2491647,
+"volumeUsd7d": 21254143.98247,
+"feeApyPct": 0,
+"pool": "eac3b5f8-d620-47d6-9f6c-d984d3e653c1"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "XAUT-USDT",
+"fee": 0.05,
+"tvlUsd": 2453575,
+"volumeUsd7d": 1999749.56103,
+"feeApyPct": 0.29361,
+"pool": "a8782f8d-c32b-4497-a74f-1297d807a96e"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "RLB-USDT",
+"fee": 0.3,
+"tvlUsd": 2330908,
+"volumeUsd7d": 432500.98078,
+"feeApyPct": 1.73243,
+"pool": "5aa65d8c-d0d9-45a7-84e8-d4ed40416a10"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "FRXETH-FRAX",
+"fee": 1.0,
+"tvlUsd": 2328504,
+"volumeUsd7d": 105984.99825,
+"feeApyPct": 0.7593,
+"pool": "674bdd49-b1cc-4345-b75e-5bd7df953838"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "USDC-WETH",
+"fee": 0.3,
+"tvlUsd": 2328088,
+"volumeUsd7d": 11877045.6093,
+"feeApyPct": 25.67305,
+"pool": "b2cca178-6e44-4e34-bdec-693994727bc4"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "UNI-USDC",
+"fee": 0.3,
+"tvlUsd": 2322060,
+"volumeUsd7d": 3696996.37266,
+"feeApyPct": 11.24813,
+"pool": "7344d0ac-fcec-4886-827e-5b98716735d1"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "LBTC-CBBTC",
+"fee": 0.01,
+"tvlUsd": 2303238,
+"volumeUsd7d": 10348981.48255,
+"feeApyPct": 0.59079,
+"pool": "1ae5dff2-3f5d-5f68-8699-973bb4ff5f48"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "AAVE-USDC",
+"fee": 0.3,
+"tvlUsd": 2297903,
+"volumeUsd7d": 4153372.83564,
+"feeApyPct": 8.41469,
+"pool": "e6602ff7-7ada-4120-84f0-65adeb389c1b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "FIDD-USDT",
+"fee": 0.01,
+"tvlUsd": 2240626,
+"volumeUsd7d": 2881640.64366,
+"feeApyPct": 0.15617,
+"pool": "e54f2032-9133-4a1c-87fd-13d274503034"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PAXG-USDC",
+"fee": 0.05,
+"tvlUsd": 2226077,
+"volumeUsd7d": 4591696.70232,
+"feeApyPct": 0,
+"pool": "af5844bd-59e8-4dbf-be0c-f855a860a426"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "RLUSD-USDC",
+"fee": 0.01,
+"tvlUsd": 2138780,
+"volumeUsd7d": 2739156.06356,
+"feeApyPct": 0.01482,
+"pool": "4df8be17-df55-47cf-b72b-6ef844f62200"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "RLB-USDC",
+"fee": 0.3,
+"tvlUsd": 2134790,
+"volumeUsd7d": 330511.00201,
+"feeApyPct": 1.30104,
+"pool": "aa2e7ba7-b158-4f95-900c-3a60fce9b795"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-USDT",
+"fee": 0.01,
+"tvlUsd": 2126269,
+"volumeUsd7d": 28210522.8217,
+"feeApyPct": 2.0725,
+"pool": "3a2f2faf-6423-4569-ad93-821c54cbe702"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-CTM",
+"fee": 0.0,
+"tvlUsd": 2077229,
+"volumeUsd7d": 906501.27658,
+"feeApyPct": 0,
+"pool": "908fff6a-287e-4c25-93ed-40acc4effab5"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PEPE-WETH",
+"fee": 0.3,
+"tvlUsd": 2018591,
+"volumeUsd7d": 434477.58454,
+"feeApyPct": 2.30154,
+"pool": "a673879e-cf84-4ff6-8561-f7734133bade"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WTAO-WETH",
+"fee": 1.0,
+"tvlUsd": 1992024,
+"volumeUsd7d": 1936244.46155,
+"feeApyPct": 36.06884,
+"pool": "e9440a04-578f-43b8-8c53-c44c1187183d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "ENA-SENA",
+"fee": 0.3,
+"tvlUsd": 1987457,
+"volumeUsd7d": 42.22178,
+"feeApyPct": 0,
+"pool": "7cab1c3e-b841-41c7-bce4-d8c41959bba2"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WBTC-FBTC",
+"fee": 0.3,
+"tvlUsd": 1966613,
+"volumeUsd7d": 22.6766,
+"feeApyPct": 0,
+"pool": "712d2037-a22b-4e5f-897f-ad7532a725fb"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-COMP",
+"fee": 1.0,
+"tvlUsd": 1916683,
+"volumeUsd7d": 448608.45902,
+"feeApyPct": 4.61638,
+"pool": "bcaed5c2-25c9-4041-a048-ba0607d5a64c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "EUROC-USDC",
+"fee": 0.05,
+"tvlUsd": 1898491,
+"volumeUsd7d": 3264613.58513,
+"feeApyPct": 0.19831,
+"pool": "170db696-4634-4d6b-94b8-db6608776577"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-ETF",
+"fee": 1.0,
+"tvlUsd": 1859916,
+"volumeUsd7d": 195546.76256,
+"feeApyPct": 2.75686,
+"pool": "133dcfd6-9053-4ec7-b5cf-da1bef57e805"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "XAUT-WETH",
+"fee": 0.3,
+"tvlUsd": 1854989,
+"volumeUsd7d": 3102347.47927,
+"feeApyPct": 7.61171,
+"pool": "3b727e77-2a04-4e89-873a-fb168bc88d9c"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-AAVE",
+"fee": 0.3,
+"tvlUsd": 1799896,
+"volumeUsd7d": 3582671.05855,
+"feeApyPct": 17.97414,
+"pool": "8e8812ec-9057-4940-b48f-7e27e188d29c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USD0-USDC",
+"fee": 0.01,
+"tvlUsd": 1771847,
+"volumeUsd7d": 981271.72895,
+"feeApyPct": 0.00065,
+"pool": "97bd40a6-c57e-4c32-8ee3-3fcfdc1faf9f"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "XAUT-USDT",
+"fee": 0.3,
+"tvlUsd": 1684809,
+"volumeUsd7d": 662268.18704,
+"feeApyPct": 0.283,
+"pool": "39eef5cd-0645-4cea-87d6-9e30ebe0ea6a"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "EURC-USDC",
+"fee": 0.03,
+"tvlUsd": 1603790,
+"volumeUsd7d": 8848161.43187,
+"feeApyPct": 2.01157,
+"pool": "d1b19295-a660-43ee-81ba-a7d4d3726807"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "ENA-SENA",
+"fee": 0.05,
+"tvlUsd": 1584958,
+"volumeUsd7d": 281171.22742,
+"feeApyPct": 0.03399,
+"pool": "25d006cd-edb4-4df8-849a-d0b2a6227c68"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "USDC-ZCHF",
+"fee": 0.05,
+"tvlUsd": 1570090,
+"volumeUsd7d": 639301.94043,
+"feeApyPct": 0.11193,
+"pool": "3544718f-aafa-56cf-8d75-5e05c2cc2b1c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-YNG",
+"fee": 0.3,
+"tvlUsd": 1527755,
+"volumeUsd7d": 40018.78563,
+"feeApyPct": 0.06977,
+"pool": "7b5dd19a-5d50-476e-b849-91e3eea95d5e"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "FRAX-USDC",
+"fee": 0.05,
+"tvlUsd": 1515992,
+"volumeUsd7d": 36972.2414,
+"feeApyPct": 0.00362,
+"pool": "d371fc69-9a77-4336-a129-ec79c9548266"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "BOLD-USDC",
+"fee": 0.05,
+"tvlUsd": 1419553,
+"volumeUsd7d": 267124.87346,
+"feeApyPct": 0.07311,
+"pool": "8d4931e1-b573-4802-856d-244645926b19"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "ENA-WETH",
+"fee": 0.3,
+"tvlUsd": 1417354,
+"volumeUsd7d": 1302835.22041,
+"feeApyPct": 4.0999,
+"pool": "5a7ea2ca-8651-487e-90ca-e7b06102a050"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WBTC-CBBTC",
+"fee": 0.01,
+"tvlUsd": 1403092,
+"volumeUsd7d": 8826050.66885,
+"feeApyPct": 0.35267,
+"pool": "ea24c06e-aac9-4ee8-9bf0-04f16535c632"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDT-FELY",
+"fee": 0.3,
+"tvlUsd": 1393844,
+"volumeUsd7d": 149848.32931,
+"feeApyPct": 4.74219,
+"pool": "c9dd6530-1f87-4252-b0ce-6535a0520feb"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "UNI-WETH",
+"fee": 0.05,
+"tvlUsd": 1385205,
+"volumeUsd7d": 14690207.77119,
+"feeApyPct": 10.06727,
+"pool": "dc84c3c1-ecfe-424d-a89b-f2f045b5f980"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-SOL",
+"fee": 0.3,
+"tvlUsd": 1334542,
+"volumeUsd7d": 731364.05355,
+"feeApyPct": 2.8997,
+"pool": "789a87fa-2dc5-46ac-a4f9-f382a9b508bd"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USN-SUSN",
+"fee": 0.01,
+"tvlUsd": 1333407,
+"volumeUsd7d": 41001.12075,
+"feeApyPct": 0.04103,
+"pool": "860a781d-9327-4428-9424-e54ca2f2e475"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "HEGIC-WETH",
+"fee": 0.05,
+"tvlUsd": 1329254,
+"volumeUsd7d": 3059.63284,
+"feeApyPct": 0,
+"pool": "e72b5f97-7631-4f13-a251-39d798750f6a"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "SUSDE-USDT",
+"fee": 0.01,
+"tvlUsd": 1317941,
+"volumeUsd7d": 13893029.41791,
+"feeApyPct": 1.50805,
+"pool": "1117725b-721c-40d5-9641-887209b7906c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "TBTC-WBTC",
+"fee": 0.05,
+"tvlUsd": 1313202,
+"volumeUsd7d": 4008462.47384,
+"feeApyPct": 0.31194,
+"pool": "96421b44-5695-46ff-b88f-8ef71e8f0593"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "UNIBTC-WBTC",
+"fee": 0.05,
+"tvlUsd": 1311160,
+"volumeUsd7d": 62058.03364,
+"feeApyPct": 0.00638,
+"pool": "a855fac3-6d35-4bb9-9b0b-b73820025a7c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "CHIP-USDC",
+"fee": 0.01,
+"tvlUsd": 1289888,
+"volumeUsd7d": 2736485.58945,
+"feeApyPct": 0.41646,
+"pool": "1c3ccb43-3eea-457a-8d64-ed8527455167"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-ONDO",
+"fee": 0.3,
+"tvlUsd": 1280600,
+"volumeUsd7d": 2935009.10232,
+"feeApyPct": 91.66875,
+"pool": "67958842-74c0-4d3e-b113-5e6cf83893b6"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "XAUT-USDT",
+"fee": 0.3,
+"tvlUsd": 1272891,
+"volumeUsd7d": 689193.28172,
+"feeApyPct": 0.00999,
+"pool": "6fdb798f-cde1-47f8-b5bc-260b0c36fc8f"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WMATIC-USDT",
+"fee": 0.05,
+"tvlUsd": 1271155,
+"volumeUsd7d": 21329917.24551,
+"feeApyPct": 16.86162,
+"pool": "4d6914cc-4df2-4f1a-8b89-7681721d1758"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "GROW-USDT",
+"fee": 0.3,
+"tvlUsd": 1252930,
+"volumeUsd7d": 131632.69834,
+"feeApyPct": 3.42253,
+"pool": "a5bc6c4a-e191-5de3-adaa-d53715f88b8d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "TREE-WETH",
+"fee": 0.3,
+"tvlUsd": 1243874,
+"volumeUsd7d": 99115.96447,
+"feeApyPct": 0.0733,
+"pool": "ad4acc7e-f5d4-411f-8774-7744f806cc89"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SHIBA2-WETH",
+"fee": 1.0,
+"tvlUsd": 1209492,
+"volumeUsd7d": 34896.9213,
+"feeApyPct": 0.41018,
+"pool": "0a0f10c7-ddb9-4a35-afde-f8efd8c6a8f1"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "$MBG-USDT",
+"fee": 0.3,
+"tvlUsd": 1206961,
+"volumeUsd7d": 16076.51639,
+"feeApyPct": 0,
+"pool": "07b18aa9-0850-4ca4-9ef1-5ee988d1dcc4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USN-USDT",
+"fee": 0.01,
+"tvlUsd": 1196278,
+"volumeUsd7d": 1042.39756,
+"feeApyPct": 0,
+"pool": "ff5f9bc2-741f-4e44-bd80-d81798ba22a3"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-ARB",
+"fee": 0.05,
+"tvlUsd": 1169480,
+"volumeUsd7d": 15842548.17484,
+"feeApyPct": 13.95745,
+"pool": "3e9da80c-274d-4f55-8421-7439d4ef429d"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "ZEC-USDT",
+"fee": 0.3,
+"tvlUsd": 1158573,
+"volumeUsd7d": 7276729.61511,
+"feeApyPct": 45.291,
+"pool": "9777c6f8-4447-48fe-9250-4be162a078ec"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "QQQAI-USDT",
+"fee": 0.3,
+"tvlUsd": 1156824,
+"volumeUsd7d": 21227.28551,
+"feeApyPct": 0.12151,
+"pool": "d1eb2723-93a7-460b-ad49-8ed542e00b08"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "SKY-USDC",
+"fee": 0.3,
+"tvlUsd": 1137797,
+"volumeUsd7d": 579371.00058,
+"feeApyPct": 5.28388,
+"pool": "b795ef00-5124-4072-8c19-8ac701076677"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-SPCXON",
+"fee": 0.3,
+"tvlUsd": 1132938,
+"volumeUsd7d": 1188722.05672,
+"feeApyPct": 2.87614,
+"pool": "9700cbf3-8ad8-5e0f-be42-67087a4061f7"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WPRL-USDT",
+"fee": 1.0,
+"tvlUsd": 1121012,
+"volumeUsd7d": 4081974.42294,
+"feeApyPct": 39.7308,
+"pool": "81afe4bd-7141-48be-a0c0-9556cf4cfca8"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "AIOZ-WETH",
+"fee": 1.0,
+"tvlUsd": 1116435,
+"volumeUsd7d": 42058.63025,
+"feeApyPct": 0.68068,
+"pool": "b7c4bd5c-cb8e-4317-9ee0-b9e0109bdaed"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "COMP-WETH",
+"fee": 1.0,
+"tvlUsd": 1103488,
+"volumeUsd7d": 361.06731,
+"feeApyPct": 0,
+"pool": "3f500684-b3f6-478f-ae1b-51924e6db1ee"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-METH",
+"fee": 0.05,
+"tvlUsd": 1102911,
+"volumeUsd7d": 4771479.07232,
+"feeApyPct": 0.0008,
+"pool": "05171ab2-0920-42fd-8cea-660548b9ea58"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-SIERRA",
+"fee": 0.01,
+"tvlUsd": 1090619,
+"volumeUsd7d": 433746.24953,
+"feeApyPct": 0.00049,
+"pool": "b9ee6d74-61a0-5d20-888f-99839ee40a83"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-VSN",
+"fee": 0.75,
+"tvlUsd": 1076620,
+"volumeUsd7d": 234209.06852,
+"feeApyPct": 3.37159,
+"pool": "761d4f93-d2dc-4601-a1e3-f09e62c77405"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "COMP-WETH",
+"fee": 0.3,
+"tvlUsd": 1072621,
+"volumeUsd7d": 6691.96578,
+"feeApyPct": 0.05543,
+"pool": "a0653f73-8c6b-4c01-a9bb-92bb4c872100"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "DOG-WETH",
+"fee": 0.3,
+"tvlUsd": 1062334,
+"volumeUsd7d": 2166.80513,
+"feeApyPct": 0.02081,
+"pool": "c0288de1-2d00-457c-ab70-56e3a6295dcc"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-BTCB",
+"fee": 0.05,
+"tvlUsd": 1045469,
+"volumeUsd7d": 9783666.39856,
+"feeApyPct": 8.33467,
+"pool": "6b928a97-3519-4cf4-a0e2-c91f34e719db"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USD1-WLFI",
+"fee": 0.3,
+"tvlUsd": 1041004,
+"volumeUsd7d": 3943.69403,
+"feeApyPct": 0.05524,
+"pool": "0c3e4db7-4c66-4ac6-bc78-c71f20475e6a"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-NOW",
+"fee": 0.3,
+"tvlUsd": 1037392,
+"volumeUsd7d": 40267.99379,
+"feeApyPct": 0.05429,
+"pool": "50d36d6b-f56c-4b9a-a256-7089f8b804f3"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "LON-USDC",
+"fee": 0.3,
+"tvlUsd": 1024438,
+"volumeUsd7d": 20498.06719,
+"feeApyPct": 0.25068,
+"pool": "9924c11e-fc09-4420-8248-c929a0124018"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-FET",
+"fee": 1.0,
+"tvlUsd": 1021271,
+"volumeUsd7d": 357047.71419,
+"feeApyPct": 17.23177,
+"pool": "d2869b84-0682-4bb0-8246-9d936b5fcf53"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "EUSD-USDC",
+"fee": 0.0,
+"tvlUsd": 999652,
+"volumeUsd7d": 5435462.60215,
+"feeApyPct": 0,
+"pool": "79841f80-6103-422e-bb2f-abb87769c86c"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "TURTLE-USDC",
+"fee": 0.3,
+"tvlUsd": 993347,
+"volumeUsd7d": 499357.17977,
+"feeApyPct": 5.61676,
+"pool": "8e4cbe35-598b-4a83-be52-2f18c1a3a4b6"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "NEXO-WETH",
+"fee": 0.3,
+"tvlUsd": 988551,
+"volumeUsd7d": 246554.08381,
+"feeApyPct": 3.10499,
+"pool": "bd6a0930-845b-4d5c-becd-368e7ec66ec2"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "RFD-WETH",
+"fee": 1.0,
+"tvlUsd": 976321,
+"volumeUsd7d": 7478.23548,
+"feeApyPct": 0.14656,
+"pool": "60eb38e8-3686-4b70-be8c-0e04b138e8e4"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-USDC",
+"fee": 0.01,
+"tvlUsd": 966964,
+"volumeUsd7d": 6314832.23984,
+"feeApyPct": 1.49497,
+"pool": "3ecb98f0-9dc2-40ac-9722-32d944163779"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-WLFI",
+"fee": 0.99,
+"tvlUsd": 963895,
+"volumeUsd7d": 3645166.5697,
+"feeApyPct": 1244.08785,
+"pool": "ee3c4dff-2f07-40d0-8d4e-3bdd91fe5dcd"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "UNI-USDT",
+"fee": 0.3,
+"tvlUsd": 961363,
+"volumeUsd7d": 2191055.36374,
+"feeApyPct": 10.98606,
+"pool": "eec57259-b836-4431-83cc-1306bc897a71"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "LINK-USDC",
+"fee": 0.3,
+"tvlUsd": 942193,
+"volumeUsd7d": 560215.46082,
+"feeApyPct": 7.11903,
+"pool": "ab3b3332-7a81-40ec-9857-ba5366997c6c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SKY-WETH",
+"fee": 0.3,
+"tvlUsd": 939215,
+"volumeUsd7d": 3903760.29924,
+"feeApyPct": 62.10885,
+"pool": "0238a455-cd4d-448e-9529-0d0d0beee660"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-DRV",
+"fee": 0.9,
+"tvlUsd": 932417,
+"volumeUsd7d": 2382384.23946,
+"feeApyPct": 30.5206,
+"pool": "d682fccd-d9c7-5dc5-bb8a-2024f60c95a4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "LDO-WETH",
+"fee": 0.3,
+"tvlUsd": 904566,
+"volumeUsd7d": 925221.02362,
+"feeApyPct": 27.28688,
+"pool": "2fc9c593-f66b-4d05-b474-87ebc13ce378"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "DAI-USDC",
+"fee": 0.01,
+"tvlUsd": 901982,
+"volumeUsd7d": 9552670.73508,
+"feeApyPct": 2.40385,
+"pool": "1193ef25-862b-43c1-a545-91bbb9678d30"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-PNKSTR",
+"fee": 0.0,
+"tvlUsd": 896327,
+"volumeUsd7d": 27683.44937,
+"feeApyPct": 0,
+"pool": "2fd898f9-5978-498f-9edf-39a4fb8137c9"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "QNT-USDC",
+"fee": 0.3,
+"tvlUsd": 887178,
+"volumeUsd7d": 2315274.56914,
+"feeApyPct": 14.20314,
+"pool": "6be00be4-c239-5481-a3f8-3419bb609f76"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "HERA-USDC",
+"fee": 0.3,
+"tvlUsd": 887012,
+"volumeUsd7d": 28070.6107,
+"feeApyPct": 0.08545,
+"pool": "6706c650-6950-5537-a072-b03d04093f7b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WTAO-USDC",
+"fee": 1.0,
+"tvlUsd": 886181,
+"volumeUsd7d": 751783.1194,
+"feeApyPct": 17.79967,
+"pool": "b2bbfa72-7557-48c6-aecd-3a9fb34b7c0a"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-VIBE",
+"fee": 1.0,
+"tvlUsd": 868146,
+"volumeUsd7d": 1311173.81793,
+"feeApyPct": 26.09319,
+"pool": "f820ac25-379b-5b24-b6b2-61cd0f48f3e9"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WBTC-WETH",
+"fee": 0.05,
+"tvlUsd": 865589,
+"volumeUsd7d": 2326606.54026,
+"feeApyPct": 1.49681,
+"pool": "a0588b97-12c2-4d2a-9735-24da4dde450c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "DAI-WETH",
+"fee": 0.05,
+"tvlUsd": 857484,
+"volumeUsd7d": 1431125.24675,
+"feeApyPct": 1.29794,
+"pool": "5de03d0f-15c0-4bb5-9a18-26d03339c057"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "USDC-USDT",
+"fee": 0.01,
+"tvlUsd": 856045,
+"volumeUsd7d": 13730648.00653,
+"feeApyPct": 2.75315,
+"pool": "ba3fb5f5-684e-4834-afca-d58668395b02"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "GULD-USDT",
+"fee": 0.3,
+"tvlUsd": 852753,
+"volumeUsd7d": 162662.02696,
+"feeApyPct": 3.14066,
+"pool": "6a5ac6ab-9d5b-42e0-80f9-dfb373114317"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-SHX",
+"fee": 0.3,
+"tvlUsd": 849897,
+"volumeUsd7d": 232632.63822,
+"feeApyPct": 7.05494,
+"pool": "0118c145-1731-4f14-91e1-830ea664dafc"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "DAI-USDT",
+"fee": 0.01,
+"tvlUsd": 848639,
+"volumeUsd7d": 13223772.35299,
+"feeApyPct": 0.56469,
+"pool": "802d35a2-5bae-456f-a2a9-4e1b48e0dec5"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-SYRUP",
+"fee": 1.0,
+"tvlUsd": 846531,
+"volumeUsd7d": 881387.26426,
+"feeApyPct": 33.28537,
+"pool": "d8490bb4-a01e-4f21-aaaf-15e6e953951d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDT-USDU",
+"fee": 0.01,
+"tvlUsd": 837206,
+"volumeUsd7d": 3607.78568,
+"feeApyPct": 0.00014,
+"pool": "565a0342-751a-5976-8550-065ac8f63f9b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-USDT",
+"fee": 0.01,
+"tvlUsd": 832812,
+"volumeUsd7d": 5820811.00085,
+"feeApyPct": 0.72402,
+"pool": "afc658d8-6c0b-4ac5-a46b-1bb611bf5234"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-SFI",
+"fee": 1.0,
+"tvlUsd": 830284,
+"volumeUsd7d": 22379.06799,
+"feeApyPct": 1.22249,
+"pool": "e6bc0e08-df6b-5817-ae73-f21f6c4b883c"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "KITE-USDC",
+"fee": 0.25,
+"tvlUsd": 811363,
+"volumeUsd7d": 603760.6689,
+"feeApyPct": 9.24104,
+"pool": "5cfa26c1-2678-58c3-bcb1-1d49c290d445"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "NEAR-USDC",
+"fee": 0.3,
+"tvlUsd": 793770,
+"volumeUsd7d": 1697063.93712,
+"feeApyPct": 14.31597,
+"pool": "39ef0cc9-67ff-4a00-b4ab-633225030e24"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDE-USDC",
+"fee": 0.01,
+"tvlUsd": 792384,
+"volumeUsd7d": 9328289.41333,
+"feeApyPct": 0.98049,
+"pool": "422cbad0-7a9a-45c2-abd0-27b395d4c461"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WBTC-XAUT",
+"fee": 0.3,
+"tvlUsd": 782837,
+"volumeUsd7d": 732541.63673,
+"feeApyPct": 3.3046,
+"pool": "babdbf78-8daf-4e01-8904-d52e20401c23"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-LINK",
+"fee": 0.3,
+"tvlUsd": 775284,
+"volumeUsd7d": 584750.81652,
+"feeApyPct": 6.77844,
+"pool": "cd7dd7fa-e34c-4cf0-af2b-6d13438f3852"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-USDT",
+"fee": 2.0,
+"tvlUsd": 772973,
+"volumeUsd7d": 1164.80864,
+"feeApyPct": 0.00459,
+"pool": "d3b1a737-7ca2-4ef1-805b-67cb3d514118"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-AGL",
+"fee": 0.0,
+"tvlUsd": 769088,
+"volumeUsd7d": 117040.25758,
+"feeApyPct": 0,
+"pool": "8e9e1b3a-c151-545e-bc96-659d7059d970"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDE-USDC",
+"fee": 0.0,
+"tvlUsd": 768452,
+"volumeUsd7d": 43288707.9314,
+"feeApyPct": 3.4249,
+"pool": "d6a444b3-d247-5a90-9c67-793bcb23cde0"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "ALLUO-USDT",
+"fee": 0.01,
+"tvlUsd": 759072,
+"volumeUsd7d": 342.19319,
+"feeApyPct": 0.00123,
+"pool": "68fd8fc1-c081-453c-9d7d-01f4b99d411c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PAXG-USDC",
+"fee": 0.3,
+"tvlUsd": 750455,
+"volumeUsd7d": 266990.44522,
+"feeApyPct": 4.30732,
+"pool": "459e731e-60a0-45fa-8b49-092468ab14f5"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-FOLD",
+"fee": 0.3,
+"tvlUsd": 736005,
+"volumeUsd7d": 464385.29905,
+"feeApyPct": 4.11521,
+"pool": "6887ef5f-3f5e-5739-b926-cc121caa6497"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-SPCXB",
+"fee": 0.05,
+"tvlUsd": 729249,
+"volumeUsd7d": 12912688.82998,
+"feeApyPct": 8.18987,
+"pool": "c786e58b-dd65-5cb6-b93a-a34d64c9fe90"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SERV-WETH",
+"fee": 1.0,
+"tvlUsd": 721007,
+"volumeUsd7d": 205842.25775,
+"feeApyPct": 6.35798,
+"pool": "32222246-9bc0-420b-b608-2c39dd0bb35c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-ETH+",
+"fee": 0.05,
+"tvlUsd": 720522,
+"volumeUsd7d": 11828.64291,
+"feeApyPct": 0.02391,
+"pool": "bceed234-64c8-448a-b5fa-7da3c6fc5307"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDT-KNC",
+"fee": 0.25,
+"tvlUsd": 719700,
+"volumeUsd7d": 1085.17847,
+"feeApyPct": 0.02331,
+"pool": "ba03556b-d62d-56eb-8709-d20327151d0a"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WNXM-STNXM",
+"fee": 0.05,
+"tvlUsd": 709387,
+"volumeUsd7d": 988.30911,
+"feeApyPct": 0.00304,
+"pool": "47e67b92-674b-4b3e-90c6-59184c39b2be"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "GENO-WETH",
+"fee": 1.0,
+"tvlUsd": 690875,
+"volumeUsd7d": 3744.32482,
+"feeApyPct": 0.24343,
+"pool": "715b3905-9730-4663-afd7-738f24003e94"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-USDT",
+"fee": 0.01,
+"tvlUsd": 690104,
+"volumeUsd7d": 4132833.08954,
+"feeApyPct": 2.59724,
+"pool": "0819e3de-5fa4-4ca9-9d28-2de9ad11124d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "ELON-USDC",
+"fee": 1.0,
+"tvlUsd": 675281,
+"volumeUsd7d": 2.34162,
+"feeApyPct": 0.00028,
+"pool": "1accb9af-9bb5-42d0-9787-57e282111c90"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WMATIC-SPOL",
+"fee": 0.01,
+"tvlUsd": 659465,
+"volumeUsd7d": 74401.20406,
+"feeApyPct": 0.00093,
+"pool": "383ba314-d65f-4bce-824a-10357b5bf3ba"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-WETH",
+"fee": 1.0,
+"tvlUsd": 656530,
+"volumeUsd7d": 115099.0336,
+"feeApyPct": 2.06549,
+"pool": "61d9b656-e4e8-4b6b-8659-06131995b499"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "BITCOIN-WETH",
+"fee": 0.3,
+"tvlUsd": 656479,
+"volumeUsd7d": 122162.95058,
+"feeApyPct": 1.10042,
+"pool": "50f50e9d-4720-45e7-9285-e0fccfbd946a"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-USDC.E",
+"fee": 0.05,
+"tvlUsd": 655270,
+"volumeUsd7d": 3275565.10964,
+"feeApyPct": 3.21199,
+"pool": "9fb44210-2b23-4b7d-8f2f-aba82b93843e"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-REKT",
+"fee": 0.3,
+"tvlUsd": 651018,
+"volumeUsd7d": 697797.04953,
+"feeApyPct": 3.20384,
+"pool": "86384313-4ef1-4f04-ad58-ec8a45332690"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "UNI-AAVE",
+"fee": 0.3,
+"tvlUsd": 637246,
+"volumeUsd7d": 543251.45786,
+"feeApyPct": 5.89602,
+"pool": "e602c4a6-d06f-427c-9c31-75d5f2070052"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-API3",
+"fee": 1.0,
+"tvlUsd": 613907,
+"volumeUsd7d": 58491.49685,
+"feeApyPct": 4.78571,
+"pool": "6688893b-a805-4d7a-8b46-3765ba12dabb"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "PENDLE-WETH",
+"fee": 0.3,
+"tvlUsd": 613620,
+"volumeUsd7d": 501394.83926,
+"feeApyPct": 8.28689,
+"pool": "a978c15f-c41a-433b-b02f-3434256ba66f"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-ENS",
+"fee": 0.3,
+"tvlUsd": 607756,
+"volumeUsd7d": 407225.26751,
+"feeApyPct": 5.1732,
+"pool": "fa10346f-5056-49ad-afac-9400688e44ed"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "HUNT-WETH",
+"fee": 0.3,
+"tvlUsd": 607525,
+"volumeUsd7d": 63797.06555,
+"feeApyPct": 2.78155,
+"pool": "48bf02ba-60e3-429f-af72-384a0f4f0a81"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PEAS-DAI",
+"fee": 1.0,
+"tvlUsd": 602970,
+"volumeUsd7d": 70123.40139,
+"feeApyPct": 2.8718,
+"pool": "6e4f40e1-36a5-4f86-bea5-a1781c002a45"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-CON",
+"fee": 1.2,
+"tvlUsd": 597925,
+"volumeUsd7d": 1409286.92212,
+"feeApyPct": 43.50052,
+"pool": "d7e69167-6102-55c8-907c-092aef283b05"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "DAI-USDT",
+"fee": 0.01,
+"tvlUsd": 595981,
+"volumeUsd7d": 3657269.59007,
+"feeApyPct": 0.51186,
+"pool": "3f9f64ac-2815-5751-8cd1-eaebafb38016"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SHIBA2-USDT",
+"fee": 1.0,
+"tvlUsd": 593976,
+"volumeUsd7d": 39311.54881,
+"feeApyPct": 0.83878,
+"pool": "d3bed3be-25d5-409f-bc6f-3fb2aa4b0e9a"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "BABYDOGE-WETH",
+"fee": 1.0,
+"tvlUsd": 591400,
+"volumeUsd7d": 1877.89628,
+"feeApyPct": 0.1045,
+"pool": "e3004fe1-6e4b-4011-9be2-848052c8634c"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-ADS",
+"fee": 0.01,
+"tvlUsd": 583098,
+"volumeUsd7d": 228841.03723,
+"feeApyPct": 0.10618,
+"pool": "29dfd344-45c0-4467-bf86-7b3485ce76e2"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "MCB-USDC",
+"fee": 0.3,
+"tvlUsd": 578367,
+"volumeUsd7d": 9878.7078,
+"feeApyPct": 0.01965,
+"pool": "e287090b-80e7-42d4-8b65-1e2701fa74a1"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WSTETH-WETH",
+"fee": 0.01,
+"tvlUsd": 576890,
+"volumeUsd7d": 1876800.62639,
+"feeApyPct": 2.02323,
+"pool": "2ec84b50-59e5-49e6-ab12-41e99ed32a8c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "RLB-WETH",
+"fee": 0.3,
+"tvlUsd": 573616,
+"volumeUsd7d": 506785.32704,
+"feeApyPct": 5.53099,
+"pool": "d757fc0c-e9d1-4f8c-af1a-d78e341f5f96"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SDLR-USDC",
+"fee": 0.3,
+"tvlUsd": 570625,
+"volumeUsd7d": 4746521.70393,
+"feeApyPct": 40.06931,
+"pool": "c20f9922-783f-5b95-a619-72d2ac66adcf"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "MOR-WETH",
+"fee": 0.3,
+"tvlUsd": 569665,
+"volumeUsd7d": 14608.79264,
+"feeApyPct": 0.35262,
+"pool": "44f437aa-baa7-48a7-b403-10bc0ca24500"
+},
+{
+"project": "uniswap-v3",
+"chain": "Avalanche",
+"symbol": "WETH.E-WAVAX",
+"fee": 0.05,
+"tvlUsd": 565255,
+"volumeUsd7d": 2678297.82204,
+"feeApyPct": 5.81196,
+"pool": "cf2fed69-253b-4a63-b3a4-c5011805b04a"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WBTC-USDC",
+"fee": 0.05,
+"tvlUsd": 551896,
+"volumeUsd7d": 6174825.36303,
+"feeApyPct": 6.6083,
+"pool": "7c0f68a7-5459-43a0-82ee-7a79ab1f8fb0"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WETH-INST",
+"fee": 1.0,
+"tvlUsd": 550113,
+"volumeUsd7d": 85954.87297,
+"feeApyPct": 1.34793,
+"pool": "6e54e59d-43ae-4d2c-8c87-1d8c7e71710d"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-USUAL",
+"fee": 0.9,
+"tvlUsd": 549158,
+"volumeUsd7d": 433543.42738,
+"feeApyPct": 12.88219,
+"pool": "7dd7784d-70e6-4fb5-8061-4638805637fa"
+},
+{
+"project": "uniswap-v3",
+"chain": "Celo",
+"symbol": "CELO-STCELO",
+"fee": 0.01,
+"tvlUsd": 547178,
+"volumeUsd7d": 154.42326,
+"feeApyPct": 3e-05,
+"pool": "88ada026-2f5a-4cb8-b591-4e46e32fedc5"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "CRV-USDT",
+"fee": 0.3,
+"tvlUsd": 543408,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "b1b068c5-5afe-4ee3-8296-7f477dcf924e"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-ANYONE",
+"fee": 1.0,
+"tvlUsd": 532974,
+"volumeUsd7d": 253453.74339,
+"feeApyPct": 2.78463,
+"pool": "65f92e91-63be-4595-b9ec-52206a540a0d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-CNFI",
+"fee": 1.0,
+"tvlUsd": 525102,
+"volumeUsd7d": 6138.6126,
+"feeApyPct": 0,
+"pool": "7f3fd371-e98a-443b-bee7-fdec924bfa60"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "TONCOIN-WETH",
+"fee": 1.0,
+"tvlUsd": 516435,
+"volumeUsd7d": 164027.30659,
+"feeApyPct": 2.06433,
+"pool": "bfdfd932-979c-4a12-8381-d7fa5db9b020"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "RETH-WETH",
+"fee": 0.01,
+"tvlUsd": 514528,
+"volumeUsd7d": 2577179.67232,
+"feeApyPct": 0.96329,
+"pool": "a24f24d4-c90c-4793-a97c-0332c7ff563a"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WALLET-WETH",
+"fee": 1.0,
+"tvlUsd": 514232,
+"volumeUsd7d": 45866.94774,
+"feeApyPct": 0.32747,
+"pool": "b39eb4b4-e692-4a18-a802-e127773a6563"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-WETH",
+"fee": 0.05,
+"tvlUsd": 512773,
+"volumeUsd7d": 1557784.764,
+"feeApyPct": 1.94939,
+"pool": "7755b02a-ba25-4025-85c7-77908d78c486"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "HAIR-WETH",
+"fee": 1.0,
+"tvlUsd": 509187,
+"volumeUsd7d": 30320.65373,
+"feeApyPct": 0.80349,
+"pool": "210791a3-32da-49d2-8987-eaad8ea715d7"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SHI-WETH",
+"fee": 0.3,
+"tvlUsd": 504960,
+"volumeUsd7d": 11386.33886,
+"feeApyPct": 0.05139,
+"pool": "9e666bc6-8c20-46b5-ae4a-0765724872e0"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WBTC-WETH",
+"fee": 0.3,
+"tvlUsd": 504954,
+"volumeUsd7d": 160718.47412,
+"feeApyPct": 1.11736,
+"pool": "14d11019-8d05-43b9-8ab9-f9baeb9e70fa"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-USDT",
+"fee": 0.05,
+"tvlUsd": 504895,
+"volumeUsd7d": 186686.14559,
+"feeApyPct": 0.83838,
+"pool": "40e2054c-779d-4499-845f-95b4a31277f7"
+},
+{
+"project": "uniswap-v3",
+"chain": "Avalanche",
+"symbol": "USDE-USDC",
+"fee": 0.05,
+"tvlUsd": 503864,
+"volumeUsd7d": 285524.68796,
+"feeApyPct": 1.44671,
+"pool": "e639ecd9-c243-4233-9332-82327da75257"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-RWIV",
+"fee": 0.05,
+"tvlUsd": 500144,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "206440c7-5614-4afd-bd1a-d9bc4acdcbfe"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "DAI-USDC",
+"fee": 0.05,
+"tvlUsd": 499394,
+"volumeUsd7d": 362639.27186,
+"feeApyPct": 0.00141,
+"pool": "26298be5-691a-42e6-817b-07f72e70cd4f"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-OTFY",
+"fee": 0.01,
+"tvlUsd": 499085,
+"volumeUsd7d": 74300,
+"feeApyPct": 0.11519,
+"pool": "893019dd-96dd-56bc-a1db-3ca60fae6c39"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "VSTR-WETH",
+"fee": 0.05,
+"tvlUsd": 496677,
+"volumeUsd7d": 141219.73674,
+"feeApyPct": 0.24696,
+"pool": "b5284d13-348a-404e-a57a-701883bd2c0b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "LCAI-WETH",
+"fee": 0.3,
+"tvlUsd": 494411,
+"volumeUsd7d": 103874.20674,
+"feeApyPct": 2.31964,
+"pool": "10b8f396-3ec6-47e1-9823-07c616e3bfd6"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PRD-USDT",
+"fee": 1.0,
+"tvlUsd": 488520,
+"volumeUsd7d": 16553.96641,
+"feeApyPct": 3.8004,
+"pool": "c4a7c5a4-a9b7-4eb4-8560-9e0fcd95ec27"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "QNT-WETH",
+"fee": 0.3,
+"tvlUsd": 486492,
+"volumeUsd7d": 1106274.33199,
+"feeApyPct": 8.30911,
+"pool": "2c32828c-2105-406e-b76a-57599f1dc97c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "UNI-USDC",
+"fee": 0.3,
+"tvlUsd": 485769,
+"volumeUsd7d": 24736.74818,
+"feeApyPct": 0.2143,
+"pool": "a90be228-3062-4b69-90bb-a3764351ed77"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-SOL",
+"fee": 0.3,
+"tvlUsd": 484695,
+"volumeUsd7d": 704137.41915,
+"feeApyPct": 2.84416,
+"pool": "5cc88220-1e3f-4429-8f7b-876242c0e7a9"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WVTRS-USDC",
+"fee": 0.3,
+"tvlUsd": 477468,
+"volumeUsd7d": 9200.55892,
+"feeApyPct": 0.66889,
+"pool": "e669ca11-c5a0-47cd-b658-e4e7c0ba5bc4"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "PAXG-USDC",
+"fee": 0.05,
+"tvlUsd": 477303,
+"volumeUsd7d": 18868.24132,
+"feeApyPct": 0.00582,
+"pool": "bfd87890-a901-4b9d-94c1-bf4e7e7ff654"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "ADI-WETH",
+"fee": 0.3,
+"tvlUsd": 471240,
+"volumeUsd7d": 109159.52188,
+"feeApyPct": 1.03245,
+"pool": "9b020193-6072-46d1-a429-41a4450ab275"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-AEVO",
+"fee": 0.3,
+"tvlUsd": 461040,
+"volumeUsd7d": 364969.85624,
+"feeApyPct": 9.64729,
+"pool": "1c5cb8b8-aac6-4deb-a67b-64b4e226236c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "AAVE-WETH",
+"fee": 0.05,
+"tvlUsd": 459937,
+"volumeUsd7d": 6713514.06944,
+"feeApyPct": 16.38579,
+"pool": "b9e88347-80b2-4b50-85e3-14559671da57"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "HUNT-USDT",
+"fee": 0.3,
+"tvlUsd": 457771,
+"volumeUsd7d": 37393.03414,
+"feeApyPct": 1.87118,
+"pool": "ad5a86b6-d309-4518-bd13-bd1b729c0a9f"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-USDT",
+"fee": 0.01,
+"tvlUsd": 454352,
+"volumeUsd7d": 8419589.80095,
+"feeApyPct": 2.1517,
+"pool": "5554379b-97a6-456f-9a8b-4f7da8654aad"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-01",
+"fee": 1.0,
+"tvlUsd": 452825,
+"volumeUsd7d": 204716.91401,
+"feeApyPct": 6.25321,
+"pool": "419b6dd6-12fd-4aa7-b2d9-2d9dec3a8333"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-FOLD",
+"fee": 0.3,
+"tvlUsd": 448077,
+"volumeUsd7d": 266410.31614,
+"feeApyPct": 4.27423,
+"pool": "2101fd61-4519-5fce-95ff-4b857b98014a"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "LIT-USDC",
+"fee": 0.3,
+"tvlUsd": 444073,
+"volumeUsd7d": 1202427.40154,
+"feeApyPct": 19.93837,
+"pool": "d7c365d5-c893-442a-9060-96f59901c742"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "ZAMA-USDT",
+"fee": 0.05,
+"tvlUsd": 443735,
+"volumeUsd7d": 1413060.00322,
+"feeApyPct": 4.31843,
+"pool": "fa9297a7-7620-4ad3-9d22-5cf6cbf2531a"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "ETH-BTCB",
+"fee": 0.3,
+"tvlUsd": 443502,
+"volumeUsd7d": 1630976.38735,
+"feeApyPct": 11.56748,
+"pool": "a8a67ce9-3f86-4272-a305-d4b2abd58783"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-LIT",
+"fee": 0.3,
+"tvlUsd": 443053,
+"volumeUsd7d": 1342906.57081,
+"feeApyPct": 26.47839,
+"pool": "e6358547-a080-449e-a6eb-e1a3711eb767"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "FRAX-USDC",
+"fee": 0.3,
+"tvlUsd": 442516,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "bc1af4e9-4fb5-4c61-a589-2846680a83ba"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "LINK-WETH",
+"fee": 0.05,
+"tvlUsd": 438992,
+"volumeUsd7d": 4360176.47153,
+"feeApyPct": 15.32326,
+"pool": "0dc02cd6-a7fc-48f0-8004-82960399eb5a"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "GDLR-USDC",
+"fee": 0.3,
+"tvlUsd": 434722,
+"volumeUsd7d": 3432153.46331,
+"feeApyPct": 56.10357,
+"pool": "0e4cd6b0-f34a-577e-853c-d8b7217955d4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WBTC-UNISHOP.AI",
+"fee": 1.0,
+"tvlUsd": 433541,
+"volumeUsd7d": 209.42425,
+"feeApyPct": 0.03245,
+"pool": "bea4794d-e2ba-4186-9f6d-3cca014586c8"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "METIS-WETH",
+"fee": 0.3,
+"tvlUsd": 430107,
+"volumeUsd7d": 94403.59204,
+"feeApyPct": 1.05932,
+"pool": "7d288858-94b1-4217-ad09-5992bdea59ae"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PENDLE-WETH",
+"fee": 0.3,
+"tvlUsd": 429916,
+"volumeUsd7d": 715853.91721,
+"feeApyPct": 13.83696,
+"pool": "e889bc1c-15fe-4d3b-95e7-f72b7501e0f4"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "YUSD-USDC",
+"fee": 0.01,
+"tvlUsd": 429012,
+"volumeUsd7d": 211380.23797,
+"feeApyPct": 0.16786,
+"pool": "986a0498-9cd7-4d82-ae06-d3f66f3f0fd7"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-BOLD",
+"fee": 0.3,
+"tvlUsd": 428032,
+"volumeUsd7d": 354410.82297,
+"feeApyPct": 3.77591,
+"pool": "5bf5569b-2e3c-4ee2-b587-64f52ca0efaf"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WNXM-WETH",
+"fee": 0.3,
+"tvlUsd": 424676,
+"volumeUsd7d": 135139.7815,
+"feeApyPct": 0.03058,
+"pool": "9965d9da-c995-4e31-b8de-ba431d88b16c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "NODAL-USDT",
+"fee": 1.0,
+"tvlUsd": 423150,
+"volumeUsd7d": 66693.32942,
+"feeApyPct": 3.2346,
+"pool": "c6b076a2-d197-48cd-b15a-c6a1059cac50"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SAN-WETH",
+"fee": 0.3,
+"tvlUsd": 417442,
+"volumeUsd7d": 5051.39273,
+"feeApyPct": 0,
+"pool": "66257bbe-9c73-44f8-a2b0-05a5b9fc94c5"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "LINK-USDC",
+"fee": 0.3,
+"tvlUsd": 415188,
+"volumeUsd7d": 620370.2029,
+"feeApyPct": 9.59292,
+"pool": "ff28648e-ed2e-4949-9422-eb38628bb1f6"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-STRAL",
+"fee": 0.3,
+"tvlUsd": 413356,
+"volumeUsd7d": 102.2083,
+"feeApyPct": 0,
+"pool": "e1cbd6b0-9e14-5174-bdc9-7f880b817bae"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-ETHFI",
+"fee": 0.3,
+"tvlUsd": 412826,
+"volumeUsd7d": 1302567.62703,
+"feeApyPct": 18.46695,
+"pool": "6784dfda-542b-48bd-a6aa-5dc97813a31c"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-USDT",
+"fee": 0.01,
+"tvlUsd": 412620,
+"volumeUsd7d": 913077.01134,
+"feeApyPct": 0.36942,
+"pool": "62536f41-83fa-467b-bd07-2749f94e8370"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "NIL-USDC",
+"fee": 0.3,
+"tvlUsd": 411693,
+"volumeUsd7d": 231661.37244,
+"feeApyPct": 3.99806,
+"pool": "6cf4797d-1097-4656-8e95-cfb6103fdcef"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WLFI-USDT",
+"fee": 1.0,
+"tvlUsd": 410921,
+"volumeUsd7d": 152223.9474,
+"feeApyPct": 69.34649,
+"pool": "9b8344e7-531f-436e-a025-1967bbef465e"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-INX",
+"fee": 0.25,
+"tvlUsd": 409300,
+"volumeUsd7d": 1900929.99387,
+"feeApyPct": 72.95281,
+"pool": "518e615a-2174-473f-8913-192484da7f7e"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-WOCT",
+"fee": 0.3,
+"tvlUsd": 408395,
+"volumeUsd7d": 108064.61946,
+"feeApyPct": 1.55956,
+"pool": "d81e646f-c77f-4025-bf8b-0a8976ea5a71"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "TRAC-WETH",
+"fee": 0.3,
+"tvlUsd": 408290,
+"volumeUsd7d": 932853.76016,
+"feeApyPct": 10.00312,
+"pool": "1e7880a1-6217-482e-8053-2d4cc3f71931"
+},
+{
+"project": "uniswap-v3",
+"chain": "Avalanche",
+"symbol": "BTC.B-USDC",
+"fee": 0.05,
+"tvlUsd": 407574,
+"volumeUsd7d": 2303020.24649,
+"feeApyPct": 5.93647,
+"pool": "02b0c0a6-71d5-4276-b490-2679daac9b8c"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-HUNT",
+"fee": 1.0,
+"tvlUsd": 404210,
+"volumeUsd7d": 21586.3644,
+"feeApyPct": 5.75692,
+"pool": "2694bfce-2549-4a1b-85fa-e46cbf2d9226"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PANDORA-WETH",
+"fee": 1.0,
+"tvlUsd": 403807,
+"volumeUsd7d": 77.85411,
+"feeApyPct": 0.00493,
+"pool": "f6635031-e5f8-4a99-9b46-4fd160859cf7"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "IMPT-WETH",
+"fee": 0.3,
+"tvlUsd": 403121,
+"volumeUsd7d": 355.02965,
+"feeApyPct": 0,
+"pool": "573d6b65-f98d-4952-9f45-e7f031eebcb0"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SNPAD-WETH",
+"fee": 1.0,
+"tvlUsd": 400826,
+"volumeUsd7d": 35112.4762,
+"feeApyPct": 0.93943,
+"pool": "97ed833f-8158-4e94-9ab2-86fa6199c5ff"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-KOGE",
+"fee": 0.01,
+"tvlUsd": 399364,
+"volumeUsd7d": 104.00456,
+"feeApyPct": 0,
+"pool": "8b1a3963-bc8d-4bce-89cb-9c4cd50095b9"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "XAUT-USDC",
+"fee": 0.3,
+"tvlUsd": 396354,
+"volumeUsd7d": 41662.21142,
+"feeApyPct": 0.03327,
+"pool": "eb252614-7a8e-454f-8346-60ebf50dbe62"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-JPYDF",
+"fee": 0.05,
+"tvlUsd": 391833,
+"volumeUsd7d": 93253.50157,
+"feeApyPct": 0.0808,
+"pool": "3d2e528a-1161-56d1-9c2b-f9639146a57c"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-WBNB",
+"fee": 0.01,
+"tvlUsd": 390973,
+"volumeUsd7d": 17284666.1055,
+"feeApyPct": 7.67691,
+"pool": "c065d271-b808-49c9-815c-ec75a96a4833"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WSTETH-BIC",
+"fee": 0.3,
+"tvlUsd": 390000,
+"volumeUsd7d": 2396.83589,
+"feeApyPct": 0.07399,
+"pool": "837e4537-801e-5b3b-9520-f624b663b22b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WBTC-SAITABIT",
+"fee": 1.0,
+"tvlUsd": 389250,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "dfc64d52-9b33-470a-94f4-0cfb8200348a"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "APUFF-WETH",
+"fee": 0.3,
+"tvlUsd": 386053,
+"volumeUsd7d": 941.0576,
+"feeApyPct": 0,
+"pool": "7bea7dc6-2704-4255-ab6e-cff914f129f4"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "SATO-USDT",
+"fee": 1.0,
+"tvlUsd": 384054,
+"volumeUsd7d": 8281.77359,
+"feeApyPct": 2.9116,
+"pool": "b15bfa27-2900-4362-aec1-3f9df2e88830"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-EUL",
+"fee": 1.0,
+"tvlUsd": 383349,
+"volumeUsd7d": 111591.89388,
+"feeApyPct": 23.56684,
+"pool": "5923fed9-8eab-484e-854b-9f19df22d519"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-CCBCH",
+"fee": 0.3,
+"tvlUsd": 379557,
+"volumeUsd7d": 20272.06531,
+"feeApyPct": 0,
+"pool": "44a84afc-5268-4e08-af87-72682663a37c"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "ZEC-BTCB",
+"fee": 0.3,
+"tvlUsd": 374914,
+"volumeUsd7d": 2710660.24704,
+"feeApyPct": 54.50607,
+"pool": "c9079f69-c269-4d2f-b96b-321e22f67cf8"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "DAI-HOPR",
+"fee": 1.0,
+"tvlUsd": 372944,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "37841543-2c9d-4e0a-8879-7c3c1da8ba9d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "STETH-WETH",
+"fee": 1.0,
+"tvlUsd": 371673,
+"volumeUsd7d": 17875.08463,
+"feeApyPct": 0,
+"pool": "f8931ddf-5ef0-4eb6-9ddf-718cd3f1a172"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-WOO",
+"fee": 0.3,
+"tvlUsd": 370970,
+"volumeUsd7d": 110328.28565,
+"feeApyPct": 4.24251,
+"pool": "13efeee4-02ce-42aa-9883-23be783b90b5"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-ATC",
+"fee": 0.01,
+"tvlUsd": 369630,
+"volumeUsd7d": 473519.08098,
+"feeApyPct": 0.70458,
+"pool": "98213b99-c909-4278-a8f6-eabde68430f0"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "LINK-WETH",
+"fee": 0.05,
+"tvlUsd": 366977,
+"volumeUsd7d": 4210695.52239,
+"feeApyPct": 44.99259,
+"pool": "a3ac56ac-2aa8-465d-9b11-e06e0f9d8d18"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "HLX-USDC",
+"fee": 0.3,
+"tvlUsd": 362171,
+"volumeUsd7d": 273856.45702,
+"feeApyPct": 5.10054,
+"pool": "f047a4b1-302e-4eca-98fc-929c728d6eb8"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WETH-USDT",
+"fee": 0.3,
+"tvlUsd": 361869,
+"volumeUsd7d": 226575.07269,
+"feeApyPct": 2.06405,
+"pool": "b316d495-5e1a-4104-b8fa-a1d9188bb519"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-NEWT",
+"fee": 0.3,
+"tvlUsd": 361249,
+"volumeUsd7d": 197471.88802,
+"feeApyPct": 4.96233,
+"pool": "59cb33bd-8864-4d32-860b-0895c70cbda7"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "POWR-WETH",
+"fee": 0.05,
+"tvlUsd": 359942,
+"volumeUsd7d": 156584.97451,
+"feeApyPct": 0.40633,
+"pool": "92c55c31-9892-414b-81ce-fb11470763a4"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-INJ",
+"fee": 1.0,
+"tvlUsd": 355574,
+"volumeUsd7d": 187504.72948,
+"feeApyPct": 0.96592,
+"pool": "4ab491e2-e643-5e81-8441-12710be1c65b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-MATH",
+"fee": 1.0,
+"tvlUsd": 354265,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "b2c273b6-8aa3-46bf-a1e7-886a25172cd7"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "INST-WETH",
+"fee": 0.3,
+"tvlUsd": 352839,
+"volumeUsd7d": 160714.62706,
+"feeApyPct": 0.87793,
+"pool": "91075e50-5155-44e4-a32e-3d2b137ee284"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-RNG",
+"fee": 0.3,
+"tvlUsd": 352039,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "fe449b5c-b996-40ea-84f9-9e1f625a8979"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "BTM-USDT",
+"fee": 0.05,
+"tvlUsd": 350309,
+"volumeUsd7d": 3072.18611,
+"feeApyPct": 0.02047,
+"pool": "7faf1b88-7eb9-418b-948c-d31e2f9c6232"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-WLFI",
+"fee": 1.0,
+"tvlUsd": 347868,
+"volumeUsd7d": 1412.60916,
+"feeApyPct": 0.12075,
+"pool": "5503962d-c7b8-48e8-ab42-19ab1bea4190"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "YNG-WETH",
+"fee": 0.3,
+"tvlUsd": 347572,
+"volumeUsd7d": 35100.73071,
+"feeApyPct": 0.30589,
+"pool": "1d4a3ec7-b725-4281-9013-638bb81ced9d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-SLVON",
+"fee": 1.0,
+"tvlUsd": 344824,
+"volumeUsd7d": 118826.17321,
+"feeApyPct": 0.36546,
+"pool": "0b2a914c-4a73-494b-9c85-ce53820b1382"
+},
+{
+"project": "uniswap-v3",
+"chain": "Avalanche",
+"symbol": "USDT-USDC",
+"fee": 0.01,
+"tvlUsd": 341788,
+"volumeUsd7d": 722791.46468,
+"feeApyPct": 0.02703,
+"pool": "dc781ab7-eb0e-4313-aac9-fa1c365f0fdb"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "LINK-SDL",
+"fee": 1.0,
+"tvlUsd": 340929,
+"volumeUsd7d": 16489.51888,
+"feeApyPct": 0,
+"pool": "6a276d5c-349b-4fc0-a501-c56f9127c87f"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-SURE",
+"fee": 0.3,
+"tvlUsd": 339454,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "e7b68066-17e2-47ea-beac-4501dda37557"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-KIT",
+"fee": 1.0,
+"tvlUsd": 337567,
+"volumeUsd7d": 3528.16625,
+"feeApyPct": 0.12296,
+"pool": "fa445f86-e81e-403f-91a1-7330f0b1a9b7"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "MPS-USDC",
+"fee": 1.0,
+"tvlUsd": 335785,
+"volumeUsd7d": 7491.178,
+"feeApyPct": 0,
+"pool": "49bef53c-d221-4053-a36b-ce54aa260c6a"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-CRO",
+"fee": 1.0,
+"tvlUsd": 334297,
+"volumeUsd7d": 130778.33832,
+"feeApyPct": 2.3542,
+"pool": "b71f50a6-9744-4399-9578-70cdbfd00808"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "LIT-WETH",
+"fee": 1.0,
+"tvlUsd": 333635,
+"volumeUsd7d": 708890.18347,
+"feeApyPct": 56.30792,
+"pool": "3e009966-024d-4666-86aa-e97ad8eab868"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "USDT-MIM",
+"fee": 0.05,
+"tvlUsd": 333197,
+"volumeUsd7d": 0.01416,
+"feeApyPct": 0,
+"pool": "4e65a45b-7bd9-4268-b8cd-3b0a0f764b4d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "LQTY-WETH",
+"fee": 0.3,
+"tvlUsd": 331670,
+"volumeUsd7d": 328549.72306,
+"feeApyPct": 17.22931,
+"pool": "0d91ce59-256a-4b7a-a156-357a8df9cc32"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ENA-USDC",
+"fee": 0.3,
+"tvlUsd": 328339,
+"volumeUsd7d": 10791.4108,
+"feeApyPct": 0.25762,
+"pool": "381d7ca9-8c11-4091-90fe-165c34c739ff"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "MRF-WETH",
+"fee": 1.0,
+"tvlUsd": 327305,
+"volumeUsd7d": 7810.93345,
+"feeApyPct": 0.0019,
+"pool": "59859e12-07e7-485c-bda6-582f95c28896"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDT-H",
+"fee": 0.25,
+"tvlUsd": 324418,
+"volumeUsd7d": 693159.19789,
+"feeApyPct": 13.86609,
+"pool": "1ff3b58f-7c2a-5b80-822a-9c957f02663b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "PENDLE-USDT",
+"fee": 0.3,
+"tvlUsd": 323336,
+"volumeUsd7d": 333278.51285,
+"feeApyPct": 5.49612,
+"pool": "18f93685-c199-44e7-8e25-154781d0a575"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "MET-WETH",
+"fee": 1.0,
+"tvlUsd": 322438,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "ac07786b-d316-4ce9-9b48-cc36e18604e0"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WETH-AAVE",
+"fee": 0.3,
+"tvlUsd": 320220,
+"volumeUsd7d": 824850.18198,
+"feeApyPct": 6.872,
+"pool": "3556c2a8-b3dc-41ff-b0ff-28fcf07b6832"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-WETH",
+"fee": 0.05,
+"tvlUsd": 318776,
+"volumeUsd7d": 3773551.05897,
+"feeApyPct": 7.90607,
+"pool": "6771b2a4-3e1c-49d3-86cb-9e06ee24f991"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "NEAR-WETH",
+"fee": 1.0,
+"tvlUsd": 316901,
+"volumeUsd7d": 227199.22233,
+"feeApyPct": 20.43881,
+"pool": "50e5df26-3e32-4de1-9a99-f966e10865f6"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "WBNB-UNI",
+"fee": 0.3,
+"tvlUsd": 314046,
+"volumeUsd7d": 1310237.67179,
+"feeApyPct": 71.76449,
+"pool": "543d8a47-d4a8-471f-874a-212acef8b1e8"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDE-USDT",
+"fee": 0.0,
+"tvlUsd": 313321,
+"volumeUsd7d": 682588.2472,
+"feeApyPct": 0.31322,
+"pool": "fc8a754a-a8da-48db-aa47-4485d15dbc75"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-UNI",
+"fee": 0.3,
+"tvlUsd": 312896,
+"volumeUsd7d": 531985.10992,
+"feeApyPct": 9.14485,
+"pool": "eb782bdd-b9a5-4522-914d-285049ce9e9f"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "XRP-USDT",
+"fee": 0.3,
+"tvlUsd": 310448,
+"volumeUsd7d": 548300.81714,
+"feeApyPct": 6.31812,
+"pool": "e8d19139-6a5c-4e51-b3f5-a4230b65a871"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "ARC-WETH",
+"fee": 0.3,
+"tvlUsd": 309183,
+"volumeUsd7d": 27.32243,
+"feeApyPct": 0.00232,
+"pool": "d68f716b-d900-45f5-9ad7-1d84d3532937"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-XAUT",
+"fee": 0.3,
+"tvlUsd": 308254,
+"volumeUsd7d": 779694.07423,
+"feeApyPct": 4.51781,
+"pool": "84614aba-7e06-4b6c-85b9-6189d2fcf807"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "XAUT-USDT",
+"fee": 0.04,
+"tvlUsd": 307556,
+"volumeUsd7d": 26569.88688,
+"feeApyPct": 0.01564,
+"pool": "4abaf90d-4f99-4e34-aea8-3ffafb7475c7"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "BOTTO-WETH",
+"fee": 1.0,
+"tvlUsd": 307530,
+"volumeUsd7d": 608.49361,
+"feeApyPct": 0,
+"pool": "cedb1cd2-ecd9-4b76-ae63-6d6f95a81578"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-NCR",
+"fee": 0.05,
+"tvlUsd": 305758,
+"volumeUsd7d": 389.11181,
+"feeApyPct": 0.00104,
+"pool": "247150e5-6e30-4c32-9c58-bf45ef62dd8f"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "UNISHOP.AI-USDT",
+"fee": 1.0,
+"tvlUsd": 305564,
+"volumeUsd7d": 830.51862,
+"feeApyPct": 0.27336,
+"pool": "ec6dffcd-9e62-4e8f-afae-ba998b7c4b69"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "FDUSD-USDT",
+"fee": 0.01,
+"tvlUsd": 303011,
+"volumeUsd7d": 35578.30618,
+"feeApyPct": 0.03219,
+"pool": "a363b61e-3d78-4eb9-b3b6-af2c06ab63b7"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PIN-WETH",
+"fee": 1.0,
+"tvlUsd": 301320,
+"volumeUsd7d": 32644.84711,
+"feeApyPct": 7.85426,
+"pool": "e10173b8-0307-4837-abd6-125f87c052fd"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "ALBRH-USDC",
+"fee": 0.3,
+"tvlUsd": 300652,
+"volumeUsd7d": 426732.30019,
+"feeApyPct": 19.08269,
+"pool": "1108492f-5318-542d-9f35-2defe05b4ab6"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-1INCH",
+"fee": 1.0,
+"tvlUsd": 298021,
+"volumeUsd7d": 1909.48641,
+"feeApyPct": 0.21498,
+"pool": "9337a681-156f-4ee5-91f0-84ad73b26c32"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "KROM-WETH",
+"fee": 0.3,
+"tvlUsd": 297861,
+"volumeUsd7d": 147.60256,
+"feeApyPct": 0.0053,
+"pool": "d3d6eb6a-4bf9-4a16-947f-6ce7d5399959"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-VULT",
+"fee": 1.0,
+"tvlUsd": 297779,
+"volumeUsd7d": 676.23461,
+"feeApyPct": 0.42036,
+"pool": "bbfcf63d-1673-4f04-81d9-d8f2f41d819c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "PGOLD-USDT",
+"fee": 0.3,
+"tvlUsd": 296254,
+"volumeUsd7d": 126.10334,
+"feeApyPct": 0,
+"pool": "b4be06c4-0c13-407d-aa67-7b552860af28"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-GRT",
+"fee": 0.3,
+"tvlUsd": 295362,
+"volumeUsd7d": 196268.57924,
+"feeApyPct": 2.33318,
+"pool": "6f2ec10e-003b-47d5-9e58-a55ae5ef6497"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SNT-WETH",
+"fee": 0.3,
+"tvlUsd": 292070,
+"volumeUsd7d": 196752.14069,
+"feeApyPct": 4.9022,
+"pool": "4fa22b31-c3c9-453b-bdaf-9bea60985d01"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "UNCX-WETH",
+"fee": 0.3,
+"tvlUsd": 290413,
+"volumeUsd7d": 85.49476,
+"feeApyPct": 0.01562,
+"pool": "96d547e7-441d-426d-8261-fe41f45b98ba"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SSV-WETH",
+"fee": 0.3,
+"tvlUsd": 287226,
+"volumeUsd7d": 1061820.02287,
+"feeApyPct": 34.45421,
+"pool": "78019537-31a3-49da-99b4-0a570b084c46"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "ELON-SFI",
+"fee": 1.0,
+"tvlUsd": 285993,
+"volumeUsd7d": 15179.18738,
+"feeApyPct": 3.76699,
+"pool": "57a26552-1978-5462-be39-f7d30fb813b3"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "FPI-FRAX",
+"fee": 0.3,
+"tvlUsd": 282582,
+"volumeUsd7d": 74.79422,
+"feeApyPct": 0,
+"pool": "09cb35f7-6a06-49e2-8d85-28567efbe3b1"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "1INCH-WETH",
+"fee": 1.0,
+"tvlUsd": 281531,
+"volumeUsd7d": 3158.21449,
+"feeApyPct": 1.88369,
+"pool": "b40a9869-ec18-453b-a973-e8b603e8c730"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-COW",
+"fee": 0.3,
+"tvlUsd": 281529,
+"volumeUsd7d": 148529.52948,
+"feeApyPct": 4.51261,
+"pool": "3dc6640f-d845-45dd-a891-f4dd46d676af"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-DFIUSD",
+"fee": 0.01,
+"tvlUsd": 279982,
+"volumeUsd7d": 49653.50421,
+"feeApyPct": 0.00552,
+"pool": "0c37d0c2-9e69-4f9d-b0d7-a0b2aadc43fb"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WBTC-WETH",
+"fee": 0.01,
+"tvlUsd": 279647,
+"volumeUsd7d": 4913358.10503,
+"feeApyPct": 3.342,
+"pool": "cf56d05a-7b22-469a-9728-9f04d26d9be5"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-USDC",
+"fee": 0.01,
+"tvlUsd": 278942,
+"volumeUsd7d": 459618.11992,
+"feeApyPct": 0.37189,
+"pool": "490d8825-a5af-405a-9c72-4e100b18b0c0"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "CRV-WETH",
+"fee": 0.3,
+"tvlUsd": 277790,
+"volumeUsd7d": 269552.62245,
+"feeApyPct": 6.31058,
+"pool": "415084d5-948c-4a27-a596-3ed9319f8a24"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "UNI-WBTC",
+"fee": 0.3,
+"tvlUsd": 277030,
+"volumeUsd7d": 270236.15574,
+"feeApyPct": 7.4437,
+"pool": "59a2aa0c-b5d5-45b3-a219-8a51ba73858c"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "WETH-DAI",
+"fee": 0.3,
+"tvlUsd": 273955,
+"volumeUsd7d": 141189.8017,
+"feeApyPct": 2.08337,
+"pool": "f99f0504-ebb5-4b0e-a9f5-adcff27b9b54"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WBTC-TBTC",
+"fee": 0.05,
+"tvlUsd": 273824,
+"volumeUsd7d": 288316.34176,
+"feeApyPct": 0.18465,
+"pool": "f0e3e18f-fa0a-457e-b3d2-6ce74551c39e"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-LSK",
+"fee": 0.3,
+"tvlUsd": 272219,
+"volumeUsd7d": 462666.69417,
+"feeApyPct": 6.06881,
+"pool": "b9887f2f-8d21-4c7f-8265-798b7748766c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-USDT",
+"fee": 1.0,
+"tvlUsd": 271823,
+"volumeUsd7d": 15631.19413,
+"feeApyPct": 0.66661,
+"pool": "da0cfe35-c566-4956-8c11-f1b68a5d6676"
+},
+{
+"project": "uniswap-v3",
+"chain": "Avalanche",
+"symbol": "BTC.B-USDC",
+"fee": 0.3,
+"tvlUsd": 270695,
+"volumeUsd7d": 29383.97813,
+"feeApyPct": 0.31464,
+"pool": "b03fe15c-c70f-4aec-a561-17536444c9bf"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "LINK-WETH",
+"fee": 0.3,
+"tvlUsd": 270458,
+"volumeUsd7d": 190850.15392,
+"feeApyPct": 5.44883,
+"pool": "51fad72e-394a-43bf-9b20-373227b38afd"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "MOONEY-WETH",
+"fee": 1.0,
+"tvlUsd": 268938,
+"volumeUsd7d": 271.00536,
+"feeApyPct": 0.00907,
+"pool": "1373820d-20f9-480b-8030-56576348eae8"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "GEOD-USDT",
+"fee": 0.3,
+"tvlUsd": 268079,
+"volumeUsd7d": 418291.33914,
+"feeApyPct": 22.26275,
+"pool": "ba905104-5086-4740-a862-af12d1229f07"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "USDC-GMX",
+"fee": 1.0,
+"tvlUsd": 264721,
+"volumeUsd7d": 53282.20188,
+"feeApyPct": 5.52541,
+"pool": "7df9a60c-61eb-4708-a5a4-613275ddf3f9"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-FWA",
+"fee": 0.0,
+"tvlUsd": 264086,
+"volumeUsd7d": 146309.90018,
+"feeApyPct": 0,
+"pool": "79f61c56-85e0-5248-aa73-ada24ca485fd"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "POPG-USDT",
+"fee": 0.3,
+"tvlUsd": 264082,
+"volumeUsd7d": 36.40238,
+"feeApyPct": 0.01258,
+"pool": "6124706a-0ea8-473c-83a8-2dfb89ca5fd2"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "MAKA-USDT",
+"fee": 0.3,
+"tvlUsd": 263354,
+"volumeUsd7d": 7385.87545,
+"feeApyPct": 0.06878,
+"pool": "4b1a3bc2-cab0-5463-a663-83a08e28c517"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ESP-USDC",
+"fee": 1.0,
+"tvlUsd": 262720,
+"volumeUsd7d": 94763.49698,
+"feeApyPct": 49.18016,
+"pool": "0db42fb8-7518-4f3e-ae69-1312cb1624e4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "MET-USDC",
+"fee": 0.3,
+"tvlUsd": 262386,
+"volumeUsd7d": 10597.30087,
+"feeApyPct": 1.11986,
+"pool": "6bfd0dbd-139a-4f5a-890a-0638a6a17df8"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "SKY-USDS",
+"fee": 0.25,
+"tvlUsd": 260528,
+"volumeUsd7d": 582540.39084,
+"feeApyPct": 57.16088,
+"pool": "56e9bbbb-d3e3-588f-a2ba-ce05bd294e17"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-DAI",
+"fee": 0.3,
+"tvlUsd": 259183,
+"volumeUsd7d": 40734.33947,
+"feeApyPct": 0.67364,
+"pool": "8b308db5-44cf-477b-8432-9c38abdabb89"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "PLUME-USDC",
+"fee": 1.0,
+"tvlUsd": 259069,
+"volumeUsd7d": 52405.69105,
+"feeApyPct": 0.52616,
+"pool": "e456b975-718c-43b1-9e61-66e3b44b3375"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "ATH-WETH",
+"fee": 0.3,
+"tvlUsd": 250947,
+"volumeUsd7d": 198471.44136,
+"feeApyPct": 5.48484,
+"pool": "493c9c8a-712d-432b-8fe1-6d671c517d42"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "USDC-ZCHF",
+"fee": 0.01,
+"tvlUsd": 250734,
+"volumeUsd7d": 122273.32133,
+"feeApyPct": 0.01633,
+"pool": "594cb408-4201-5ce9-bbf4-4dde49cfa675"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WBTC-USDC",
+"fee": 0.3,
+"tvlUsd": 250590,
+"volumeUsd7d": 282572.01616,
+"feeApyPct": 6.72666,
+"pool": "71e38ce6-656a-412c-b5b2-7443d37a082e"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "TRG-WETH",
+"fee": 0.3,
+"tvlUsd": 249713,
+"volumeUsd7d": 756.62833,
+"feeApyPct": 0.02791,
+"pool": "3703ccf3-951b-4527-b7aa-b171ae490988"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WTAO-WETH",
+"fee": 0.3,
+"tvlUsd": 249040,
+"volumeUsd7d": 333591.21697,
+"feeApyPct": 5.4203,
+"pool": "e58126b8-6e4b-406b-bcbb-53a5ea5284bf"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WBTC-LBTC",
+"fee": 0.01,
+"tvlUsd": 247619,
+"volumeUsd7d": 2509304.40415,
+"feeApyPct": 2.97551,
+"pool": "039b3dbb-49cf-43af-af77-6ed79e572c83"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-RED",
+"fee": 1.0,
+"tvlUsd": 247553,
+"volumeUsd7d": 54853.99883,
+"feeApyPct": 29.53992,
+"pool": "1156f9c3-a099-4ff6-993c-e5afe00a16b1"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SEED-WETH",
+"fee": 0.05,
+"tvlUsd": 246356,
+"volumeUsd7d": 504.36377,
+"feeApyPct": 0.02802,
+"pool": "92fefeff-c378-42bb-b9d2-810b0e2929fd"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-EIGEN",
+"fee": 0.3,
+"tvlUsd": 242149,
+"volumeUsd7d": 18041.21573,
+"feeApyPct": 0.83059,
+"pool": "1b12d383-6ca1-4047-bae1-28c9c58f04ac"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-SKY",
+"fee": 0.3,
+"tvlUsd": 241584,
+"volumeUsd7d": 1301596.92721,
+"feeApyPct": 63.24455,
+"pool": "354af3af-3b33-4b0d-a17a-f39a1b46e905"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "QQQB-USDC",
+"fee": 0.3,
+"tvlUsd": 241502,
+"volumeUsd7d": 382679.20806,
+"feeApyPct": 3.51254,
+"pool": "62175cdc-208b-500c-9e91-ea08ec34d281"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "OVR-WETH",
+"fee": 1.0,
+"tvlUsd": 241240,
+"volumeUsd7d": 26771.03458,
+"feeApyPct": 4.37686,
+"pool": "b5215276-124a-4343-9b37-c99e4ead9f39"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-PNKSTR",
+"fee": 1.0,
+"tvlUsd": 240829,
+"volumeUsd7d": 105.96898,
+"feeApyPct": 0.03867,
+"pool": "a527768e-1126-43ad-b657-63704847f3da"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-TITANX",
+"fee": 1.0,
+"tvlUsd": 240079,
+"volumeUsd7d": 218278.08812,
+"feeApyPct": 37.61524,
+"pool": "10a3e39a-bb78-466f-bcf9-f4ed53b50a9a"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "EURC-USDC",
+"fee": 0.03,
+"tvlUsd": 235836,
+"volumeUsd7d": 5543771.45957,
+"feeApyPct": 16.04807,
+"pool": "d48e9b89-81d4-5283-aab7-4535aed6f217"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-JPYC",
+"fee": 0.05,
+"tvlUsd": 235053,
+"volumeUsd7d": 919123.2537,
+"feeApyPct": 3.77016,
+"pool": "9c9096b6-4efe-43b8-a026-f7c0dbf43409"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-BLND",
+"fee": 0.05,
+"tvlUsd": 235017,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "ff26e66e-61ab-45c4-8df2-0506028919a5"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "1INCH-USDC",
+"fee": 1.0,
+"tvlUsd": 234460,
+"volumeUsd7d": 110383.0389,
+"feeApyPct": 20.12247,
+"pool": "551d0260-0869-43b7-a6ed-cb34c4f637b6"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WAAC-WETH",
+"fee": 1.0,
+"tvlUsd": 234351,
+"volumeUsd7d": 2180.09376,
+"feeApyPct": 0.02767,
+"pool": "139ea625-dbd0-4ffc-a286-af386a9fd64b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-USDC",
+"fee": 0.01,
+"tvlUsd": 234203,
+"volumeUsd7d": 2055608.3658,
+"feeApyPct": 1.25602,
+"pool": "9b844396-374d-49d3-8ce7-e54eaa23e800"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "QANX-WETH",
+"fee": 0.3,
+"tvlUsd": 233775,
+"volumeUsd7d": 210192.79989,
+"feeApyPct": 7.02142,
+"pool": "ff83b42d-1ded-4c85-974c-4155155fd8dd"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-LINK",
+"fee": 0.05,
+"tvlUsd": 233433,
+"volumeUsd7d": 1294054.9404,
+"feeApyPct": 7.78427,
+"pool": "fad38baa-78b7-410b-b72b-5db39b7f6f51"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-USDG",
+"fee": 0.01,
+"tvlUsd": 232817,
+"volumeUsd7d": 253418.02614,
+"feeApyPct": 0.27757,
+"pool": "5de61d3d-c085-4f13-94fd-e26ee6a57480"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-THAT",
+"fee": 0.3,
+"tvlUsd": 232051,
+"volumeUsd7d": 122763.67678,
+"feeApyPct": 5.05247,
+"pool": "577dc1e4-1336-44c2-86bd-712af4ae2127"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-CRV",
+"fee": 0.3,
+"tvlUsd": 232038,
+"volumeUsd7d": 174614.846,
+"feeApyPct": 7.88124,
+"pool": "0c3fbdf4-55a5-4f40-b101-83106a40bde7"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "MKR-WETH",
+"fee": 0.3,
+"tvlUsd": 230631,
+"volumeUsd7d": 233272.52277,
+"feeApyPct": 17.19908,
+"pool": "031fe8ae-e000-49b6-bcc4-0a90021e5bc3"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-ETHFI",
+"fee": 1.0,
+"tvlUsd": 229622,
+"volumeUsd7d": 15754.33864,
+"feeApyPct": 6.05182,
+"pool": "4d355012-df82-4874-95fd-c8d48c7b864c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "EAI-WETH",
+"fee": 0.3,
+"tvlUsd": 229214,
+"volumeUsd7d": 70.34016,
+"feeApyPct": 0,
+"pool": "835e310f-97b8-4ddb-bd0a-c7e693219987"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-COW",
+"fee": 1.0,
+"tvlUsd": 228773,
+"volumeUsd7d": 39273.41915,
+"feeApyPct": 8.55199,
+"pool": "d8cf538a-cf9e-4675-a365-5506ed4711e8"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SYRUP-WETH",
+"fee": 1.0,
+"tvlUsd": 228352,
+"volumeUsd7d": 43742.11706,
+"feeApyPct": 5.8461,
+"pool": "7f1c4126-3998-4334-9ce3-c640e869d682"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-FROGE",
+"fee": 1.0,
+"tvlUsd": 227991,
+"volumeUsd7d": 11878.83935,
+"feeApyPct": 0.66459,
+"pool": "0bf2d2cc-62e4-44ba-84e7-9a420fafc712"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDE-USDT",
+"fee": 0.01,
+"tvlUsd": 227755,
+"volumeUsd7d": 1680975.68106,
+"feeApyPct": 0.00463,
+"pool": "6efcfe08-fadf-4d3e-9460-6673e7f35feb"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WETH-USDT",
+"fee": 0.05,
+"tvlUsd": 226971,
+"volumeUsd7d": 3743035.50684,
+"feeApyPct": 15.8778,
+"pool": "6a3b91b4-cb24-4161-b7a7-50a3b9fbd4f3"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-CFG",
+"fee": 1.0,
+"tvlUsd": 224929,
+"volumeUsd7d": 814928.34688,
+"feeApyPct": 427.16065,
+"pool": "47d34a64-2fd2-44dc-aae8-38d2e95d7da4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "ICP-WETH",
+"fee": 0.05,
+"tvlUsd": 224394,
+"volumeUsd7d": 1112267.452,
+"feeApyPct": 9.83338,
+"pool": "919f50a0-1f61-4082-86e9-eb1eec8c82be"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-WWD",
+"fee": 0.3,
+"tvlUsd": 222642,
+"volumeUsd7d": 6055.87015,
+"feeApyPct": 0,
+"pool": "bf5dac09-8ea3-4ce2-af60-4c65754f9de5"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-STETH",
+"fee": 0.08,
+"tvlUsd": 222250,
+"volumeUsd7d": 20020.29703,
+"feeApyPct": 0.09054,
+"pool": "787b6f59-e71a-4856-918d-a2f62abcaafc"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "USDC-WETH",
+"fee": 0.05,
+"tvlUsd": 221882,
+"volumeUsd7d": 2191159.01568,
+"feeApyPct": 7.53699,
+"pool": "3eed0f06-750c-4155-b949-c16368eb173e"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-WIGL",
+"fee": 0.3,
+"tvlUsd": 220920,
+"volumeUsd7d": 8619.2736,
+"feeApyPct": 0.26108,
+"pool": "4b8dab6a-a137-4f96-af4d-42f1874d35ef"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-RPL",
+"fee": 0.3,
+"tvlUsd": 220610,
+"volumeUsd7d": 344332.16452,
+"feeApyPct": 5.2658,
+"pool": "624dacc8-25ac-44b2-b68c-4f8d7eab1e1e"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WBTC-USDC",
+"fee": 0.05,
+"tvlUsd": 219297,
+"volumeUsd7d": 221892.71094,
+"feeApyPct": 0.22237,
+"pool": "68de4da9-9e6d-46c6-87a7-927973b30abe"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "XAUT-USDC",
+"fee": 0.3,
+"tvlUsd": 218294,
+"volumeUsd7d": 13806.72104,
+"feeApyPct": 0.08016,
+"pool": "66a70ac0-8927-4321-8325-429095f3076f"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "DACAT-WETH",
+"fee": 0.3,
+"tvlUsd": 218144,
+"volumeUsd7d": 687.03004,
+"feeApyPct": 0.01879,
+"pool": "5036e16d-ce75-4c90-a3f5-038e747f15a1"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-\u6211\u8e0f\u9a6c\u6765\u4e86",
+"fee": 0.3,
+"tvlUsd": 216772,
+"volumeUsd7d": 444324.20437,
+"feeApyPct": 8.93695,
+"pool": "8dbe7297-531e-4701-88b5-f52794abb82c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "XZAR-USDC",
+"fee": 0.3,
+"tvlUsd": 216564,
+"volumeUsd7d": 311.20153,
+"feeApyPct": 0.00058,
+"pool": "fa934382-4881-4ddf-9d29-e6b3771f15b6"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-WEPE",
+"fee": 0.3,
+"tvlUsd": 216517,
+"volumeUsd7d": 1466.34591,
+"feeApyPct": 0.05596,
+"pool": "c35362a7-3ac8-400b-8799-18a72dfcb786"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-USDC.E",
+"fee": 0.3,
+"tvlUsd": 216407,
+"volumeUsd7d": 150476.61879,
+"feeApyPct": 2.5845,
+"pool": "d8f13b99-3eb8-436f-97d6-882ea1eff8f4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-XZAR",
+"fee": 0.3,
+"tvlUsd": 215711,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "3055b3f8-1430-4373-a931-585ce508739c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "STK-WETH",
+"fee": 0.3,
+"tvlUsd": 214551,
+"volumeUsd7d": 9736.18113,
+"feeApyPct": 0.00416,
+"pool": "2350eb4c-ff90-435b-b44c-eef026c3db07"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "CNFI-WETH",
+"fee": 0.3,
+"tvlUsd": 213974,
+"volumeUsd7d": 0.34743,
+"feeApyPct": 0,
+"pool": "4b0f0d1d-3f08-4db2-a3d9-63c1d09b76a4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "TBTC-WETH",
+"fee": 0.3,
+"tvlUsd": 213957,
+"volumeUsd7d": 61174.52373,
+"feeApyPct": 0.38103,
+"pool": "9bf0dfe0-142d-4daa-92b3-10750384500f"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "APEX-USDT",
+"fee": 0.3,
+"tvlUsd": 213486,
+"volumeUsd7d": 323966.36134,
+"feeApyPct": 8.38931,
+"pool": "cbadd822-d513-49f7-ad6f-249a587f1a74"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-AAVE",
+"fee": 0.3,
+"tvlUsd": 212956,
+"volumeUsd7d": 201043.55612,
+"feeApyPct": 5.64826,
+"pool": "95fd15b0-f05e-470f-a87b-ac3d58c2d9a0"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "BTCB-LTMNER",
+"fee": 1.0,
+"tvlUsd": 211658,
+"volumeUsd7d": 36314.22895,
+"feeApyPct": 4.07117,
+"pool": "45e1f7f3-2675-41e1-b2c4-b30f06e93e5a"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "MULTPOOL-USDT",
+"fee": 1.0,
+"tvlUsd": 209873,
+"volumeUsd7d": 68.10371,
+"feeApyPct": 0.00724,
+"pool": "6c2b9d1a-67a0-4d64-bb8c-5ae71463f248"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-WBNB",
+"fee": 0.3,
+"tvlUsd": 208787,
+"volumeUsd7d": 201271.13139,
+"feeApyPct": 2.77298,
+"pool": "5b3780d7-7a55-4abe-99b8-6f67eaad3b4e"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "NEAR-WBNB",
+"fee": 0.3,
+"tvlUsd": 208578,
+"volumeUsd7d": 839074.61319,
+"feeApyPct": 18.2977,
+"pool": "41a16a1e-5e87-4fbf-8307-d22a0dad9473"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "RAAPL-USDC",
+"fee": 0.05,
+"tvlUsd": 207813,
+"volumeUsd7d": 46251.31359,
+"feeApyPct": 0.05324,
+"pool": "1a80fb09-2a3b-59b3-9b29-e967863fbb45"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "USDC-WBTC",
+"fee": 0.3,
+"tvlUsd": 206981,
+"volumeUsd7d": 202196.88127,
+"feeApyPct": 3.14806,
+"pool": "4345a73f-d277-48e5-a897-721049a7886e"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "TORN-WETH",
+"fee": 1.0,
+"tvlUsd": 203893,
+"volumeUsd7d": 181512.01603,
+"feeApyPct": 11.28909,
+"pool": "673878a2-34c7-4a86-bb52-7bce001a1082"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDT-ONDO",
+"fee": 1.0,
+"tvlUsd": 202965,
+"volumeUsd7d": 12810.08711,
+"feeApyPct": 1.99912,
+"pool": "f7a7c55d-5fea-4cde-933d-e181e0632c3e"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "DUSK-USDT",
+"fee": 0.3,
+"tvlUsd": 201983,
+"volumeUsd7d": 79092.75923,
+"feeApyPct": 1.02984,
+"pool": "c7bf75b8-d1d2-4c71-8d2d-1d8f27170c1e"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-CRYPTO",
+"fee": 1.0,
+"tvlUsd": 201855,
+"volumeUsd7d": 395.78984,
+"feeApyPct": 0,
+"pool": "a0adee00-d1ff-42da-860d-5a0b4662a62d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDD-USDT",
+"fee": 0.01,
+"tvlUsd": 201303,
+"volumeUsd7d": 86.87066,
+"feeApyPct": 0,
+"pool": "d7fd8b91-2788-498c-bac6-37ce915e3e95"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "LPT-WETH",
+"fee": 0.3,
+"tvlUsd": 201242,
+"volumeUsd7d": 178740.91284,
+"feeApyPct": 5.85837,
+"pool": "240bcd61-cc7a-40fa-9dec-b6e84e00f65c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PRO-WETH",
+"fee": 1.0,
+"tvlUsd": 200489,
+"volumeUsd7d": 52919.1717,
+"feeApyPct": 13.54914,
+"pool": "443ecf71-b23d-42ec-a9e2-c34177dc3206"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-BOB",
+"fee": 0.01,
+"tvlUsd": 200381,
+"volumeUsd7d": 2490.10087,
+"feeApyPct": 0.0015,
+"pool": "b340bd39-c19b-4266-90a1-a43cb6825a81"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "YUSD-USDT",
+"fee": 0.01,
+"tvlUsd": 200254,
+"volumeUsd7d": 233610.95515,
+"feeApyPct": 0.36343,
+"pool": "f9d89824-c24c-4816-894c-42c24d1c71fe"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SHIB-WETH",
+"fee": 0.3,
+"tvlUsd": 198128,
+"volumeUsd7d": 78377.80979,
+"feeApyPct": 1.61556,
+"pool": "da3d3c6a-8d0d-4db3-8e1f-908ae7ad126a"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-CBBTC",
+"fee": 0.3,
+"tvlUsd": 196822,
+"volumeUsd7d": 78294.64929,
+"feeApyPct": 0.9989,
+"pool": "b457b23e-42e7-4c59-ba8b-99a44ec48eb9"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDR-DAI",
+"fee": 0.05,
+"tvlUsd": 196178,
+"volumeUsd7d": 1948.01137,
+"feeApyPct": 0.01929,
+"pool": "f5dd43e4-2bf4-41f9-a6aa-d6a6717d7718"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "USDD-USDC.E",
+"fee": 0.05,
+"tvlUsd": 194733,
+"volumeUsd7d": 2486.12508,
+"feeApyPct": 0,
+"pool": "90a8b221-8f2f-4aa9-a0d4-236eb55ebff9"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "RNDR-WETH",
+"fee": 1.0,
+"tvlUsd": 194388,
+"volumeUsd7d": 74206.82725,
+"feeApyPct": 10.58959,
+"pool": "f50fdaa0-9db4-49f9-a2dd-1b3edb703051"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDR-USDC",
+"fee": 0.05,
+"tvlUsd": 194250,
+"volumeUsd7d": 17232.85686,
+"feeApyPct": 0.0665,
+"pool": "54971977-eb8e-46aa-acd7-a26e7f06a22d"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDR-USDT",
+"fee": 0.05,
+"tvlUsd": 194177,
+"volumeUsd7d": 21663.85168,
+"feeApyPct": 0.0654,
+"pool": "96fe353f-d409-4339-9c1c-e1d8e2925485"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "VIRTUAL-WETH",
+"fee": 1.0,
+"tvlUsd": 192978,
+"volumeUsd7d": 77646.87828,
+"feeApyPct": 8.63785,
+"pool": "39ef4b0f-5b62-4d5d-9f71-41776d0690fd"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "TUSD-USDC.E",
+"fee": 0.05,
+"tvlUsd": 192621,
+"volumeUsd7d": 1330.51565,
+"feeApyPct": 0.00178,
+"pool": "a29db313-6acc-4bae-867d-d49a139a2a96"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDT-AAVE",
+"fee": 0.3,
+"tvlUsd": 192416,
+"volumeUsd7d": 231204.10081,
+"feeApyPct": 2.77066,
+"pool": "4e50a33b-9b9e-4ce3-9607-f797f131e4f5"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "EDGE-WETH",
+"fee": 1.0,
+"tvlUsd": 191437,
+"volumeUsd7d": 8917.26932,
+"feeApyPct": 1.1464,
+"pool": "af141e5f-a166-4553-ae5d-cd2e2d5a48cf"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WBTC-WETH",
+"fee": 0.3,
+"tvlUsd": 191396,
+"volumeUsd7d": 4002.08336,
+"feeApyPct": 0.04751,
+"pool": "726e7de0-289d-4589-9dbf-c04d26115255"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "BTCB-USDC",
+"fee": 0.3,
+"tvlUsd": 190888,
+"volumeUsd7d": 263067.7773,
+"feeApyPct": 5.81147,
+"pool": "a75b9818-dcc2-4c8c-816f-2cbc41b64aae"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-LINK",
+"fee": 0.3,
+"tvlUsd": 190877,
+"volumeUsd7d": 248596.5821,
+"feeApyPct": 8.3716,
+"pool": "bee38041-9fb3-4f76-95b0-158358fec189"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "RSPCX-USDC",
+"fee": 0.05,
+"tvlUsd": 189154,
+"volumeUsd7d": 171896.26233,
+"feeApyPct": 0.2946,
+"pool": "db6e02ee-1dfc-51a0-aba6-e08f665a041f"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "PACT-USDC",
+"fee": 0.25,
+"tvlUsd": 189041,
+"volumeUsd7d": 51838.42083,
+"feeApyPct": 0.83852,
+"pool": "f2867515-9d93-5f1c-9776-ed817179af76"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "AGRS-WETH",
+"fee": 1.0,
+"tvlUsd": 188088,
+"volumeUsd7d": 47861.93202,
+"feeApyPct": 21.84819,
+"pool": "346f7a36-701c-4998-afdb-3a609bb77127"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "ARB-USDC.E",
+"fee": 0.05,
+"tvlUsd": 187037,
+"volumeUsd7d": 907870.63827,
+"feeApyPct": 3.78941,
+"pool": "7b60d0bd-fb38-4871-b4e7-d3395cdb252d"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "WBNB-LINK",
+"fee": 0.3,
+"tvlUsd": 186219,
+"volumeUsd7d": 410397.18009,
+"feeApyPct": 25.70012,
+"pool": "94b0665c-b74e-4d4b-9702-6276f4605dc8"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WBTC-USDC",
+"fee": 0.3,
+"tvlUsd": 185459,
+"volumeUsd7d": 274673.96189,
+"feeApyPct": 3.3873,
+"pool": "2e803e88-df3c-4490-bb6d-fa501bc2c12d"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-IXS",
+"fee": 0.7,
+"tvlUsd": 184316,
+"volumeUsd7d": 52650.95856,
+"feeApyPct": 28.13029,
+"pool": "c7bb64fd-ed91-4d17-a3c3-b42e015f6851"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-APE",
+"fee": 0.3,
+"tvlUsd": 184283,
+"volumeUsd7d": 68122.81183,
+"feeApyPct": 4.24019,
+"pool": "0e4a4a80-55e3-4d34-b545-642b9c495176"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "TRIA-USDT",
+"fee": 1.0,
+"tvlUsd": 183564,
+"volumeUsd7d": 44317.18588,
+"feeApyPct": 3.88435,
+"pool": "804129fe-e567-42e3-88ae-78dfe5827095"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SKY-AAVE",
+"fee": 0.3,
+"tvlUsd": 183055,
+"volumeUsd7d": 1004845.676,
+"feeApyPct": 39.68043,
+"pool": "dbf56598-70df-5d02-be28-b9a894f21205"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "LINK-AAVE",
+"fee": 0.3,
+"tvlUsd": 182185,
+"volumeUsd7d": 167176.94217,
+"feeApyPct": 8.74952,
+"pool": "227b3f0e-ed89-47c2-a677-9fd86a6eff61"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-USDG",
+"fee": 0.01,
+"tvlUsd": 182086,
+"volumeUsd7d": 142294.09656,
+"feeApyPct": 2e-05,
+"pool": "cd8522a3-34de-447b-b3ea-130e4a40e275"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-XYO",
+"fee": 0.3,
+"tvlUsd": 181943,
+"volumeUsd7d": 275278.02956,
+"feeApyPct": 7.74736,
+"pool": "b38d57dd-3755-4c94-9d13-96faa3e6edf4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SIFU-USDT",
+"fee": 1.0,
+"tvlUsd": 181672,
+"volumeUsd7d": 157.01997,
+"feeApyPct": 0,
+"pool": "7bbe6546-a912-402d-ab59-230ce98edc5c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "HLX-WETH",
+"fee": 0.3,
+"tvlUsd": 181424,
+"volumeUsd7d": 34767.9487,
+"feeApyPct": 0.87354,
+"pool": "4c9d0793-6976-5a4b-86a9-9d180a5e8755"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "BNB-WETH",
+"fee": 1.0,
+"tvlUsd": 181210,
+"volumeUsd7d": 90487.82651,
+"feeApyPct": 2.73838,
+"pool": "e22573b1-2309-4358-a3f7-f51551679a3a"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-PUFETH",
+"fee": 0.3,
+"tvlUsd": 180675,
+"volumeUsd7d": 269.41456,
+"feeApyPct": 0,
+"pool": "f152a018-6cc6-4614-8b56-fe4548773cd4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PYUSD-USDC",
+"fee": 0.01,
+"tvlUsd": 180635,
+"volumeUsd7d": 2020714.88367,
+"feeApyPct": 9.84917,
+"pool": "95e65933-57eb-4f78-82d8-52f0f8b24804"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-AICELL",
+"fee": 0.01,
+"tvlUsd": 178599,
+"volumeUsd7d": 0.49475,
+"feeApyPct": 0,
+"pool": "f86a6c44-c1b1-42d3-9ae5-427f820a40bd"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "CLEAR-USDC",
+"fee": 0.25,
+"tvlUsd": 178002,
+"volumeUsd7d": 622614.35341,
+"feeApyPct": 27.61479,
+"pool": "936f8854-e688-5ce9-ad50-961e8f8359b1"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-ZRX",
+"fee": 0.3,
+"tvlUsd": 177903,
+"volumeUsd7d": 43025.7641,
+"feeApyPct": 2.78407,
+"pool": "2994a649-ba24-44e3-827b-37bd08e9696f"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-ADX",
+"fee": 0.3,
+"tvlUsd": 175837,
+"volumeUsd7d": 7039.03937,
+"feeApyPct": 0.70013,
+"pool": "fc863a95-b764-48d7-a133-f181905cb8cf"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "RBN-USDC",
+"fee": 0.3,
+"tvlUsd": 175659,
+"volumeUsd7d": 2.30581,
+"feeApyPct": 0,
+"pool": "b12f939e-68b5-42f4-ab0e-f2b359870897"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-USDT",
+"fee": 0.0,
+"tvlUsd": 175570,
+"volumeUsd7d": 1285068.11596,
+"feeApyPct": 0.01816,
+"pool": "14ac8796-7e80-5cca-96e3-3312fc568c7e"
+},
+{
+"project": "uniswap-v3",
+"chain": "Celo",
+"symbol": "USD\u20ae-CNGN",
+"fee": 0.01,
+"tvlUsd": 175272,
+"volumeUsd7d": 159580.99524,
+"feeApyPct": 0.13357,
+"pool": "4c121d6c-563b-5846-a4e1-969faf57f286"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "RNDR-WETH",
+"fee": 0.3,
+"tvlUsd": 174882,
+"volumeUsd7d": 341454.6742,
+"feeApyPct": 10.87703,
+"pool": "e7cd012c-4e7b-42c8-bc6a-ab07a40f8cc7"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "PENDLE-USDC",
+"fee": 0.3,
+"tvlUsd": 172539,
+"volumeUsd7d": 118708.42114,
+"feeApyPct": 4.80398,
+"pool": "090bbc01-1bfb-435d-b928-58ea9bdc8a25"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-ULTIMA",
+"fee": 0.01,
+"tvlUsd": 172512,
+"volumeUsd7d": 3962.69992,
+"feeApyPct": 0.00289,
+"pool": "fdd56c4a-1d72-4a1b-9dab-7b0bf01f3ceb"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "VCNT-USDC",
+"fee": 0.3,
+"tvlUsd": 172506,
+"volumeUsd7d": 14699.52854,
+"feeApyPct": 0.86974,
+"pool": "b649f638-8b45-4abb-b5b8-cc2a6ab47190"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WXRP-WETH",
+"fee": 1.0,
+"tvlUsd": 172232,
+"volumeUsd7d": 142537.31245,
+"feeApyPct": 0.41323,
+"pool": "6ac5b118-6705-41aa-a7bd-fcbd111c043a"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "USDC-GMX",
+"fee": 0.3,
+"tvlUsd": 172161,
+"volumeUsd7d": 292061.30992,
+"feeApyPct": 18.23702,
+"pool": "ab294d6a-8be4-4b6f-8949-6af3720b6c8b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "MCB-USDC",
+"fee": 1.0,
+"tvlUsd": 171791,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "dbe7d9b6-890d-46ac-97e5-c985be7cb968"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "XSWAP-USDC",
+"fee": 1.0,
+"tvlUsd": 171103,
+"volumeUsd7d": 17618.21156,
+"feeApyPct": 0.54511,
+"pool": "a33112b8-0a59-4cca-b3cd-6afa34822651"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-SATO",
+"fee": 1.0,
+"tvlUsd": 171083,
+"volumeUsd7d": 4828.4343,
+"feeApyPct": 1.97521,
+"pool": "530f2e5c-94ee-43e9-b676-048b4f7065a5"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "ARB-USDC",
+"fee": 0.3,
+"tvlUsd": 170903,
+"volumeUsd7d": 645889.89143,
+"feeApyPct": 14.66755,
+"pool": "1be7c7a6-17c0-4411-9a32-5722f8100cf4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "ETH2X-FLI-WETH",
+"fee": 0.3,
+"tvlUsd": 170716,
+"volumeUsd7d": 13166.51645,
+"feeApyPct": 0.37524,
+"pool": "871f52f5-dab9-4a8d-af2a-a0e55929e163"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-GEOD",
+"fee": 0.3,
+"tvlUsd": 170451,
+"volumeUsd7d": 9965.21293,
+"feeApyPct": 5.11805,
+"pool": "6675562c-b3b8-4757-8be0-3289b24809be"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "BTW-USDT",
+"fee": 0.3,
+"tvlUsd": 170361,
+"volumeUsd7d": 6486838.86903,
+"feeApyPct": 1084.59558,
+"pool": "a18a2dbe-eb6a-473e-b6e5-208eedd603a3"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "DAI-HOPR",
+"fee": 0.3,
+"tvlUsd": 169698,
+"volumeUsd7d": 11674.43589,
+"feeApyPct": 1.05029,
+"pool": "67468102-f284-426d-b46a-dd8ce267d674"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WMATIC-USDC",
+"fee": 0.05,
+"tvlUsd": 169270,
+"volumeUsd7d": 1684057.43583,
+"feeApyPct": 10.20836,
+"pool": "05497577-3400-4442-8108-6f59c1bb8d4d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-GMX",
+"fee": 0.3,
+"tvlUsd": 168638,
+"volumeUsd7d": 541472.43802,
+"feeApyPct": 34.5325,
+"pool": "d05dabc8-b729-4ca9-b83d-204afb62dde4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SHIB-WETH",
+"fee": 1.0,
+"tvlUsd": 167166,
+"volumeUsd7d": 2742.20759,
+"feeApyPct": 0.44954,
+"pool": "37806794-37c5-4d66-b340-ad376ebc2af1"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-XSGD",
+"fee": 0.05,
+"tvlUsd": 166916,
+"volumeUsd7d": 463168.2825,
+"feeApyPct": 2.83084,
+"pool": "c7f28a1f-c2da-43ad-b3f2-ef3260ed6cf4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WSTETH-USDC",
+"fee": 0.3,
+"tvlUsd": 166822,
+"volumeUsd7d": 6273.8505,
+"feeApyPct": 0.23619,
+"pool": "48f90fe9-caaa-40c5-915b-a9dd1df46756"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-RPL",
+"fee": 1.0,
+"tvlUsd": 165598,
+"volumeUsd7d": 638881.57547,
+"feeApyPct": 61.50219,
+"pool": "ee62baf9-7268-4799-8e07-0e1b2a31b2f0"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-TEL",
+"fee": 0.3,
+"tvlUsd": 165482,
+"volumeUsd7d": 425149.12274,
+"feeApyPct": 17.3357,
+"pool": "156d17d9-a033-544b-9720-1a604bf2a947"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "EURC-USDC",
+"fee": 0.05,
+"tvlUsd": 165296,
+"volumeUsd7d": 1293.00867,
+"feeApyPct": 0.00311,
+"pool": "a4410f9b-dd99-4064-b1c4-0f35381ff653"
+},
+{
+"project": "uniswap-v3",
+"chain": "Avalanche",
+"symbol": "LINK.E-WAVAX",
+"fee": 1.0,
+"tvlUsd": 164066,
+"volumeUsd7d": 10549.67362,
+"feeApyPct": 4.93914,
+"pool": "d1b7269f-f416-423b-ba77-624a98fe7231"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "\u6bd4\u7279\u5e01-WBNB",
+"fee": 0.3,
+"tvlUsd": 163977,
+"volumeUsd7d": 86257.9141,
+"feeApyPct": 3.55661,
+"pool": "302802c6-9129-4e6f-b5f9-ce8bc17ebc69"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-FLAY",
+"fee": 1.0,
+"tvlUsd": 163456,
+"volumeUsd7d": 14604.57536,
+"feeApyPct": 0.17125,
+"pool": "ad728587-4c24-4e8b-9aae-37159b2d7df7"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-FWWETH",
+"fee": 0.0,
+"tvlUsd": 162158,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "e40495da-9bc3-4b49-940c-b29cc870eb30"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-USDT",
+"fee": 0.3,
+"tvlUsd": 161898,
+"volumeUsd7d": 145386.37716,
+"feeApyPct": 4.1304,
+"pool": "b8582b33-80e3-4250-a496-02936860669f"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "AAVE-USDC",
+"fee": 0.25,
+"tvlUsd": 160716,
+"volumeUsd7d": 321018.42024,
+"feeApyPct": 8.48163,
+"pool": "5385f5ba-de29-4cde-8b45-17b1ef22af01"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "1INCH-LINK",
+"fee": 0.3,
+"tvlUsd": 160271,
+"volumeUsd7d": 71772.13756,
+"feeApyPct": 6.34947,
+"pool": "78586eb7-6e85-4617-95ac-37841d076c70"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-MIHAO",
+"fee": 0.0,
+"tvlUsd": 160147,
+"volumeUsd7d": 2881691.97749,
+"feeApyPct": 0,
+"pool": "a2af7473-66f8-5ca6-b9ad-096f170bcb9d"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "PRN-USDC",
+"fee": 1.0,
+"tvlUsd": 158616,
+"volumeUsd7d": 8383.42969,
+"feeApyPct": 4.16439,
+"pool": "1933424f-8d4f-56ff-adf0-4101ca911154"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "CAI-WETH",
+"fee": 1.0,
+"tvlUsd": 158128,
+"volumeUsd7d": 166.63722,
+"feeApyPct": 0.15055,
+"pool": "049555bc-c67d-4cd4-b5a0-3f522d447ddd"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "EURE-USDC",
+"fee": 0.05,
+"tvlUsd": 157870,
+"volumeUsd7d": 956829.4211,
+"feeApyPct": 12.60721,
+"pool": "9c9b0161-f924-5f14-8704-6af0f3559536"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-NIL",
+"fee": 0.3,
+"tvlUsd": 157726,
+"volumeUsd7d": 69129.76832,
+"feeApyPct": 3.55783,
+"pool": "a3f46406-6d64-40a4-b388-c01b93a457e7"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "GHO-USDT",
+"fee": 0.01,
+"tvlUsd": 157451,
+"volumeUsd7d": 1439481.90892,
+"feeApyPct": 6.96433,
+"pool": "89dd96d1-c2ea-49bb-a3a8-8fb37a688b96"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-VCNT",
+"fee": 0.3,
+"tvlUsd": 157005,
+"volumeUsd7d": 60123.09221,
+"feeApyPct": 4.48007,
+"pool": "be954f9b-34de-473f-a52a-5016ea4db85f"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "UNI-USDT",
+"fee": 0.3,
+"tvlUsd": 155827,
+"volumeUsd7d": 38830.84609,
+"feeApyPct": 0.54995,
+"pool": "59e18569-6986-42a1-83fc-ac9391ecf2a5"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WBTC-CBBTC",
+"fee": 0.05,
+"tvlUsd": 155543,
+"volumeUsd7d": 750.69932,
+"feeApyPct": 0.03089,
+"pool": "6fd8d780-a614-4c09-a0fc-2135212684ec"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "DOLO-USDC",
+"fee": 0.3,
+"tvlUsd": 153893,
+"volumeUsd7d": 46822.91748,
+"feeApyPct": 2.94387,
+"pool": "e8820c1d-150d-4fb3-91d1-281683ca9915"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "RHOOD-USDC",
+"fee": 0.05,
+"tvlUsd": 153693,
+"volumeUsd7d": 81040.81248,
+"feeApyPct": 0.11912,
+"pool": "d7743d92-22e7-5773-b8cc-c7dea24aad70"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-ENS",
+"fee": 1.0,
+"tvlUsd": 153637,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "db8671ad-bb4b-4015-83bd-577c63acfa58"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-ONDO",
+"fee": 0.3,
+"tvlUsd": 153362,
+"volumeUsd7d": 190662.27097,
+"feeApyPct": 17.36915,
+"pool": "e6d3edc1-aaa5-4ab0-baf8-63b553a8139e"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PROMPT-USDC",
+"fee": 0.3,
+"tvlUsd": 153235,
+"volumeUsd7d": 119344.3276,
+"feeApyPct": 7.36622,
+"pool": "2ebc117a-c8ea-474d-a725-fee0868b27a0"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "USDC-AAVE",
+"fee": 0.3,
+"tvlUsd": 153023,
+"volumeUsd7d": 374295.76005,
+"feeApyPct": 12.28883,
+"pool": "a0693abd-1c27-422c-b42f-6234e3c45238"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "FUN-USDT",
+"fee": 0.01,
+"tvlUsd": 152770,
+"volumeUsd7d": 171325.82704,
+"feeApyPct": 0.39692,
+"pool": "daa92b52-4c90-5323-993f-eb2df787fa0e"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WBTC-NEUY",
+"fee": 1.0,
+"tvlUsd": 152132,
+"volumeUsd7d": 14695.58718,
+"feeApyPct": 1.52731,
+"pool": "cbe8614c-8d13-4364-a0a2-97a4c0ff4ec9"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-ASTRA",
+"fee": 1.0,
+"tvlUsd": 152047,
+"volumeUsd7d": 8365.92393,
+"feeApyPct": 1.81424,
+"pool": "72295c2a-c807-541c-9573-a4f0e62c907b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "RCRCL-USDC",
+"fee": 0.05,
+"tvlUsd": 151866,
+"volumeUsd7d": 117420.18406,
+"feeApyPct": 0.23865,
+"pool": "001e5cc1-f1c7-56fe-aa6a-a06fb46f1365"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-LINK",
+"fee": 0.3,
+"tvlUsd": 151194,
+"volumeUsd7d": 116946.07028,
+"feeApyPct": 4.27197,
+"pool": "47591b92-54ab-4f01-96da-2de448292986"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "DOLZ-USDT",
+"fee": 0.3,
+"tvlUsd": 151183,
+"volumeUsd7d": 283.23093,
+"feeApyPct": 0.00048,
+"pool": "228a1b06-1993-440d-bfc0-a900629e560b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "SOL-WETH",
+"fee": 0.3,
+"tvlUsd": 151015,
+"volumeUsd7d": 250822.03038,
+"feeApyPct": 5.73643,
+"pool": "74a30bce-27cc-49ca-a2e1-3109e6c37553"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WBTC-EVA",
+"fee": 0.3,
+"tvlUsd": 150892,
+"volumeUsd7d": 490395.74572,
+"feeApyPct": 23.81721,
+"pool": "da601aa0-dee2-40c8-a16d-33bbe03f9048"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PORK-WETH",
+"fee": 1.0,
+"tvlUsd": 150214,
+"volumeUsd7d": 14390.15054,
+"feeApyPct": 18.61804,
+"pool": "75a896ab-e1ad-4bed-94d3-dcb5e8c5568c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PEW-WETH",
+"fee": 1.0,
+"tvlUsd": 150013,
+"volumeUsd7d": 265.73622,
+"feeApyPct": 0.03164,
+"pool": "0bdc0bdb-8d70-4d8c-b9e6-4666ec104b30"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "PAXG-USDC",
+"fee": 0.3,
+"tvlUsd": 149854,
+"volumeUsd7d": 42502.81076,
+"feeApyPct": 0.0889,
+"pool": "71c5386e-7ddd-43d2-97e8-1575bb4559e2"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "MXNB-USDT",
+"fee": 0.3,
+"tvlUsd": 149721,
+"volumeUsd7d": 5511.54349,
+"feeApyPct": 0,
+"pool": "f2308992-d35b-42a3-a846-594f709fff0d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "ZCHF-WETH",
+"fee": 0.3,
+"tvlUsd": 149209,
+"volumeUsd7d": 73063.37987,
+"feeApyPct": 1.96333,
+"pool": "4ce93f84-a3dd-45fe-9bb0-515c8c5a00ae"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "MEME-WETH",
+"fee": 1.0,
+"tvlUsd": 148774,
+"volumeUsd7d": 13422.86834,
+"feeApyPct": 2.46071,
+"pool": "2b53e332-3ad2-4307-bc32-54ed412c1652"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "USDC-MXNB",
+"fee": 0.05,
+"tvlUsd": 147330,
+"volumeUsd7d": 43458.05119,
+"feeApyPct": 0.00268,
+"pool": "50fa251e-e773-4fcd-b7bf-1a77aa61676d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDT-EBCC",
+"fee": 0.3,
+"tvlUsd": 146633,
+"volumeUsd7d": 304869.40546,
+"feeApyPct": 30.16967,
+"pool": "1d622203-fbb7-5d8f-b2b5-303c6f289418"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "WETH-OP",
+"fee": 0.3,
+"tvlUsd": 144983,
+"volumeUsd7d": 189161.96608,
+"feeApyPct": 68.8758,
+"pool": "b023d35a-f511-4650-9518-03a4728cda76"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-EIGEN",
+"fee": 1.0,
+"tvlUsd": 144452,
+"volumeUsd7d": 25450.06361,
+"feeApyPct": 5.82661,
+"pool": "c868c20f-8156-4230-9e60-586f42879c66"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WMATIC-USDC",
+"fee": 0.05,
+"tvlUsd": 144342,
+"volumeUsd7d": 300238.50703,
+"feeApyPct": 2.00044,
+"pool": "6dfaa280-b16e-4a49-bd12-175082979153"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WBTC-RBTC",
+"fee": 0.05,
+"tvlUsd": 144093,
+"volumeUsd7d": 227278.72026,
+"feeApyPct": 0.44059,
+"pool": "be31e4e4-c68a-4c4d-94c9-8e7f7a6c1424"
+},
+{
+"project": "uniswap-v3",
+"chain": "Celo",
+"symbol": "USD\u20ae-USAT",
+"fee": 0.01,
+"tvlUsd": 144013,
+"volumeUsd7d": 451210.83097,
+"feeApyPct": 0.01327,
+"pool": "7ce2ad39-2599-5ab3-9363-8b2f0a10b24f"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-SPX",
+"fee": 1.0,
+"tvlUsd": 143773,
+"volumeUsd7d": 6517.46857,
+"feeApyPct": 2.64848,
+"pool": "3ea04079-840c-44d3-abf0-f8c4185875aa"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "LIT-USDC",
+"fee": 1.0,
+"tvlUsd": 143714,
+"volumeUsd7d": 96153.88131,
+"feeApyPct": 14.75085,
+"pool": "8f8a5598-3191-45c8-8563-9bdaeef2f2e7"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "BAT-WETH",
+"fee": 0.3,
+"tvlUsd": 143660,
+"volumeUsd7d": 11482.37888,
+"feeApyPct": 0.58078,
+"pool": "8b00b03b-641a-43b3-a8ec-4113bca456b2"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDT-ZEST",
+"fee": 1.0,
+"tvlUsd": 143315,
+"volumeUsd7d": 82987.22201,
+"feeApyPct": 18.58673,
+"pool": "ecd8b20a-b231-4c2a-8960-da94caf140cf"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "USDC-BURN",
+"fee": 0.3,
+"tvlUsd": 143045,
+"volumeUsd7d": 660.0906,
+"feeApyPct": 0.00383,
+"pool": "f244f47c-c632-4ca6-ad91-17fe1935a7f5"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "USDC-THBILL",
+"fee": 0.01,
+"tvlUsd": 142307,
+"volumeUsd7d": 4560.09512,
+"feeApyPct": 0.00072,
+"pool": "6bc0ba8d-4c5d-4d34-bd66-990692f75c3f"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "DOM-USDC",
+"fee": 0.3,
+"tvlUsd": 142047,
+"volumeUsd7d": 3.68641,
+"feeApyPct": 0.00237,
+"pool": "c2d1ea11-4bf0-4be3-93be-bf47ecfbae36"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-SPK",
+"fee": 0.3,
+"tvlUsd": 140796,
+"volumeUsd7d": 112728.82084,
+"feeApyPct": 21.57413,
+"pool": "02628ae1-65e1-4895-8ae1-06f6ea86930d"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-DRV",
+"fee": 1.5,
+"tvlUsd": 139896,
+"volumeUsd7d": 251962.02594,
+"feeApyPct": 33.91025,
+"pool": "228195a2-7925-4504-b4e2-a8bcb65d109b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "XAUT-SLVON",
+"fee": 1.0,
+"tvlUsd": 138634,
+"volumeUsd7d": 33401.31958,
+"feeApyPct": 0,
+"pool": "dc289589-4bee-4f81-9e1f-f20acc5339be"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-PNKSTR",
+"fee": 0.92,
+"tvlUsd": 137849,
+"volumeUsd7d": 26155.14634,
+"feeApyPct": 14.11114,
+"pool": "3ee182aa-d85d-4457-aa02-6f28cb257f97"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-REUSDE",
+"fee": 0.3,
+"tvlUsd": 137473,
+"volumeUsd7d": 260703.26286,
+"feeApyPct": 42.95924,
+"pool": "4f14a69f-31a6-47ce-93db-0aed87f3249f"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "ZEC-WBNB",
+"fee": 1.0,
+"tvlUsd": 136876,
+"volumeUsd7d": 174012.75873,
+"feeApyPct": 28.28085,
+"pool": "1f07f8d8-f405-450f-91eb-22537023004e"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WTAO-USDC",
+"fee": 0.3,
+"tvlUsd": 136096,
+"volumeUsd7d": 296659.01199,
+"feeApyPct": 11.20337,
+"pool": "69bd8f2f-8f64-4a3f-b121-7d1e92e5480a"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "DMT-WETH",
+"fee": 0.3,
+"tvlUsd": 136066,
+"volumeUsd7d": 63558.95819,
+"feeApyPct": 0.05218,
+"pool": "d23b1609-811a-4122-87e1-5736a0f7a515"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "1CAT-WETH",
+"fee": 1.0,
+"tvlUsd": 135869,
+"volumeUsd7d": 9.84032,
+"feeApyPct": 0.02131,
+"pool": "8102988d-0797-4833-a63b-3daff946fe58"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-DAI",
+"fee": 0.01,
+"tvlUsd": 135849,
+"volumeUsd7d": 468672.00106,
+"feeApyPct": 0.33948,
+"pool": "c76f7c5f-60ef-4343-a88a-9537baad0e49"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-ACX",
+"fee": 1.0,
+"tvlUsd": 135166,
+"volumeUsd7d": 60901.0319,
+"feeApyPct": 5.81953,
+"pool": "1ddbf80b-bc6a-4a63-b420-89eb6b4b25e6"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "FORT-WETH",
+"fee": 0.3,
+"tvlUsd": 134135,
+"volumeUsd7d": 130152.52918,
+"feeApyPct": 2.11615,
+"pool": "40643c9a-567d-5558-aae8-f88509b8b5a2"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WETH-SOL",
+"fee": 0.3,
+"tvlUsd": 134008,
+"volumeUsd7d": 165003.76967,
+"feeApyPct": 4.99279,
+"pool": "44aae084-6b3f-4990-b946-3084de98fc9a"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "ASTER-USDT",
+"fee": 0.3,
+"tvlUsd": 133308,
+"volumeUsd7d": 34001.24721,
+"feeApyPct": 2.22588,
+"pool": "57012b95-52ab-43b4-bd51-27bdf9ec0fca"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "DAI-USDT",
+"fee": 0.05,
+"tvlUsd": 131305,
+"volumeUsd7d": 79706.73535,
+"feeApyPct": 1.44298,
+"pool": "16bd20f3-20c2-4278-81d5-a6a83c6347be"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "DOC-USDT",
+"fee": 0.05,
+"tvlUsd": 131279,
+"volumeUsd7d": 11139.72714,
+"feeApyPct": 0,
+"pool": "f4696767-bb9b-47ff-bd5e-2a6c7fa49e3b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "BERASTONE-WETH",
+"fee": 0.05,
+"tvlUsd": 130939,
+"volumeUsd7d": 1656.51511,
+"feeApyPct": 0.0261,
+"pool": "646eeea2-bac8-4c31-b96c-b8bce376ebae"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-TORN",
+"fee": 1.0,
+"tvlUsd": 130169,
+"volumeUsd7d": 7554.63007,
+"feeApyPct": 0.38914,
+"pool": "bfb80e16-7f07-4546-8199-da2060f64723"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "ASTER-WBNB",
+"fee": 0.3,
+"tvlUsd": 129872,
+"volumeUsd7d": 45161.57829,
+"feeApyPct": 10.30867,
+"pool": "49fe4439-4af2-4d80-bcbb-d4456b2fd2bc"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-SOLX",
+"fee": 0.3,
+"tvlUsd": 129091,
+"volumeUsd7d": 73665.66731,
+"feeApyPct": 7.41239,
+"pool": "f63d0304-2f09-4207-9901-385c950a0792"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ENA-USDC",
+"fee": 1.0,
+"tvlUsd": 128834,
+"volumeUsd7d": 5510.45869,
+"feeApyPct": 5.70962,
+"pool": "2a92d392-6338-46e6-8777-5c9762091a00"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "ATOS-WETH",
+"fee": 1.0,
+"tvlUsd": 127735,
+"volumeUsd7d": 1344887.48291,
+"feeApyPct": 3035.15703,
+"pool": "70ee90b8-4190-47fb-a89f-4386eb599da9"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-REPV2-YES-1",
+"fee": 0.99,
+"tvlUsd": 127288,
+"volumeUsd7d": 24977.12687,
+"feeApyPct": 12.0604,
+"pool": "c9f33459-0d16-5df5-887f-dfc66a2a33ac"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-STETH",
+"fee": 0.1,
+"tvlUsd": 126635,
+"volumeUsd7d": 18920.66072,
+"feeApyPct": 6e-05,
+"pool": "d718d98a-0010-4f72-88b8-f172026be5cc"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "WETH-USDC",
+"fee": 0.3,
+"tvlUsd": 125895,
+"volumeUsd7d": 60663.60775,
+"feeApyPct": 1.51409,
+"pool": "d512245c-1a85-4bf4-98b6-bc60358fd370"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-INS",
+"fee": 0.3,
+"tvlUsd": 125393,
+"volumeUsd7d": 10.06227,
+"feeApyPct": 0,
+"pool": "987e4d9f-1483-4ed9-ae44-0f38196c7eff"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "AUSD-USDT",
+"fee": 0.01,
+"tvlUsd": 125279,
+"volumeUsd7d": 519001.62482,
+"feeApyPct": 0,
+"pool": "9b60e844-ad70-4d69-890f-023673ba075d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "MYRC-USDT",
+"fee": 0.3,
+"tvlUsd": 125110,
+"volumeUsd7d": 99772.43245,
+"feeApyPct": 2.39168,
+"pool": "1010d1a5-e842-4761-9d39-45e156bb1c72"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-ARCHI",
+"fee": 0.3,
+"tvlUsd": 125109,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "13ba3fdd-e4fa-42cb-98c7-8e9a4278fe7b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-NST",
+"fee": 0.3,
+"tvlUsd": 124949,
+"volumeUsd7d": 38658.32405,
+"feeApyPct": 0.78033,
+"pool": "16c09aa8-dc98-4c34-8d14-ebebccae7cf4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "NYA-WETH",
+"fee": 0.01,
+"tvlUsd": 124018,
+"volumeUsd7d": 3052.60932,
+"feeApyPct": 0,
+"pool": "4b0214bf-be80-464d-9058-8712af9c0cab"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "NYA-WETH",
+"fee": 0.01,
+"tvlUsd": 123985,
+"volumeUsd7d": 1556.71908,
+"feeApyPct": 0,
+"pool": "7bd9c764-36e6-4fc6-b816-a96109a6faf0"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "FWUSDC-USDC",
+"fee": 0.0,
+"tvlUsd": 122139,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "3d7aae25-1df3-4d48-9466-a0912c89b067"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "USDC-OVER",
+"fee": 0.3,
+"tvlUsd": 122099,
+"volumeUsd7d": 34752.57272,
+"feeApyPct": 3.91576,
+"pool": "089dcb55-5001-4cba-8f5c-b4567470da10"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-CRV",
+"fee": 0.3,
+"tvlUsd": 121831,
+"volumeUsd7d": 20173.98833,
+"feeApyPct": 0.52732,
+"pool": "9112c2c0-a25d-4910-958b-c227045edf42"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-\u725b\u6765",
+"fee": 1.0,
+"tvlUsd": 121483,
+"volumeUsd7d": 255541.40597,
+"feeApyPct": 22.72664,
+"pool": "df20c97b-6577-5702-ae61-de17438ebc43"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-SETH2",
+"fee": 0.3,
+"tvlUsd": 121364,
+"volumeUsd7d": 21286.1071,
+"feeApyPct": 0.08898,
+"pool": "987fac28-0ff4-41d8-a3db-0c39810b0a38"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-ANVL",
+"fee": 2.01,
+"tvlUsd": 121012,
+"volumeUsd7d": 11331.97605,
+"feeApyPct": 1.75145,
+"pool": "a203895e-f5c0-59b2-ba97-815fe17a54b9"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-WTAO",
+"fee": 0.3,
+"tvlUsd": 120979,
+"volumeUsd7d": 176257.68419,
+"feeApyPct": 11.75279,
+"pool": "a4b243a7-7331-47b2-97a1-4101eb0b6643"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-00",
+"fee": 1.0,
+"tvlUsd": 120136,
+"volumeUsd7d": 76491.9897,
+"feeApyPct": 28.06362,
+"pool": "f138e405-4509-4220-8bfd-8758d4bddf8d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WLD-WETH",
+"fee": 1.0,
+"tvlUsd": 120085,
+"volumeUsd7d": 66146.04211,
+"feeApyPct": 40.17595,
+"pool": "882e600d-27b3-4408-85a3-140ab0910ec6"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "LINK-USDT",
+"fee": 0.3,
+"tvlUsd": 119954,
+"volumeUsd7d": 125676.06273,
+"feeApyPct": 6.73236,
+"pool": "edf39882-a615-4931-83d3-7acfddfebd43"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "MORPHO-USDC",
+"fee": 0.9,
+"tvlUsd": 119349,
+"volumeUsd7d": 12951.7907,
+"feeApyPct": 0.08417,
+"pool": "e4310ccb-192c-5833-99a1-6d429839b523"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WETH-ULT",
+"fee": 1.0,
+"tvlUsd": 118863,
+"volumeUsd7d": 35.60798,
+"feeApyPct": 0.00574,
+"pool": "23964261-b655-43bc-b036-78cd11461238"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-WPRL",
+"fee": 0.9,
+"tvlUsd": 118714,
+"volumeUsd7d": 437628.67002,
+"feeApyPct": 111.9189,
+"pool": "1285d6a6-fd6f-5658-96fe-7c79c324bc7a"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-AAVE",
+"fee": 0.3,
+"tvlUsd": 118644,
+"volumeUsd7d": 206632.38026,
+"feeApyPct": 3.24847,
+"pool": "dae2214b-cf4d-40aa-b01e-dd1777945517"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-SPX",
+"fee": 0.3,
+"tvlUsd": 118007,
+"volumeUsd7d": 74350.45528,
+"feeApyPct": 3.69441,
+"pool": "da527a50-3f37-43b1-a19b-1c523e5dbd84"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PAXG-USDT",
+"fee": 0.05,
+"tvlUsd": 117293,
+"volumeUsd7d": 98123.24488,
+"feeApyPct": 0.50507,
+"pool": "2b4a7c94-2188-49b9-9f90-252472661fc4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "ABT-WETH",
+"fee": 1.0,
+"tvlUsd": 116557,
+"volumeUsd7d": 101799.56736,
+"feeApyPct": 79.26406,
+"pool": "9af4e11a-a0a4-4482-a3e6-3729b4dfb36f"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WMATIC-WETH",
+"fee": 0.3,
+"tvlUsd": 116207,
+"volumeUsd7d": 21390.56278,
+"feeApyPct": 1.29332,
+"pool": "d8ce4c9a-f1cf-4792-ad78-b5446d06a650"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WETH-UNI",
+"fee": 0.3,
+"tvlUsd": 115597,
+"volumeUsd7d": 161593.2611,
+"feeApyPct": 6.09283,
+"pool": "7388b29b-465c-406c-96a4-e6b97860b088"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-DRV",
+"fee": 0.9,
+"tvlUsd": 115302,
+"volumeUsd7d": 309310.81583,
+"feeApyPct": 19.90646,
+"pool": "909fe19c-503d-595e-8d48-5a78359db051"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "CVX-CRV",
+"fee": 1.0,
+"tvlUsd": 115084,
+"volumeUsd7d": 139447.50265,
+"feeApyPct": 18.2353,
+"pool": "dbc6cfdc-1d03-4891-8a6b-82323805668e"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "LINK-WETH",
+"fee": 0.3,
+"tvlUsd": 114731,
+"volumeUsd7d": 21635.29492,
+"feeApyPct": 3.32746,
+"pool": "86c29c12-4404-495b-a5af-ca0c1fb5c6b5"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-PEPE",
+"fee": 0.25,
+"tvlUsd": 114432,
+"volumeUsd7d": 37242.08746,
+"feeApyPct": 4.876,
+"pool": "9df54196-5997-55bb-bbbf-25a207309d13"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "MM-USDC",
+"fee": 1.0,
+"tvlUsd": 114291,
+"volumeUsd7d": 1059.43728,
+"feeApyPct": 0.08652,
+"pool": "ef8315ea-2eba-48f8-98a8-3bfd6ab8e021"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-PAXG",
+"fee": 0.3,
+"tvlUsd": 113632,
+"volumeUsd7d": 51673.36922,
+"feeApyPct": 1.70834,
+"pool": "32602865-4a5c-4373-b095-c6856ced4df3"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-PNKSTR",
+"fee": 1.0,
+"tvlUsd": 113426,
+"volumeUsd7d": 3858.87145,
+"feeApyPct": 0.01384,
+"pool": "6bbfdf37-902d-4d81-be16-258cbfcc1da9"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SAVM-WETH",
+"fee": 1.0,
+"tvlUsd": 113380,
+"volumeUsd7d": 27.77826,
+"feeApyPct": 0.00379,
+"pool": "eadb12dc-a9d3-4b8f-992c-2c1cffe491c1"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-\u5e01\u5b89\u4eba\u751f",
+"fee": 1.0,
+"tvlUsd": 113221,
+"volumeUsd7d": 51031.78715,
+"feeApyPct": 44.18139,
+"pool": "48610b3f-d1ba-4b05-8c8d-4a4b0a8ccfdc"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-GTC",
+"fee": 1.0,
+"tvlUsd": 112646,
+"volumeUsd7d": 19481.16028,
+"feeApyPct": 8.94268,
+"pool": "b5c5e6dd-56f9-4633-a420-9940c6694e6c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "BET-USDT",
+"fee": 0.3,
+"tvlUsd": 111882,
+"volumeUsd7d": 56.546,
+"feeApyPct": 0.00123,
+"pool": "3e80e8c9-e344-4a52-aea2-d2ae0c204ed3"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "USDC-OVER",
+"fee": 1.0,
+"tvlUsd": 111046,
+"volumeUsd7d": 10632.49389,
+"feeApyPct": 10.49,
+"pool": "685a29c0-9517-4149-b9e2-c17a662d7a66"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "USDS-USDC.E",
+"fee": 0.05,
+"tvlUsd": 110821,
+"volumeUsd7d": 15011.63938,
+"feeApyPct": 0.24954,
+"pool": "bb832f3a-6404-486d-bbfe-475a2f72a886"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-BLOCK",
+"fee": 1.0,
+"tvlUsd": 108848,
+"volumeUsd7d": 17737.89188,
+"feeApyPct": 3.63082,
+"pool": "21dfa227-f69a-402c-9b63-6da59a97feee"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "SOL-WBNB",
+"fee": 0.3,
+"tvlUsd": 108688,
+"volumeUsd7d": 131276.06369,
+"feeApyPct": 4.02928,
+"pool": "1f3942f4-9386-43a4-875a-e6c13a453d20"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WBTC-USDT",
+"fee": 0.3,
+"tvlUsd": 108673,
+"volumeUsd7d": 140971.69765,
+"feeApyPct": 3.86649,
+"pool": "5bcf8b78-052c-4fa2-91cb-3d92542e8d14"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-ZPC",
+"fee": 1.0,
+"tvlUsd": 108550,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "37115708-79b0-485b-942d-661e0a64b137"
+},
+{
+"project": "uniswap-v3",
+"chain": "Avalanche",
+"symbol": "USDT-MQT",
+"fee": 0.05,
+"tvlUsd": 108327,
+"volumeUsd7d": 84049.29501,
+"feeApyPct": 3.80147,
+"pool": "f898faea-1f3b-4a5c-a6da-3ab0efdf188c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "AAVE-USDC",
+"fee": 0.3,
+"tvlUsd": 107798,
+"volumeUsd7d": 179816.55507,
+"feeApyPct": 4.85559,
+"pool": "2738d44a-6272-4a67-8f11-dce41600c36f"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WMATIC-WETH",
+"fee": 0.05,
+"tvlUsd": 107769,
+"volumeUsd7d": 928792.08492,
+"feeApyPct": 8.64172,
+"pool": "684919ff-13a1-4bae-83ac-249ae1424905"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "BOX-WBNB",
+"fee": 1.0,
+"tvlUsd": 106803,
+"volumeUsd7d": 18120.61488,
+"feeApyPct": 3.20386,
+"pool": "453c7e94-b24d-4352-8684-66f9dab3e88b"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-EVAA",
+"fee": 0.3,
+"tvlUsd": 106695,
+"volumeUsd7d": 11503550.25315,
+"feeApyPct": 2225.81963,
+"pool": "a49c5623-3e9a-4979-8729-91003ea3ed67"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "CRO-WETH",
+"fee": 1.0,
+"tvlUsd": 106509,
+"volumeUsd7d": 5026.0813,
+"feeApyPct": 0.35026,
+"pool": "c2859369-1954-46b0-a692-8a9c5aa77624"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "RALLY-USDC",
+"fee": 2.0,
+"tvlUsd": 106057,
+"volumeUsd7d": 20080.55472,
+"feeApyPct": 10.8715,
+"pool": "8ba0fe2f-37a7-4965-9825-2f186103e338"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "XSGD-USDC",
+"fee": 0.7,
+"tvlUsd": 105212,
+"volumeUsd7d": 33700.62164,
+"feeApyPct": 8.93457,
+"pool": "b3174bf4-6434-5bdf-bee5-d1a61635114d"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-NMR",
+"fee": 0.29,
+"tvlUsd": 105203,
+"volumeUsd7d": 45305.15468,
+"feeApyPct": 9.34673,
+"pool": "778575e6-2083-498f-9052-83d80742801d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "USDR-USDT",
+"fee": 0.3,
+"tvlUsd": 104939,
+"volumeUsd7d": 18.32958,
+"feeApyPct": 0.00218,
+"pool": "75265cac-2725-5b28-a5bb-e3ff0e57eb3a"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "USDC-OPSBTC",
+"fee": 0.3,
+"tvlUsd": 104897,
+"volumeUsd7d": 36611.7579,
+"feeApyPct": 1.97232,
+"pool": "6b0355d8-48c1-553f-84f5-f2490f798e3d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "GLQ-WETH",
+"fee": 1.0,
+"tvlUsd": 104424,
+"volumeUsd7d": 1464.53707,
+"feeApyPct": 0.43018,
+"pool": "92ab6a52-060a-49ff-950c-dfdfb345bf87"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "DAI-USDT",
+"fee": 0.01,
+"tvlUsd": 104420,
+"volumeUsd7d": 1949847.3763,
+"feeApyPct": 4.49345,
+"pool": "9d5b201d-7426-4646-9900-77270e727196"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-ESS",
+"fee": 1.0,
+"tvlUsd": 103874,
+"volumeUsd7d": 20279.83196,
+"feeApyPct": 3.33394,
+"pool": "cb91d3b2-eefe-4ba1-8f9e-a2d2311dc2f1"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "USDR-USDC",
+"fee": 0.3,
+"tvlUsd": 103705,
+"volumeUsd7d": 212.36229,
+"feeApyPct": 0.00212,
+"pool": "11ee7058-d5b8-5edb-a17b-d78b1adafa5e"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "ETH-WBNB",
+"fee": 0.3,
+"tvlUsd": 103487,
+"volumeUsd7d": 67844.12664,
+"feeApyPct": 3.01747,
+"pool": "7d7d19f1-4a2f-4003-a92e-9702ff225073"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "USDC-UNI",
+"fee": 0.3,
+"tvlUsd": 103481,
+"volumeUsd7d": 178772.58695,
+"feeApyPct": 9.78407,
+"pool": "e1c66b61-6d4d-4906-ad4d-8e8f5b53551c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "EEFI-WETH",
+"fee": 1.0,
+"tvlUsd": 103150,
+"volumeUsd7d": 3136.02673,
+"feeApyPct": 0.39496,
+"pool": "376cf231-1d3f-4a3b-a3d9-711bfec66301"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDT-FWUSDT",
+"fee": 0.0,
+"tvlUsd": 103086,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "2cd1f7c8-7b76-4bf2-bf9e-26458c9fa607"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-SLVON",
+"fee": 0.29,
+"tvlUsd": 102750,
+"volumeUsd7d": 24393.13398,
+"feeApyPct": 0.44485,
+"pool": "1f4f94e1-52c0-515b-9119-4bd2ee4b0c2c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Celo",
+"symbol": "WARS-USD\u20ae",
+"fee": 0.01,
+"tvlUsd": 102415,
+"volumeUsd7d": 1630929.65451,
+"feeApyPct": 6.25067,
+"pool": "dbb75486-4a6d-5cb2-aff8-bb463a393270"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "JSPY-USDC",
+"fee": 0.05,
+"tvlUsd": 102348,
+"volumeUsd7d": 1609.46217,
+"feeApyPct": 0.00104,
+"pool": "6c60051a-b6e5-554f-b9c8-94403e788c28"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "HARAMBE-WETH",
+"fee": 1.0,
+"tvlUsd": 102157,
+"volumeUsd7d": 2.00226,
+"feeApyPct": 0.00596,
+"pool": "601b6bd7-331a-434d-9d26-b52c1bdf6f1e"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "NVDAON-USDC",
+"fee": 0.51,
+"tvlUsd": 102125,
+"volumeUsd7d": 319412.29471,
+"feeApyPct": 17.63072,
+"pool": "f3db4f24-581c-568b-bfc1-fed1f8812eeb"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "CBETH-WETH",
+"fee": 0.05,
+"tvlUsd": 101951,
+"volumeUsd7d": 125417.92298,
+"feeApyPct": 0.02789,
+"pool": "473a2c92-cc86-4f86-b380-85141bcec627"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ELEVATE-USDT",
+"fee": 0.3,
+"tvlUsd": 101233,
+"volumeUsd7d": 72662.39538,
+"feeApyPct": 8.79162,
+"pool": "67dc17a2-c2f7-4113-8f0c-d57c2facc056"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "LINK-USDT",
+"fee": 0.3,
+"tvlUsd": 101046,
+"volumeUsd7d": 204590.40671,
+"feeApyPct": 22.35621,
+"pool": "46528137-34ed-4b6e-8777-1da83c5092cf"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-FINALE",
+"fee": 1.0,
+"tvlUsd": 100863,
+"volumeUsd7d": 537.7162,
+"feeApyPct": 0,
+"pool": "01c0e998-100e-4e03-9cc7-7964a2ee403b"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-VIRTUAL",
+"fee": 1.0,
+"tvlUsd": 100711,
+"volumeUsd7d": 3128.80889,
+"feeApyPct": 0.41541,
+"pool": "e5beb1d5-7b72-4e23-8288-b62cb385d3a2"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "BITCOIN-WETH",
+"fee": 1.0,
+"tvlUsd": 100469,
+"volumeUsd7d": 221.3904,
+"feeApyPct": 0.03242,
+"pool": "458bebdc-d4d2-410f-9338-93d295c4e934"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "USDC-BOB",
+"fee": 0.01,
+"tvlUsd": 100038,
+"volumeUsd7d": 39.65314,
+"feeApyPct": 9e-05,
+"pool": "54499181-d8b0-4677-b918-6724f7979122"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "FRXUSD-USDS",
+"fee": 0.0,
+"tvlUsd": 100011,
+"volumeUsd7d": 4086614.38948,
+"feeApyPct": 0.38067,
+"pool": "62bb8143-3ac8-53f0-8551-bda5bbb8f17a"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "YB-CRVUSD",
+"fee": 0.9,
+"tvlUsd": 99644,
+"volumeUsd7d": 278603.64698,
+"feeApyPct": 91.20659,
+"pool": "ed74bfcf-4298-5004-9b34-0d18aa1c054d"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "REZ-USDC",
+"fee": 1.0,
+"tvlUsd": 99007,
+"volumeUsd7d": 11765.08559,
+"feeApyPct": 0.39243,
+"pool": "f74431c5-7307-4a3b-9d17-3a30924a1b59"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SAFE-WETH",
+"fee": 0.3,
+"tvlUsd": 98876,
+"volumeUsd7d": 171141.14603,
+"feeApyPct": 25.82014,
+"pool": "2505d5de-74c0-4d4c-b9cb-8ce082319f74"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-FXS",
+"fee": 0.9,
+"tvlUsd": 98291,
+"volumeUsd7d": 3136.11689,
+"feeApyPct": 0.33828,
+"pool": "a0253936-1323-5f2f-b9f2-2ced7b087bad"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "GLM-WETH",
+"fee": 0.3,
+"tvlUsd": 97480,
+"volumeUsd7d": 13.23182,
+"feeApyPct": 0.00105,
+"pool": "7cb7a611-466e-4cfe-8bcc-f9a4ba25e48b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-ARB",
+"fee": 0.3,
+"tvlUsd": 97109,
+"volumeUsd7d": 76149.77127,
+"feeApyPct": 4.0479,
+"pool": "483c0801-b3c5-4873-87d9-a84a8de4ec92"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-AXLUSDC",
+"fee": 0.01,
+"tvlUsd": 96253,
+"volumeUsd7d": 56505.47497,
+"feeApyPct": 0.47455,
+"pool": "94f366ab-9d2a-4d2c-b49d-d07b3a859929"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-PEPU",
+"fee": 0.3,
+"tvlUsd": 96159,
+"volumeUsd7d": 9023.00065,
+"feeApyPct": 0.38784,
+"pool": "c3b58e2f-30d3-49c0-a47e-c5d2d87f123d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "FET-WETH",
+"fee": 1.0,
+"tvlUsd": 96113,
+"volumeUsd7d": 39280.20604,
+"feeApyPct": 12.58688,
+"pool": "2d8f7a82-79b7-4cb0-96aa-dcda4bfaf688"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "TEL-WETH",
+"fee": 0.3,
+"tvlUsd": 96047,
+"volumeUsd7d": 725231.10148,
+"feeApyPct": 89.76088,
+"pool": "4df1cf5f-d247-43f1-8983-e433431de6f0"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PUFFER-WETH",
+"fee": 1.0,
+"tvlUsd": 95972,
+"volumeUsd7d": 43346.65382,
+"feeApyPct": 12.97085,
+"pool": "f6b15f67-cb03-4ed6-be34-74b6f148d452"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "NVDAB-USDT",
+"fee": 0.05,
+"tvlUsd": 95807,
+"volumeUsd7d": 1455225.14907,
+"feeApyPct": 17.27739,
+"pool": "d58b2d86-df88-56b9-9212-930d8a164095"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "PENDLE-WETH",
+"fee": 0.05,
+"tvlUsd": 95340,
+"volumeUsd7d": 317750.61802,
+"feeApyPct": 2.09748,
+"pool": "c4f27457-0d3d-4f6d-8c3e-eb1a0e6e91b8"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "XAUT-USDT",
+"fee": 0.05,
+"tvlUsd": 95154,
+"volumeUsd7d": 145985.42261,
+"feeApyPct": 0.38286,
+"pool": "ca452014-2321-5b3d-8d6f-1af2d0475674"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "SMT-WBNB",
+"fee": 0.3,
+"tvlUsd": 95104,
+"volumeUsd7d": 2150.51313,
+"feeApyPct": 0.05805,
+"pool": "69f5d437-0aa7-4651-b600-bf83b36002d4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Avalanche",
+"symbol": "USDC-WH2C",
+"fee": 1.0,
+"tvlUsd": 94840,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "0d3e9a15-268f-4d1d-bc6a-75f6a62da282"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-WQUIL",
+"fee": 1.0,
+"tvlUsd": 93687,
+"volumeUsd7d": 62734.38145,
+"feeApyPct": 2.43032,
+"pool": "8bebfb43-8ca7-490a-9876-60b13b2f7049"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "INDEX-USDC",
+"fee": 0.3,
+"tvlUsd": 93615,
+"volumeUsd7d": 32506.96787,
+"feeApyPct": 4.55685,
+"pool": "c3cbb948-fdbc-48ed-9cca-c25286f9381c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WQUIL-WETH",
+"fee": 1.0,
+"tvlUsd": 93307,
+"volumeUsd7d": 1089.9115,
+"feeApyPct": 0.04731,
+"pool": "e6a57a2f-cf83-46a9-b762-e6b95b84379f"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USP-USDC",
+"fee": 0.05,
+"tvlUsd": 92671,
+"volumeUsd7d": 68553.44439,
+"feeApyPct": 10.77401,
+"pool": "db0e1560-796b-4067-a115-369abdf96e68"
+},
+{
+"project": "uniswap-v3",
+"chain": "Avalanche",
+"symbol": "USDC-AXLUSDC",
+"fee": 0.01,
+"tvlUsd": 92600,
+"volumeUsd7d": 65185.29264,
+"feeApyPct": 0.02378,
+"pool": "47fef03c-bb52-4d8a-804d-1e77f067dd46"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-UNI",
+"fee": 0.25,
+"tvlUsd": 92299,
+"volumeUsd7d": 320261.21532,
+"feeApyPct": 18.95894,
+"pool": "27e3e9e0-ae3b-5d11-9c1f-c20fd646aa56"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WBTC-USDC",
+"fee": 0.05,
+"tvlUsd": 92043,
+"volumeUsd7d": 1622341.41914,
+"feeApyPct": 9.65104,
+"pool": "c3db3138-ae76-4675-8b97-7b28c5a7dd1b"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-OLY",
+"fee": 1.0,
+"tvlUsd": 91939,
+"volumeUsd7d": 10972.33351,
+"feeApyPct": 1.28111,
+"pool": "5a0c564e-c96f-5ee7-97b1-7b4a73f47fdc"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-USDC",
+"fee": 0.01,
+"tvlUsd": 91841,
+"volumeUsd7d": 312669.73941,
+"feeApyPct": 0.58419,
+"pool": "2d4ca6f7-b980-49df-b32e-91f613ae9e09"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "KP3R-WETH",
+"fee": 1.0,
+"tvlUsd": 91775,
+"volumeUsd7d": 519.75628,
+"feeApyPct": 0,
+"pool": "73af0123-ecdf-4952-9799-fb9be4f2833f"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "RAVE-USDT",
+"fee": 0.3,
+"tvlUsd": 91228,
+"volumeUsd7d": 69766.0504,
+"feeApyPct": 21.40199,
+"pool": "23dcb82b-a76d-468f-a2b0-bd5bc01a0c79"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "LAVA-WETH",
+"fee": 0.05,
+"tvlUsd": 91156,
+"volumeUsd7d": 14.59628,
+"feeApyPct": 0,
+"pool": "292673f0-42de-4073-b128-1382a4d19e25"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-REACT",
+"fee": 2.5,
+"tvlUsd": 90900,
+"volumeUsd7d": 22753.53528,
+"feeApyPct": 24.69561,
+"pool": "72c6fa77-eed2-4b88-acbc-90718b0b966b"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-PUFFER",
+"fee": 1.0,
+"tvlUsd": 90869,
+"volumeUsd7d": 127966.50906,
+"feeApyPct": 218.56566,
+"pool": "72fc66c6-3e16-49ba-aef4-0adbaabb8776"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WBTC-ARB",
+"fee": 0.3,
+"tvlUsd": 90542,
+"volumeUsd7d": 232692.22365,
+"feeApyPct": 13.0383,
+"pool": "b318f61c-b1b1-4bed-9fcd-421c50dcd1c3"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-KRL",
+"fee": 0.3,
+"tvlUsd": 90201,
+"volumeUsd7d": 2735.40491,
+"feeApyPct": 0,
+"pool": "fc839036-4ef2-42c7-860c-7f6349b84293"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-PORK",
+"fee": 1.0,
+"tvlUsd": 90152,
+"volumeUsd7d": 33462.47691,
+"feeApyPct": 27.34948,
+"pool": "1dc087f9-d367-4dae-a391-1e798891fdb1"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-GRT",
+"fee": 0.3,
+"tvlUsd": 89921,
+"volumeUsd7d": 149822.78082,
+"feeApyPct": 56.05871,
+"pool": "43c7c765-6c45-46ef-8b51-2fcc97afcf36"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-BIO",
+"fee": 0.3,
+"tvlUsd": 89779,
+"volumeUsd7d": 47850.90774,
+"feeApyPct": 5.02868,
+"pool": "b376af99-84eb-470e-91c8-9aaeccb659b0"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-UNI",
+"fee": 0.3,
+"tvlUsd": 89140,
+"volumeUsd7d": 252298.88004,
+"feeApyPct": 26.30989,
+"pool": "f1ba8d81-8eae-46af-872d-fea7b4fbf011"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "ETH-USDT",
+"fee": 0.05,
+"tvlUsd": 89004,
+"volumeUsd7d": 510549.27579,
+"feeApyPct": 9.68706,
+"pool": "d0f8a106-5eeb-4abd-a313-9245192e822b"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-RALLY",
+"fee": 1.0,
+"tvlUsd": 88881,
+"volumeUsd7d": 78097.73575,
+"feeApyPct": 46.12677,
+"pool": "cbfd606c-ba6d-4392-a274-6a0d8947bce8"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "GEOD-USDT",
+"fee": 1.0,
+"tvlUsd": 88487,
+"volumeUsd7d": 2.13453,
+"feeApyPct": 0,
+"pool": "f2224af1-30eb-4c1a-bcba-b517d54ff3b8"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "DAI-USDT",
+"fee": 0.01,
+"tvlUsd": 88484,
+"volumeUsd7d": 2363074.86354,
+"feeApyPct": 3.43393,
+"pool": "ad98abba-0691-4392-a1a5-3a3eaefc78cb"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WBTC-LINK",
+"fee": 0.3,
+"tvlUsd": 88376,
+"volumeUsd7d": 77827.10938,
+"feeApyPct": 8.66581,
+"pool": "a34950f1-e34e-4be0-8ef8-9f509a286b46"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-STOCKER",
+"fee": 3.01,
+"tvlUsd": 88359,
+"volumeUsd7d": 1334.24416,
+"feeApyPct": 1.14761,
+"pool": "f8a05d16-6721-5db4-bc11-2d2e914e82cb"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "XRP-WBNB",
+"fee": 0.3,
+"tvlUsd": 88235,
+"volumeUsd7d": 53618.78704,
+"feeApyPct": 1.56783,
+"pool": "96da613c-8ae3-49b3-98a7-613e924fcd56"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDAF-USDT",
+"fee": 0.05,
+"tvlUsd": 88173,
+"volumeUsd7d": 4585.75108,
+"feeApyPct": 0.11244,
+"pool": "5a608607-8c8f-495f-93b6-a5582791270b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-BRLA",
+"fee": 0.05,
+"tvlUsd": 87656,
+"volumeUsd7d": 1544239.35112,
+"feeApyPct": 24.98438,
+"pool": "9788bb03-a6fc-4d68-8e50-125caf1b2cec"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "STRCX-USDC",
+"fee": 0.09,
+"tvlUsd": 87485,
+"volumeUsd7d": 549155.09487,
+"feeApyPct": 44.29696,
+"pool": "9332bf35-d7f8-57ad-975c-b1e3627bb1ab"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "GNO-USDT",
+"fee": 1.0,
+"tvlUsd": 87447,
+"volumeUsd7d": 109801.0964,
+"feeApyPct": 63.37406,
+"pool": "9168b7ba-4684-4778-a5a0-8f99ab95cc4b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDT-SLVON",
+"fee": 0.3,
+"tvlUsd": 86962,
+"volumeUsd7d": 0.10462,
+"feeApyPct": 0,
+"pool": "7025bf35-162a-45b2-9972-a8332f9a3b00"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-UMA",
+"fee": 1.0,
+"tvlUsd": 86662,
+"volumeUsd7d": 19914.93126,
+"feeApyPct": 10.70597,
+"pool": "8802c435-4e44-4bef-827f-d3a9fd85b75b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PEPU-WETH",
+"fee": 0.3,
+"tvlUsd": 86648,
+"volumeUsd7d": 70.11966,
+"feeApyPct": 0.00318,
+"pool": "f2149cfe-bffd-45c0-8ceb-b5ee490f16b7"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-USDT",
+"fee": 0.05,
+"tvlUsd": 86599,
+"volumeUsd7d": 1816.98387,
+"feeApyPct": 0.03194,
+"pool": "139e1e08-2111-4f40-9588-b8a6028afad2"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "WETH-AAVE",
+"fee": 0.3,
+"tvlUsd": 86246,
+"volumeUsd7d": 52425.07266,
+"feeApyPct": 3.10627,
+"pool": "99479970-c3d5-4b4b-85b6-d9821da99e53"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-PEPE",
+"fee": 1.0,
+"tvlUsd": 85610,
+"volumeUsd7d": 5466.38869,
+"feeApyPct": 1.57433,
+"pool": "5bc939b7-9b68-442b-89de-ed4f3833cfda"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-WBNB",
+"fee": 1.0,
+"tvlUsd": 85552,
+"volumeUsd7d": 52382.97954,
+"feeApyPct": 3.16954,
+"pool": "4acd9caa-decd-492e-9a3a-261caa28b816"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "RSR-WETH",
+"fee": 0.3,
+"tvlUsd": 85472,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "7e308dcf-b3da-48dc-82ba-5ae630c5d2f4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-WETH",
+"fee": 0.3,
+"tvlUsd": 85385,
+"volumeUsd7d": 65810.84506,
+"feeApyPct": 3.15481,
+"pool": "ed8ac635-8ef9-499d-a235-449ac977923e"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-CRV",
+"fee": 0.9,
+"tvlUsd": 84940,
+"volumeUsd7d": 158009.99569,
+"feeApyPct": 16.7536,
+"pool": "dc3213e1-8db8-57c4-aeae-62715eb11e22"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "BDT-WETH",
+"fee": 0.3,
+"tvlUsd": 83477,
+"volumeUsd7d": 29.99132,
+"feeApyPct": 0.03278,
+"pool": "44e3665b-3c73-4d11-b534-599811608af4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Avalanche",
+"symbol": "USDT-WAVAX",
+"fee": 0.3,
+"tvlUsd": 83460,
+"volumeUsd7d": 9312.67399,
+"feeApyPct": 0.67935,
+"pool": "50b71026-fc5a-471e-bbb0-fd2cc46447b5"
+},
+{
+"project": "uniswap-v3",
+"chain": "Avalanche",
+"symbol": "NYA-WAVAX",
+"fee": 0.01,
+"tvlUsd": 82249,
+"volumeUsd7d": 5610.93227,
+"feeApyPct": 0.00825,
+"pool": "bc8c743a-42e2-43bc-ba3f-eb0fc223afdb"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ARROW-USDC",
+"fee": 0.3,
+"tvlUsd": 82114,
+"volumeUsd7d": 4282.52005,
+"feeApyPct": 0.11988,
+"pool": "eba9de64-0140-5e52-a043-6a7e7136e79a"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-DIME",
+"fee": 1.0,
+"tvlUsd": 81933,
+"volumeUsd7d": 42015.14257,
+"feeApyPct": 27.20986,
+"pool": "3ed29f8c-c721-4c15-8b27-3ebc61a63ebc"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-FUSE",
+"fee": 1.1,
+"tvlUsd": 81792,
+"volumeUsd7d": 7395.20452,
+"feeApyPct": 0.71907,
+"pool": "5ffcd1ed-3d8e-579f-b669-9b21bfb4388d"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "BNB-USDT",
+"fee": 0.8,
+"tvlUsd": 81072,
+"volumeUsd7d": 44478.49482,
+"feeApyPct": 7.68881,
+"pool": "35198ecc-588f-4028-8235-e494709c4b38"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "TKING-WETH",
+"fee": 0.3,
+"tvlUsd": 80771,
+"volumeUsd7d": 1391.50612,
+"feeApyPct": 0.42989,
+"pool": "f1eb7730-3497-4449-a373-28abe9177d92"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "USSD-USDT",
+"fee": 0.3,
+"tvlUsd": 80693,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "184457c4-03ff-4d14-97d9-3e6e2bec9e6d"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-LDO",
+"fee": 0.3,
+"tvlUsd": 79970,
+"volumeUsd7d": 25403.76252,
+"feeApyPct": 6.10889,
+"pool": "db15dc51-7ffe-4ed0-a823-b38dd4e80e94"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-GROVE",
+"fee": 0.3,
+"tvlUsd": 79478,
+"volumeUsd7d": 223465.12989,
+"feeApyPct": 36.67504,
+"pool": "bcc6e51c-0db7-503f-b52e-7d5e0756f463"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "MOBY-WETH",
+"fee": 0.3,
+"tvlUsd": 78986,
+"volumeUsd7d": 51.95689,
+"feeApyPct": 0.05188,
+"pool": "3825a5cc-3d60-452e-ac5d-9df1c678221d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PEPES-WETH",
+"fee": 1.0,
+"tvlUsd": 78758,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "3cad2d2c-09f7-4126-87fe-b7f670f29ab4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "ALEPH-WETH",
+"fee": 1.0,
+"tvlUsd": 78586,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "f8ceda2b-08e7-4ec5-a567-d53ae2e76347"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-INJ",
+"fee": 0.3,
+"tvlUsd": 78485,
+"volumeUsd7d": 341929.1878,
+"feeApyPct": 24.5617,
+"pool": "59695fdd-1382-48e7-ac2e-3e0689ecb54b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "MORPHO-WETH",
+"fee": 0.3,
+"tvlUsd": 78121,
+"volumeUsd7d": 50523.27457,
+"feeApyPct": 2.3011,
+"pool": "53da6e5a-778d-40d5-a5f3-f188b27cb576"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WBTC-CBBTC",
+"fee": 0.3,
+"tvlUsd": 77912,
+"volumeUsd7d": 292.72834,
+"feeApyPct": 0,
+"pool": "f2c2531d-6e3d-4b62-b227-2a2f38b84a50"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-LSETH",
+"fee": 0.05,
+"tvlUsd": 77898,
+"volumeUsd7d": 0.63098,
+"feeApyPct": 0,
+"pool": "434f05af-7128-4d40-93f8-22db263f927d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "USDC-SIT",
+"fee": 1.0,
+"tvlUsd": 77676,
+"volumeUsd7d": 83286.11981,
+"feeApyPct": 42.81163,
+"pool": "a1a2acf5-37dd-4167-93d5-659461489d06"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "HEX-WETH",
+"fee": 0.3,
+"tvlUsd": 77670,
+"volumeUsd7d": 58422.59821,
+"feeApyPct": 4.09441,
+"pool": "4ea1ebc3-b8b1-4d5b-a4ad-f178ebcfc219"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-VIBE",
+"fee": 1.0,
+"tvlUsd": 77587,
+"volumeUsd7d": 22940.41614,
+"feeApyPct": 3.90135,
+"pool": "6c34cb29-1f05-5633-bba6-866795c877d0"
+},
+{
+"project": "uniswap-v3",
+"chain": "Avalanche",
+"symbol": "BTC.B-WAVAX",
+"fee": 0.05,
+"tvlUsd": 77320,
+"volumeUsd7d": 7432.18644,
+"feeApyPct": 0.1331,
+"pool": "6c1cfec2-eff4-44da-b79b-0c1d0012c428"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "UB-USDT",
+"fee": 1.0,
+"tvlUsd": 77109,
+"volumeUsd7d": 42117.84338,
+"feeApyPct": 14.18354,
+"pool": "70d14a6c-9925-42b8-b181-ffc8a9f9ba02"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-EPH",
+"fee": 0.0,
+"tvlUsd": 76166,
+"volumeUsd7d": 69121.94758,
+"feeApyPct": 0,
+"pool": "5a94c5e1-9ae1-59c6-b7e7-b35238f8fb4f"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "XRP-ETH",
+"fee": 0.3,
+"tvlUsd": 75903,
+"volumeUsd7d": 71755.85109,
+"feeApyPct": 4.71808,
+"pool": "507f955a-fa25-4106-a963-e1e552546fac"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-MSFTB",
+"fee": 0.3,
+"tvlUsd": 75687,
+"volumeUsd7d": 197209.03616,
+"feeApyPct": 1.4591,
+"pool": "08d2e596-9360-5b4b-8156-370f3a5210f3"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-VAR",
+"fee": 0.0,
+"tvlUsd": 75665,
+"volumeUsd7d": 5134445.70131,
+"feeApyPct": 0,
+"pool": "d21ead83-711a-528b-9fe1-53cd5de82c59"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "WETH-WBTC",
+"fee": 0.05,
+"tvlUsd": 75545,
+"volumeUsd7d": 167503.8456,
+"feeApyPct": 2.49529,
+"pool": "b512fab1-bdb3-4250-a4fa-4ce52781ad11"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "TBTC-WETH",
+"fee": 0.05,
+"tvlUsd": 75179,
+"volumeUsd7d": 136842.95058,
+"feeApyPct": 1.15704,
+"pool": "2fa7e5cc-8f92-4190-90e5-2765c33f1dd0"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-ONDO",
+"fee": 0.9,
+"tvlUsd": 74881,
+"volumeUsd7d": 118628.40663,
+"feeApyPct": 44.45175,
+"pool": "f10fe570-df4f-56b5-a979-b6bfaf3842fb"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "SUT-USDT",
+"fee": 1.0,
+"tvlUsd": 74746,
+"volumeUsd7d": 833797.56089,
+"feeApyPct": 570.90758,
+"pool": "9692e0b1-afc2-4e24-ac63-2bb2b1779c9f"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-TAKI",
+"fee": 1.0,
+"tvlUsd": 74419,
+"volumeUsd7d": 110.01902,
+"feeApyPct": 0.06308,
+"pool": "22cd812d-97b1-4145-b6e4-85ed0278f070"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-XPR",
+"fee": 1.0,
+"tvlUsd": 74385,
+"volumeUsd7d": 178887.76781,
+"feeApyPct": 119.41205,
+"pool": "005c20d2-5e52-47eb-b814-47d870a608d2"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "RAIN-WETH",
+"fee": 0.01,
+"tvlUsd": 74123,
+"volumeUsd7d": 196137.01267,
+"feeApyPct": 1e-05,
+"pool": "67e1af02-d186-47bd-bd0f-584f1d115548"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-W",
+"fee": 0.3,
+"tvlUsd": 73881,
+"volumeUsd7d": 81261.01771,
+"feeApyPct": 29.71313,
+"pool": "1b38e6dd-ee9b-47e8-b2bd-81ae87abe357"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-FLT",
+"fee": 1.0,
+"tvlUsd": 73756,
+"volumeUsd7d": 28246.62309,
+"feeApyPct": 10.61601,
+"pool": "0be0578a-fccc-417f-ba96-e3bd1ea997b3"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-ZC",
+"fee": 1.0,
+"tvlUsd": 73714,
+"volumeUsd7d": 2.81851,
+"feeApyPct": 0.00758,
+"pool": "88362329-5b46-5eb9-8fa3-aa9f8497968c"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-AKITA",
+"fee": 1.0,
+"tvlUsd": 73656,
+"volumeUsd7d": 18171.18393,
+"feeApyPct": 1.39266,
+"pool": "8ba271a3-1a72-4a60-b979-5a36ac1f2c2b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "PEOPLE-WETH",
+"fee": 1.0,
+"tvlUsd": 73629,
+"volumeUsd7d": 21804.80704,
+"feeApyPct": 79.64719,
+"pool": "44f19b04-894a-48f1-bef6-6a803990dca1"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-USDC",
+"fee": 1.0,
+"tvlUsd": 73594,
+"volumeUsd7d": 27847.96834,
+"feeApyPct": 4.37541,
+"pool": "73abd456-ad4d-45df-9a47-86758ab5a8ef"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-SEND",
+"fee": 1.0,
+"tvlUsd": 73453,
+"volumeUsd7d": 67788.89757,
+"feeApyPct": 43.23089,
+"pool": "33357fad-77e5-58d4-b92c-03a7159b87f8"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-SQGROW",
+"fee": 3.0,
+"tvlUsd": 72859,
+"volumeUsd7d": 53078.9102,
+"feeApyPct": 407.26079,
+"pool": "4534e56b-e9fa-49e0-bcf5-f3f11954e59b"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-VEE",
+"fee": 1.0,
+"tvlUsd": 72769,
+"volumeUsd7d": 194.43409,
+"feeApyPct": 0.02756,
+"pool": "92974aef-911e-4765-a74f-476c9b847583"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "MATIC-WETH",
+"fee": 0.3,
+"tvlUsd": 72757,
+"volumeUsd7d": 3418.34924,
+"feeApyPct": 0.55059,
+"pool": "24b1e211-9e93-48d6-9be1-ad995c62656b"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-ESPORTS",
+"fee": 0.3,
+"tvlUsd": 72236,
+"volumeUsd7d": 587832.86771,
+"feeApyPct": 33.69358,
+"pool": "18665e0b-45f1-4d3c-8a22-bab0b51d08ef"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "WSM-WBNB",
+"fee": 0.3,
+"tvlUsd": 72159,
+"volumeUsd7d": 230.75265,
+"feeApyPct": 0.00474,
+"pool": "30c4a489-ce5f-4289-b4ba-dc2da323a087"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "ZRO-WETH",
+"fee": 0.3,
+"tvlUsd": 71723,
+"volumeUsd7d": 257598.0036,
+"feeApyPct": 24.78325,
+"pool": "c48e0049-063d-4976-88c2-961df59ec51a"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "USDC-AXLUSDC",
+"fee": 0.01,
+"tvlUsd": 71567,
+"volumeUsd7d": 12017.30659,
+"feeApyPct": 0.00261,
+"pool": "50d13551-57cc-4029-817f-21a8d018e9e7"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "RIO-USDT",
+"fee": 3.0,
+"tvlUsd": 71236,
+"volumeUsd7d": 7412.3029,
+"feeApyPct": 32.00071,
+"pool": "f12f53aa-4d96-5dbb-a6be-8a9a76452338"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "UNI-LINK",
+"fee": 0.3,
+"tvlUsd": 71194,
+"volumeUsd7d": 55855.76466,
+"feeApyPct": 8.37986,
+"pool": "9647dd4e-f172-474d-987a-5feb426ec1c3"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-TITANX",
+"fee": 1.0,
+"tvlUsd": 70982,
+"volumeUsd7d": 5227.93046,
+"feeApyPct": 0.71728,
+"pool": "e6fa00c4-08ec-4444-9603-fbcef8813c44"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-BENAT",
+"fee": 5.0,
+"tvlUsd": 70856,
+"volumeUsd7d": 121606.35753,
+"feeApyPct": 339.04154,
+"pool": "5d71afa1-3905-49cb-b99f-669c22a6ffd3"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-EURC",
+"fee": 1.0,
+"tvlUsd": 70790,
+"volumeUsd7d": 18716.37563,
+"feeApyPct": 2.55589,
+"pool": "bda4aa41-8d75-4131-8999-f07c5c34c2a0"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "HAN-WBTC",
+"fee": 1.0,
+"tvlUsd": 70390,
+"volumeUsd7d": 99.18223,
+"feeApyPct": 0,
+"pool": "59a6ad92-662b-4030-9fc8-f75204773ffa"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-UPEG",
+"fee": 1.0,
+"tvlUsd": 69758,
+"volumeUsd7d": 58741.68979,
+"feeApyPct": 16.95372,
+"pool": "455c4729-92b2-45e3-8cb5-144d5ac9f5f9"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-SEED",
+"fee": 0.3,
+"tvlUsd": 69663,
+"volumeUsd7d": 1324.35054,
+"feeApyPct": 1.73437,
+"pool": "5f0db05b-bfdf-465a-9222-687a367addb5"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "NEUY-WETH",
+"fee": 1.0,
+"tvlUsd": 69650,
+"volumeUsd7d": 30655.14436,
+"feeApyPct": 5.04168,
+"pool": "4ee970e1-233a-49c5-b3c4-e56f1937af05"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "TLOS-USDC",
+"fee": 1.0,
+"tvlUsd": 69458,
+"volumeUsd7d": 54407.90906,
+"feeApyPct": 4.0942,
+"pool": "dba41558-d891-42b8-bfd5-4dd556433c9f"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-WETH",
+"fee": 0.05,
+"tvlUsd": 68923,
+"volumeUsd7d": 233288.05781,
+"feeApyPct": 9.55416,
+"pool": "f0a35c07-4826-4fcf-b3ff-41b5322b49de"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "GNO-WETH",
+"fee": 1.0,
+"tvlUsd": 68916,
+"volumeUsd7d": 34843.60967,
+"feeApyPct": 8.61832,
+"pool": "caf4f7ff-3f1e-41b6-8c6c-7ca70265d08d"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-ENA",
+"fee": 0.3,
+"tvlUsd": 68419,
+"volumeUsd7d": 17950.42144,
+"feeApyPct": 3.57742,
+"pool": "bb60306c-6720-4137-8068-a4d3579ab932"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-DOGEFUN",
+"fee": 1.0,
+"tvlUsd": 68303,
+"volumeUsd7d": 663.21048,
+"feeApyPct": 0.14561,
+"pool": "bad1bb90-db10-5520-8d9c-ad09725a060f"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-JCT",
+"fee": 0.3,
+"tvlUsd": 67875,
+"volumeUsd7d": 2167261.21689,
+"feeApyPct": 305.77411,
+"pool": "71a8a90c-ef79-4701-ba01-4109be28c046"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "LDO-USDC",
+"fee": 1.0,
+"tvlUsd": 67144,
+"volumeUsd7d": 6617.01259,
+"feeApyPct": 14.56142,
+"pool": "51a50267-b464-41dd-b733-174601f0cb27"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-SLOP",
+"fee": 0.0,
+"tvlUsd": 66798,
+"volumeUsd7d": 278.67779,
+"feeApyPct": 0,
+"pool": "f0e674f6-ad83-4cde-8a87-14fd0a04eeb6"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-NIGHT",
+"fee": 1.0,
+"tvlUsd": 66760,
+"volumeUsd7d": 469277.35081,
+"feeApyPct": 656.38772,
+"pool": "7efab93d-2035-482b-8328-0ccf63a366cd"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "ARB-USDT",
+"fee": 0.3,
+"tvlUsd": 66619,
+"volumeUsd7d": 75585.21712,
+"feeApyPct": 5.41886,
+"pool": "08d1221e-85cd-4feb-a9e4-9a0e552d2a05"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-6022",
+"fee": 0.01,
+"tvlUsd": 66609,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "ae944701-5abf-4544-8bec-845e20564c55"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "SEAL-WBNB",
+"fee": 0.3,
+"tvlUsd": 66501,
+"volumeUsd7d": 852.94286,
+"feeApyPct": 0.08513,
+"pool": "7c76678d-f992-45eb-a8c7-c0c4871f8330"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "LAVA-WETH",
+"fee": 0.3,
+"tvlUsd": 66187,
+"volumeUsd7d": 28408.62898,
+"feeApyPct": 1.20772,
+"pool": "7987b584-0d22-40f7-be56-a38010f6ae3e"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "STOCKER-WETH",
+"fee": 0.0,
+"tvlUsd": 66166,
+"volumeUsd7d": 98224.57386,
+"feeApyPct": 0,
+"pool": "c54f1df3-6ec0-5d4f-a2cf-511896641247"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WMATIC-NYA",
+"fee": 0.01,
+"tvlUsd": 65580,
+"volumeUsd7d": 7659.16731,
+"feeApyPct": 0.0087,
+"pool": "ac997fed-7fe5-4237-8c06-897d6bddf050"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-RARE",
+"fee": 0.3,
+"tvlUsd": 65343,
+"volumeUsd7d": 55813.57653,
+"feeApyPct": 3.7898,
+"pool": "c381a475-9a86-4a3f-bdd9-a84da3c1995b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "CHIP-USDC",
+"fee": 0.3,
+"tvlUsd": 64958,
+"volumeUsd7d": 124491.84302,
+"feeApyPct": 8.86293,
+"pool": "fa218424-7ded-4427-be28-c0c2d131c80a"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDT-PROM",
+"fee": 2.99,
+"tvlUsd": 64818,
+"volumeUsd7d": 411.85749,
+"feeApyPct": 5.00079,
+"pool": "ca8a3408-b79a-5d01-9c86-44ff3c6e288f"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-BULLA",
+"fee": 1.0,
+"tvlUsd": 64533,
+"volumeUsd7d": 2819621.84279,
+"feeApyPct": 1394.61287,
+"pool": "6e3b8e51-e51a-463a-818a-80c3a42fe04d"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-RIO",
+"fee": 0.3,
+"tvlUsd": 64440,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "46a38137-3032-4b71-a32d-67ba05e4ea1b"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-UPEG",
+"fee": 10.0,
+"tvlUsd": 63925,
+"volumeUsd7d": 2766.93758,
+"feeApyPct": 25.71797,
+"pool": "95f6784c-93c0-4d6d-ade3-bfca12ed6f2d"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-TOTO",
+"fee": 1.0,
+"tvlUsd": 63710,
+"volumeUsd7d": 4037.74069,
+"feeApyPct": 4.53884,
+"pool": "3a75c37e-7e00-49e7-a277-a78a687fe975"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "AXS-WETH",
+"fee": 0.3,
+"tvlUsd": 63665,
+"volumeUsd7d": 1517.04806,
+"feeApyPct": 0.11936,
+"pool": "36eae28d-687b-43fd-8377-7422a53bfc91"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "XYO-USDT",
+"fee": 0.3,
+"tvlUsd": 63446,
+"volumeUsd7d": 1265.28793,
+"feeApyPct": 0.04388,
+"pool": "991b904a-0e25-48c4-8412-5b3d43f151e1"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-ARB",
+"fee": 1.0,
+"tvlUsd": 63290,
+"volumeUsd7d": 10836.14287,
+"feeApyPct": 1.07883,
+"pool": "57437274-42a0-45eb-8389-992b8b71fc44"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "OHM-WETH",
+"fee": 1.0,
+"tvlUsd": 63169,
+"volumeUsd7d": 33465.26186,
+"feeApyPct": 4.84534,
+"pool": "acd82191-477a-4aba-982a-21e31d0ae697"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "WPRL-USDT",
+"fee": 2.0,
+"tvlUsd": 63133,
+"volumeUsd7d": 9960.72073,
+"feeApyPct": 2.67088,
+"pool": "37d3cbd7-360c-5209-b072-d04356db2ed2"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-AUTO",
+"fee": 0.3,
+"tvlUsd": 62988,
+"volumeUsd7d": 1053.91743,
+"feeApyPct": 0.10136,
+"pool": "34ee4a28-8353-468a-a8d5-0475c034eac7"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "EDEN-USDT",
+"fee": 1.0,
+"tvlUsd": 62824,
+"volumeUsd7d": 35218.38605,
+"feeApyPct": 34.22255,
+"pool": "5f810995-6401-4230-8d11-14e791f63da4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "OHM-WETH",
+"fee": 1.0,
+"tvlUsd": 62730,
+"volumeUsd7d": 936.02394,
+"feeApyPct": 0.33955,
+"pool": "7b3f1713-9df4-4347-b8e9-a778a00098a7"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "RIO-WETH",
+"fee": 1.0,
+"tvlUsd": 62635,
+"volumeUsd7d": 27071.34037,
+"feeApyPct": 8.4458,
+"pool": "54dacb8d-cb59-45cb-b4f0-9ea6e5fce946"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "XIN-USDT",
+"fee": 0.3,
+"tvlUsd": 62413,
+"volumeUsd7d": 8087.75471,
+"feeApyPct": 0.41181,
+"pool": "020fedec-30ce-411f-a40a-d3d6d37ee6ba"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-ENS",
+"fee": 1.0,
+"tvlUsd": 62155,
+"volumeUsd7d": 773.22715,
+"feeApyPct": 0.46706,
+"pool": "0e1ddaae-78bb-4aca-9731-7c79cc0291a5"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "ANT-USDC",
+"fee": 0.3,
+"tvlUsd": 61876,
+"volumeUsd7d": 137748.98196,
+"feeApyPct": 17.89658,
+"pool": "5c93a241-6c43-4c94-8286-5bdb6127a1c1"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-RNDR",
+"fee": 0.3,
+"tvlUsd": 61854,
+"volumeUsd7d": 25395.75826,
+"feeApyPct": 4.28584,
+"pool": "074c0dff-356d-4f51-aad7-36dce565a739"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "STYLE-USDT",
+"fee": 0.3,
+"tvlUsd": 61810,
+"volumeUsd7d": 5.02716,
+"feeApyPct": 0.00692,
+"pool": "b8dcc516-eea8-4ad6-9c64-9d81b9dce76b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "SOL-USDC",
+"fee": 1.0,
+"tvlUsd": 61623,
+"volumeUsd7d": 30482.28604,
+"feeApyPct": 4.64878,
+"pool": "77c2d926-801b-4323-9009-db02e4ab5391"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDT-WZANO",
+"fee": 1.0,
+"tvlUsd": 61357,
+"volumeUsd7d": 5508.54224,
+"feeApyPct": 1.8315,
+"pool": "a5cb5a90-18d5-50ca-8440-b9f467098e22"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "AAVE-USDT",
+"fee": 0.3,
+"tvlUsd": 61072,
+"volumeUsd7d": 118005.79546,
+"feeApyPct": 6.7251,
+"pool": "2489532d-eb94-40d4-9a99-c417385aaf78"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-EURS",
+"fee": 0.3,
+"tvlUsd": 61066,
+"volumeUsd7d": 6255.12117,
+"feeApyPct": 0.30067,
+"pool": "f186d87c-ea0e-42b9-b234-92f231ac909f"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "CHEX-WETH",
+"fee": 1.0,
+"tvlUsd": 61036,
+"volumeUsd7d": 5330.10402,
+"feeApyPct": 1.1622,
+"pool": "a43705a1-0d04-4682-b005-72b9e243a5bd"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-LCX",
+"fee": 1.0,
+"tvlUsd": 60679,
+"volumeUsd7d": 112005.74321,
+"feeApyPct": 25.66366,
+"pool": "119d49e5-f42c-4e4a-b867-a05c3f236469"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WBTC-USDC.E",
+"fee": 0.05,
+"tvlUsd": 60208,
+"volumeUsd7d": 563143.95691,
+"feeApyPct": 6.62611,
+"pool": "223038c8-7bfa-4fcf-a839-0c4391c17e19"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-LINK",
+"fee": 1.0,
+"tvlUsd": 59940,
+"volumeUsd7d": 1951.3336,
+"feeApyPct": 0.71751,
+"pool": "5ea6a46d-a289-4737-9274-2224f1a07ca5"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "FET-WBNB",
+"fee": 0.3,
+"tvlUsd": 59823,
+"volumeUsd7d": 183902.4297,
+"feeApyPct": 40.21973,
+"pool": "3e9e9106-5334-4b18-adc5-0ebdd198f884"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "TUX-WETH",
+"fee": 1.0,
+"tvlUsd": 59715,
+"volumeUsd7d": 151.32152,
+"feeApyPct": 0.74673,
+"pool": "b139e4b9-156d-4c50-96e2-b9f3d1ebef1e"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "GNUS-WETH",
+"fee": 1.0,
+"tvlUsd": 59701,
+"volumeUsd7d": 2295.7695,
+"feeApyPct": 0.80487,
+"pool": "daed7bd0-e064-42fb-8b06-67ae68d28454"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-REEF",
+"fee": 1.0,
+"tvlUsd": 59623,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "1c2da828-579d-4cc9-8af9-b8062c3d7302"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "WBNB-AAVE",
+"fee": 0.3,
+"tvlUsd": 59473,
+"volumeUsd7d": 166797.33082,
+"feeApyPct": 15.45029,
+"pool": "d659f05d-7046-4783-8ccb-10f3583cf3d2"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-GLM",
+"fee": 1.0,
+"tvlUsd": 59377,
+"volumeUsd7d": 11086.78979,
+"feeApyPct": 5.71518,
+"pool": "fa561157-484c-4c1a-9339-a323ede38eaa"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "USDC-OP",
+"fee": 0.3,
+"tvlUsd": 59067,
+"volumeUsd7d": 385576.22654,
+"feeApyPct": 115.10738,
+"pool": "436c6724-5d82-47d4-b0e6-6d089236ceb6"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "USDC-DAI",
+"fee": 0.01,
+"tvlUsd": 59047,
+"volumeUsd7d": 69476.20102,
+"feeApyPct": 0.13637,
+"pool": "a2352337-2486-46bf-86b6-5309bd3f5f5a"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "XYO-USDC",
+"fee": 0.3,
+"tvlUsd": 59033,
+"volumeUsd7d": 10776.04313,
+"feeApyPct": 1.30417,
+"pool": "dca1574f-7a87-4ea1-a24c-f374dca5d5c3"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "BONE-WETH",
+"fee": 1.0,
+"tvlUsd": 58518,
+"volumeUsd7d": 986.13145,
+"feeApyPct": 0,
+"pool": "f7e8c121-5dce-452f-ae7a-813bd9adc13f"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "ARB-USDC",
+"fee": 0.05,
+"tvlUsd": 58469,
+"volumeUsd7d": 246152.61439,
+"feeApyPct": 0.11471,
+"pool": "ba02eceb-7bd2-4688-8949-fce98efc66b5"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "FTM-WETH",
+"fee": 1.0,
+"tvlUsd": 58373,
+"volumeUsd7d": 11353.67203,
+"feeApyPct": 7.86648,
+"pool": "271c816f-3772-4e69-a291-1520774dc23a"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "HRC-USDC",
+"fee": 0.0,
+"tvlUsd": 58368,
+"volumeUsd7d": 774.37378,
+"feeApyPct": 0,
+"pool": "f5869ef5-6e53-51cd-a825-44306d541680"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-WXTM",
+"fee": 3.0,
+"tvlUsd": 58203,
+"volumeUsd7d": 16728.61553,
+"feeApyPct": 7.32871,
+"pool": "8a180b71-dcc2-41a0-a680-b10e5824ee0e"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-TRUF",
+"fee": 1.0,
+"tvlUsd": 58028,
+"volumeUsd7d": 5737.13663,
+"feeApyPct": 0.46032,
+"pool": "707efbb0-1a0c-4c63-a587-71602d486bb1"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "SATO-USDT",
+"fee": 0.6,
+"tvlUsd": 57871,
+"volumeUsd7d": 12269.31853,
+"feeApyPct": 7.23286,
+"pool": "a97c6431-5644-435c-b0dd-4480c7f7f9aa"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-WETH",
+"fee": 0.05,
+"tvlUsd": 57855,
+"volumeUsd7d": 37249.03021,
+"feeApyPct": 2.6198,
+"pool": "d84aea35-b0f1-459d-8548-3bd0bfdeb56c"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "GHO-USDC",
+"fee": 0.05,
+"tvlUsd": 57757,
+"volumeUsd7d": 62991.28929,
+"feeApyPct": 4.54982,
+"pool": "52bad33c-c204-4400-9736-01aa63d1b4d7"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "STOCKER-USDC",
+"fee": 5.67,
+"tvlUsd": 57745,
+"volumeUsd7d": 454.08659,
+"feeApyPct": 0.42079,
+"pool": "7dab92ba-ce81-589a-a7ac-c02e7518cbf9"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "XPL-USDT",
+"fee": 0.3,
+"tvlUsd": 57554,
+"volumeUsd7d": 20951.5366,
+"feeApyPct": 4.71804,
+"pool": "fd91a21d-3ea5-4d14-89d5-48da03a9adbc"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "LTC-USDT",
+"fee": 1.0,
+"tvlUsd": 57381,
+"volumeUsd7d": 6120.51602,
+"feeApyPct": 1.7259,
+"pool": "b9eb784d-d154-4f26-8fdd-74929e028aa9"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-RAIL",
+"fee": 1.0,
+"tvlUsd": 57182,
+"volumeUsd7d": 19162.78671,
+"feeApyPct": 0.27629,
+"pool": "8ed16dfa-9214-487e-ab6a-d052f9765aac"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-XL1",
+"fee": 0.3,
+"tvlUsd": 57138,
+"volumeUsd7d": 40856.0949,
+"feeApyPct": 5.50857,
+"pool": "e7219bc6-8ed1-42fb-873c-09293e94f9f3"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-ZC",
+"fee": 5.03,
+"tvlUsd": 57036,
+"volumeUsd7d": 2.21615,
+"feeApyPct": 0.01663,
+"pool": "bd1a6986-bf19-586a-b794-cbbf9fd83d6c"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "XAUT-USDC",
+"fee": 0.05,
+"tvlUsd": 56940,
+"volumeUsd7d": 656.09328,
+"feeApyPct": 0,
+"pool": "3552bffb-c474-46bc-b405-6a137f0792e7"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "LINK-AAVE",
+"fee": 1.0,
+"tvlUsd": 56884,
+"volumeUsd7d": 37604.95628,
+"feeApyPct": 15.44362,
+"pool": "2973af70-7f91-43b5-8d4d-1990deea431e"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-SHIT",
+"fee": 1.11,
+"tvlUsd": 56824,
+"volumeUsd7d": 1143.82505,
+"feeApyPct": 0.39974,
+"pool": "0c86b6ed-2cc2-4211-b363-f1889135527f"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-LIT",
+"fee": 1.0,
+"tvlUsd": 56684,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "c62d5e56-a649-4857-8914-9a40e2187643"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDT-ETHFI",
+"fee": 0.3,
+"tvlUsd": 56612,
+"volumeUsd7d": 46248.29493,
+"feeApyPct": 3.87521,
+"pool": "9b590168-df1a-49eb-ab43-71107684f83c"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-TAC",
+"fee": 4.8,
+"tvlUsd": 56584,
+"volumeUsd7d": 543469.94488,
+"feeApyPct": 348.20674,
+"pool": "2fe6cdf9-2f37-5b1b-aea1-8413328ba061"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDC-MUSD",
+"fee": 0.01,
+"tvlUsd": 56532,
+"volumeUsd7d": 61333.29082,
+"feeApyPct": 0.46742,
+"pool": "8b0dcb2f-9dda-4451-8f5d-1c3dfe1e2a4e"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "USDC-DAI",
+"fee": 0.01,
+"tvlUsd": 56252,
+"volumeUsd7d": 639584.14396,
+"feeApyPct": 0.73907,
+"pool": "e1db0dbc-b530-4525-a407-ec9d930929e7"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "EDGE-USDC",
+"fee": 0.3,
+"tvlUsd": 56238,
+"volumeUsd7d": 23769.0809,
+"feeApyPct": 4.28491,
+"pool": "abc58014-b4c4-4cd4-8768-7860c1e9f0a5"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-BEAM",
+"fee": 0.3,
+"tvlUsd": 56051,
+"volumeUsd7d": 69349.99846,
+"feeApyPct": 14.26926,
+"pool": "e1a60ed9-7e6c-41cd-b8ac-0155227237f5"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WPLS-WETH",
+"fee": 1.0,
+"tvlUsd": 55770,
+"volumeUsd7d": 27274.66001,
+"feeApyPct": 2.97549,
+"pool": "d519d056-e680-41e4-9893-34522ae262fd"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "BTCB-LINK",
+"fee": 1.0,
+"tvlUsd": 55544,
+"volumeUsd7d": 34555.76398,
+"feeApyPct": 31.63893,
+"pool": "dc77aabc-4f4e-474d-aafc-f3a100d46f72"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "DIA-USDC",
+"fee": 0.3,
+"tvlUsd": 55530,
+"volumeUsd7d": 16019.95573,
+"feeApyPct": 2.16328,
+"pool": "74d7eec4-a29b-4a04-9c50-cc5c1f66a608"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "SOIL-USDT",
+"fee": 0.3,
+"tvlUsd": 55520,
+"volumeUsd7d": 34009.11029,
+"feeApyPct": 12.67688,
+"pool": "f7013941-016c-4b47-94b7-f61e0702d51c"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "WETH-UNI",
+"fee": 0.3,
+"tvlUsd": 55452,
+"volumeUsd7d": 12751.55364,
+"feeApyPct": 1.15717,
+"pool": "4c080e1b-ea51-4699-9d32-79696c7f9425"
+},
+{
+"project": "uniswap-v3",
+"chain": "Avalanche",
+"symbol": "USDC-DAI.E",
+"fee": 0.3,
+"tvlUsd": 55436,
+"volumeUsd7d": 1948.76596,
+"feeApyPct": 0.02399,
+"pool": "d052d4aa-7269-45b6-9ddf-861db77d9a0a"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-MARSCOIN",
+"fee": 1.0,
+"tvlUsd": 55308,
+"volumeUsd7d": 39307.78492,
+"feeApyPct": 17.24808,
+"pool": "9bfee195-b9a4-5dc7-b442-ea3c46124fb4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-VCNT",
+"fee": 0.3,
+"tvlUsd": 55231,
+"volumeUsd7d": 34475.25788,
+"feeApyPct": 5.45496,
+"pool": "1980216e-f5e5-4a4a-a9ee-150b8c4c10ad"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "SPEC-WETH",
+"fee": 1.0,
+"tvlUsd": 54885,
+"volumeUsd7d": 110.00538,
+"feeApyPct": 0.18873,
+"pool": "5b102760-0108-4f7a-ad80-d47464a6cf9b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-BERRY",
+"fee": 1.0,
+"tvlUsd": 54699,
+"volumeUsd7d": 11200.65839,
+"feeApyPct": 18.29162,
+"pool": "1a40f2ff-1046-45ce-a6d7-d21d8fccd82b"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "M-USDT",
+"fee": 1.0,
+"tvlUsd": 54343,
+"volumeUsd7d": 557518.38383,
+"feeApyPct": 847.39021,
+"pool": "cae9466c-1290-4205-b12c-f01c7ad42758"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "OVER-USDC",
+"fee": 1.0,
+"tvlUsd": 54242,
+"volumeUsd7d": 601.98759,
+"feeApyPct": 1.0009,
+"pool": "b278c9f7-f7d0-4b66-bd7e-5deb846ab566"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "CAKE-LTC",
+"fee": 1.0,
+"tvlUsd": 54183,
+"volumeUsd7d": 8485.31071,
+"feeApyPct": 3.80113,
+"pool": "bfac703a-35af-4a5a-906f-68426c732816"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-IMX",
+"fee": 1.0,
+"tvlUsd": 54171,
+"volumeUsd7d": 915.01122,
+"feeApyPct": 0.38323,
+"pool": "9aad93e3-e017-4eaa-81fd-ae56e3aa8d59"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "USDC-CRV",
+"fee": 1.0,
+"tvlUsd": 54128,
+"volumeUsd7d": 209.17375,
+"feeApyPct": 0.02488,
+"pool": "ea65b711-b479-46f0-9ddf-7a751d9b3108"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-FET",
+"fee": 0.3,
+"tvlUsd": 54039,
+"volumeUsd7d": 59237.98855,
+"feeApyPct": 8.63295,
+"pool": "a5683e89-ff90-4e8d-882d-e5c1747ac2e4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "MAZZE-WETH",
+"fee": 1.0,
+"tvlUsd": 53880,
+"volumeUsd7d": 3918.07638,
+"feeApyPct": 4.08118,
+"pool": "b2ad999d-fd89-41ff-81fd-b5ea0d0dbc64"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "RAIN-USDT",
+"fee": 0.3,
+"tvlUsd": 53691,
+"volumeUsd7d": 79480.32302,
+"feeApyPct": 24.51674,
+"pool": "1c32b871-97ec-4760-a6d2-0e04d2784643"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDT-ASTEROID",
+"fee": 3.03,
+"tvlUsd": 53598,
+"volumeUsd7d": 12372.80226,
+"feeApyPct": 68.96207,
+"pool": "046989b3-cdee-5650-9db0-9336ec68fdd0"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-BALANCE",
+"fee": 0.3,
+"tvlUsd": 53590,
+"volumeUsd7d": 23687.87456,
+"feeApyPct": 2.25632,
+"pool": "e49086d4-f8d2-5c31-809d-fc5c8f02cac8"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "BTCB-FAI",
+"fee": 0.3,
+"tvlUsd": 53527,
+"volumeUsd7d": 5114.06479,
+"feeApyPct": 0.18088,
+"pool": "acdf07ca-8b51-58ac-8527-67d42d5172f4"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "WETH-LDO",
+"fee": 0.3,
+"tvlUsd": 53402,
+"volumeUsd7d": 38667.6531,
+"feeApyPct": 14.43947,
+"pool": "8f5ff521-0392-409d-a362-d0ff0b40d04f"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-KNS",
+"fee": 0.01,
+"tvlUsd": 53374,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "3f3a4a11-f3b1-4a2d-a2e4-f34ef792aa91"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-CRYPTO",
+"fee": 0.25,
+"tvlUsd": 53122,
+"volumeUsd7d": 5350.23139,
+"feeApyPct": 0.17194,
+"pool": "1278fd76-46d3-45d4-8de2-db096b6b5985"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-ELEVATE",
+"fee": 0.3,
+"tvlUsd": 52959,
+"volumeUsd7d": 65218.59351,
+"feeApyPct": 10.54693,
+"pool": "5b7b5d88-5e5b-4841-a6a4-92df499a2183"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "WETH-SNT",
+"fee": 0.3,
+"tvlUsd": 52869,
+"volumeUsd7d": 0.06485,
+"feeApyPct": 0,
+"pool": "03f4ad3e-6d0f-4bc1-b325-3664ff4d4b8b"
+},
+{
+"project": "uniswap-v3",
+"chain": "OP Mainnet",
+"symbol": "USDC-WBTC",
+"fee": 0.05,
+"tvlUsd": 52797,
+"volumeUsd7d": 708481.68447,
+"feeApyPct": 4.97801,
+"pool": "53512bc7-c042-4bd7-9e19-60892c9646b2"
+},
+{
+"project": "uniswap-v3",
+"chain": "Arbitrum",
+"symbol": "WETH-RRC",
+"fee": 0.3,
+"tvlUsd": 52719,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "f3d6f597-42f1-4025-96cf-d70efa312213"
+},
+{
+"project": "uniswap-v3",
+"chain": "BSC",
+"symbol": "USDT-TEO",
+"fee": 0.01,
+"tvlUsd": 52562,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "7984fa1a-8d00-44d1-8f12-c8f7406a9391"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-TONCOIN",
+"fee": 1.0,
+"tvlUsd": 52457,
+"volumeUsd7d": 27245.20489,
+"feeApyPct": 3.29133,
+"pool": "90fba60d-58ef-4ab3-b775-6835111ab563"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-MORPHO",
+"fee": 0.3,
+"tvlUsd": 52242,
+"volumeUsd7d": 89533.21988,
+"feeApyPct": 11.88077,
+"pool": "7f8017d4-98f7-4e4c-b626-c4863ba4d356"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-TBTC",
+"fee": 0.2,
+"tvlUsd": 52134,
+"volumeUsd7d": 11453.92701,
+"feeApyPct": 0.50354,
+"pool": "20f61aa4-a76d-41d0-8146-01060d4ec7de"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "SENT-USDT",
+"fee": 2.8,
+"tvlUsd": 51874,
+"volumeUsd7d": 114612.06162,
+"feeApyPct": 45.40087,
+"pool": "001bbd55-d869-4c66-846e-029f29810dc2"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-OBOL",
+"fee": 1.0,
+"tvlUsd": 51583,
+"volumeUsd7d": 11246.8378,
+"feeApyPct": 18.22342,
+"pool": "d73a9d67-8155-44af-944d-0d923d939503"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "SUSDD-USDT",
+"fee": 0.01,
+"tvlUsd": 51535,
+"volumeUsd7d": 1149.18261,
+"feeApyPct": 0.0116,
+"pool": "ca0646eb-c660-438d-b47a-82ccda7a0b17"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "VOLT-USDT",
+"fee": 15.0,
+"tvlUsd": 51509,
+"volumeUsd7d": 1500.35064,
+"feeApyPct": 15.16094,
+"pool": "febda9ed-80d8-5899-8d77-ea2738ee3a81"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "XEN-WETH",
+"fee": 1.0,
+"tvlUsd": 51505,
+"volumeUsd7d": 72801.71829,
+"feeApyPct": 82.95398,
+"pool": "0b902d53-157a-4009-b7f2-9bc6a47ec52b"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "WETH-BSSB",
+"fee": 1.0,
+"tvlUsd": 51414,
+"volumeUsd7d": 7.19076,
+"feeApyPct": 0,
+"pool": "4754deb7-b94b-4874-82c3-a5e6c6b00dd0"
+},
+{
+"project": "uniswap-v3",
+"chain": "Polygon",
+"symbol": "USDC-$MECHA",
+"fee": 1.0,
+"tvlUsd": 51343,
+"volumeUsd7d": 0,
+"feeApyPct": 0,
+"pool": "eb9f5925-0b01-49b3-962a-c06b26ea593d"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-SD",
+"fee": 1.69,
+"tvlUsd": 51258,
+"volumeUsd7d": 11182.76911,
+"feeApyPct": 5.04843,
+"pool": "0c5d0cbd-8608-481e-aa5b-4bb1e70d5426"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-ARCN",
+"fee": 1.0,
+"tvlUsd": 51252,
+"volumeUsd7d": 13389.54947,
+"feeApyPct": 39.22455,
+"pool": "cfd3281b-19f2-40c7-9aa0-aea258e2fc43"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "TURBO-WETH",
+"fee": 1.0,
+"tvlUsd": 51175,
+"volumeUsd7d": 3100.21959,
+"feeApyPct": 2.3519,
+"pool": "5044167e-ec79-40a5-ad42-8090e259abcb"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-KARRAT",
+"fee": 1.0,
+"tvlUsd": 51133,
+"volumeUsd7d": 26600.05311,
+"feeApyPct": 10.07019,
+"pool": "b6214be0-25c2-4bd2-9986-8e25668fce26"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "NAVI-USDC",
+"fee": 0.3,
+"tvlUsd": 51018,
+"volumeUsd7d": 1674.63918,
+"feeApyPct": 0.47958,
+"pool": "6de7f103-b343-48b1-bd88-d5b3c3b81fb6"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "APE-WETH",
+"fee": 0.3,
+"tvlUsd": 50858,
+"volumeUsd7d": 572.84783,
+"feeApyPct": 0.04327,
+"pool": "2fd08578-093e-4873-9600-368d89607809"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-OKB",
+"fee": 1.0,
+"tvlUsd": 50850,
+"volumeUsd7d": 58165.96933,
+"feeApyPct": 3.90341,
+"pool": "110dba7f-9069-4298-9664-a942ed96f180"
+},
+{
+"project": "uniswap-v3",
+"chain": "Ethereum",
+"symbol": "CVX-WETH",
+"fee": 1.0,
+"tvlUsd": 50725,
+"volumeUsd7d": 7095.60554,
+"feeApyPct": 1.12677,
+"pool": "7c4101a3-366a-4e50-9247-3667d973c671"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDD-USDT",
+"fee": 0.01,
+"tvlUsd": 50547,
+"volumeUsd7d": 5118.69763,
+"feeApyPct": 0.00381,
+"pool": "05f8a882-6b50-47c2-bbc1-06df0ec0db07"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-TRAC",
+"fee": 0.3,
+"tvlUsd": 50312,
+"volumeUsd7d": 100488.8717,
+"feeApyPct": 23.23875,
+"pool": "2fbe19fb-133c-4db2-bc61-264f988e5d27"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-KLIK",
+"fee": 0.0,
+"tvlUsd": 50290,
+"volumeUsd7d": 950.67605,
+"feeApyPct": 0,
+"pool": "7e3d4d3c-9aee-596f-8fba-8a0f845d41d7"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "USDT-CZR",
+"fee": 10.0,
+"tvlUsd": 50252,
+"volumeUsd7d": 21081.99488,
+"feeApyPct": 6.87771,
+"pool": "0c9c0077-dc23-5fd2-ad69-d8623a51017b"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "ETH-SWETH",
+"fee": 0.05,
+"tvlUsd": 50162,
+"volumeUsd7d": 90482.99039,
+"feeApyPct": 1.45633,
+"pool": "da8b49cd-6274-4af7-abd6-09ca35404f3f"
+},
+{
+"project": "uniswap-v4",
+"chain": "Ethereum",
+"symbol": "WPRL-USDC",
+"fee": 3.0,
+"tvlUsd": 50038,
+"volumeUsd7d": 86000.25623,
+"feeApyPct": 220.36409,
+"pool": "dc002a22-25d3-5fec-83ca-106e0b610b82"
+}
+]
+}
